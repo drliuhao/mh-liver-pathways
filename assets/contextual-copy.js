@@ -459,10 +459,10 @@ window.ContextualCopy = {
       "label": "Gastroenteropancreatic primary with portal-system drainage?"
     },
     "nelm/distribution/spread": {
-      "source": "Confirm anatomic and somatostatin-receptor functional staging. A treated node is different from an active metastatic node; lung/bone exclusions remain separate.",
-      "concise": "Anatomic and SSTR staging. Distinguish treated from active nodes; lung/bone exclusions remain separate.",
-      "title": "Extrahepatic disease history and current status?",
-      "label": "Extrahepatic disease history and current status?"
+      "source": "Assess current metastatic spread and previously treated sites separately.",
+      "concise": "Assess current metastatic spread and previously treated sites separately.",
+      "title": "Extrahepatic metastases: current status and history?",
+      "label": "Extrahepatic metastases: current status and history?"
     },
     "nelm/options/strategy": {
       "source": "Consider complete resection/ablation, symptoms, tempo, SSTR status, SSA, PRRT, systemic and embolization options. Debulking is not complete clearance.",

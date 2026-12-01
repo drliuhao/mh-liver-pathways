@@ -30,7 +30,7 @@
   const compactTreatmentCSS=document.createElement('link');compactTreatmentCSS.rel='stylesheet';compactTreatmentCSS.href=new URL('assets/compact-treatment.css?v=20261125-alignment1',root);document.head.append(compactTreatmentCSS);
   const toolsColumnCSS=document.createElement('link');toolsColumnCSS.rel='stylesheet';toolsColumnCSS.href=new URL('assets/tools-column.css?v=20261125-alignment1',root);document.head.append(toolsColumnCSS);
   const docCSS=document.createElement('link');docCSS.rel='stylesheet';docCSS.href=new URL('assets/document-corner.css?v=20261125-alignment1',root);document.head.append(docCSS);
-  const transplantCSS=document.createElement('link');transplantCSS.rel='stylesheet';transplantCSS.href=new URL('assets/transplant-workspace.css?v=20261125-alignment1',root);document.head.append(transplantCSS);
+  const transplantCSS=document.createElement('link');transplantCSS.rel='stylesheet';transplantCSS.href=new URL('assets/transplant-workspace.css?v=20261201-criteria1',root);document.head.append(transplantCSS);
   const path=location.pathname.slice(root.pathname.length).split('/').filter(Boolean);
   const transplant=path[0]==='transplant';
   const highRisk=transplant&&path[1]==='high-risk';

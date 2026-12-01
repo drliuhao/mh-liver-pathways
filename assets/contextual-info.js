@@ -161,7 +161,7 @@
    const group=document.createElement('div');p.after(group);group.append(...sources);note(group,evidenceLabel(group));
   });
   document.querySelectorAll('.rf-criteria:not([data-context-copy])').forEach(n=>{
-   n.dataset.contextCopy='true';const paragraphs=[...n.querySelectorAll(':scope > p')];if(!paragraphs.length)return;
+   n.dataset.contextCopy='true';const paragraphs=[...n.querySelectorAll(':scope > p:not(.rf-logic-note)')];if(!paragraphs.length)return;
    const group=document.createElement('div');paragraphs[0].before(group);group.append(...paragraphs);note(group,'Using these criteria');
   });
   compactRecommendations();

@@ -335,16 +335,80 @@ add('nelm','biology',[
 ], [stop({'primary':'no'},'The primary site does not meet the NET MELD-exception criteria; use the treatment pathway for the confirmed tumor type.',['N-net']),
  rule({'grade':'outside'},1),rule({'grade':'fits','primary':'yes'},0)])
 
-add('nelm','distribution',[
- yesno('primary','Primary removed, with unresectable liver metastases remaining?', ['N-net']),
- question('spread','Extrahepatic disease history and current status?',[
-  option('none','No active or prior excluded extrahepatic site'),option('cleared','Permitted prior extrahepatic disease now cleared'),
-  option('active','Active extrahepatic progression'),option('solid','Lung or bone metastasis history')],['N-net'],
-  'Confirm anatomic and somatostatin-receptor functional staging. A treated node is different from an active metastatic node; lung/bone exclusions remain separate.'),
-], [stop({'spread':'solid'},'NLRB guidance describes lung or bone metastases as permanent exclusions from this NET transplant selection framework. Review nontransplant treatment options.',['N-net']),
- stop({'spread':'active'},'Active extrahepatic progression requires transplant-listing review; NLRB guidance advises delisting. Review the treatment plan with the NET team.',['N-net']),
- pause({'primary':'no'},'Resolve primary control and liver resectability','Complete treatment of the primary and assess whether resection or ablation can treat all liver disease.',['N-net']),
- rule({'primary':'yes','spread':'cleared'},1),rule({'primary':'yes','spread':'none'},0)])
+# Alternatives below route to distinct results; eligibility is displayed separately.
+ASSISTANTS['nelm/distribution'] = {'questions': [{'id': 'primary',
+                'label': 'Primary removed, with unresectable liver metastases remaining?',
+                'options': [{'value': 'yes', 'label': 'Yes', 'details': []},
+                            {'value': 'no', 'label': 'No', 'details': []},
+                            {'value': 'unknown', 'label': 'Uncertain / not yet assessed', 'details': []}],
+                'refs': ['N-net'],
+                'help': '',
+                'criteria': []},
+               {'id': 'spread',
+                'label': 'Extrahepatic metastases: current status and history?',
+                'options': [{'value': 'none',
+                             'label': 'No extrahepatic metastases, now or previously',
+                             'details': []},
+                            {'value': 'cleared',
+                             'label': 'Prior extrahepatic disease removed; no current disease or solid-organ '
+                                      'metastasis history',
+                             'details': []},
+                            {'value': 'active',
+                             'label': 'Current extrahepatic disease; no solid-organ metastasis history',
+                             'details': []},
+                            {'value': 'solid',
+                             'label': 'Solid-organ metastases now or previously, including lung or bone',
+                             'details': []},
+                            {'value': 'unknown', 'label': 'Uncertain / not yet assessed', 'details': []}],
+                'refs': ['N-net'],
+                'help': 'Assess current metastatic spread and previously treated sites separately.',
+                'criteria': [{'title': 'Requirements for transplant consideration',
+                              'items': ['No current extrahepatic metastases on anatomic and '
+                                        'somatostatin-receptor functional staging.',
+                                        'After removal of eligible extrahepatic disease, including '
+                                        'previously involved nodes: at least 6 months without recurrence '
+                                        'before a MELD-exception request.',
+                                        'No history of extrahepatic solid-organ metastases, including lung '
+                                        'or bone. Treatment response does not remove this exclusion from the '
+                                        'NLRB guidance-supported route.'],
+                              'refs': ['N-net'], 'show_for': []}],
+                'criteriaOnly': True}],
+ 'rules': [{'when': {'spread': 'solid'},
+            'branch': None,
+            'kind': 'stop',
+            'title': 'Solid-organ metastasis history: outside this exception route',
+            'text': 'NLRB guidance treats extrahepatic solid-organ metastases, including lung or bone, as '
+                    'permanent exclusions from the guidance-supported NET MELD-exception route, even after '
+                    'treatment. Review nontransplant treatment options with the NET team.',
+            'refs': ['N-net']},
+           {'when': {'spread': 'active'},
+            'branch': None,
+            'kind': 'stop',
+            'title': 'Current extrahepatic disease: treat before reconsidering transplant',
+            'text': 'Do not proceed toward transplantation while extrahepatic disease remains. Treat with '
+                    'the NET team; progression while listed requires listing review, and NLRB guidance '
+                    'advises delisting. Reconsideration after complete removal of eligible disease requires '
+                    'at least 6 months without recurrence; solid-organ metastasis history remains excluded.',
+            'refs': ['N-net']},
+           {'when': {'primary': 'no'},
+            'branch': None,
+            'kind': 'hold',
+            'title': 'Resolve primary control and liver resectability',
+            'text': 'Complete treatment of the primary and assess whether resection or ablation can treat '
+                    'all liver disease.',
+            'refs': ['N-net']},
+           {'when': {'primary': 'yes', 'spread': 'cleared'},
+            'branch': 1,
+            'kind': None,
+            'title': None,
+            'text': None,
+            'refs': []},
+           {'when': {'primary': 'yes', 'spread': 'none'},
+            'branch': 0,
+            'kind': None,
+            'title': None,
+            'text': None,
+            'refs': []}]}
 
 add('nelm','options',[
  question('strategy','Which strategy currently offers the best clinical benefit?',[

@@ -251,8 +251,8 @@
   function criteriaCard(step) {
     const config = data.assistants?.[slug + '/' + step.id];
     const box = make('section', 'tw-static-criteria');
-    box.append(make('h4', 'tw-kicker', 'Decision criteria'));
-    box.append(make('p', 'tw-logic', 'Assess each finding. The result options below show how the findings are combined.'));
+    box.append(make('h4', 'tw-kicker', 'Findings & criteria'));
+    box.append(make('p', 'tw-logic', 'Possible findings are alternatives, not requirements to meet together. Results & next steps shows the action for each finding.'));
     const list = make('div', 'tw-criteria-table');
     const refs = new Set();
     for (const q of config?.questions || []) {
@@ -263,7 +263,8 @@
       if(!q.help && !(q.options||[]).some(o=>o.value!=='unknown'&&!['Yes','No'].includes(o.label)))body.append(make('p','tw-criterion-question',q.label));
       if (q.help) body.append(make('p', 'tw-assess-help', q.help));
       const choices = (q.options || []).filter(o => o.value !== 'unknown');
-      if (choices.some(o => !['Yes','No'].includes(o.label))) {
+      if (!q.criteriaOnly && choices.some(o => !['Yes','No'].includes(o.label))) {
+        body.append(make('p', 'tw-finding-label', 'Possible findings'));
         const ul = make('ul', 'tw-categories');
         choices.forEach(o => {const li = make('li', '', o.label); for(const d of o.details || []) li.append(make('p','',typeof d==='string'?d:d.text||''));ul.append(li);}); body.append(ul);
       }
@@ -291,7 +292,7 @@
         diagnosis:'Accepted diagnostic basis and no transperitoneal aspiration or biopsy of the primary tumor.'
       };
       for(const row of list.querySelectorAll('.tw-criterion')) {
-        const body=row.querySelector('.tw-criterion-body');body.querySelectorAll(':scope>.tw-criterion-question,:scope>.tw-categories').forEach(n=>n.remove());
+        const body=row.querySelector('.tw-criterion-body');body.querySelectorAll(':scope>.tw-criterion-question,:scope>.tw-categories,:scope>.tw-finding-label').forEach(n=>n.remove());
         body.prepend(make('p','tw-key-rule',required[row.dataset.criterion]));
       }
     }

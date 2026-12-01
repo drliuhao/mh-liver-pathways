@@ -279,7 +279,7 @@ window.CompactTrailLabels = {
       "label": "Primary / liver disease"
     },
     "nelm/distribution/spread": {
-      "source": "Extrahepatic disease history and current status?",
+      "source": "Extrahepatic metastases: current status and history?",
       "label": "Extrahepatic disease history"
     },
     "nelm/options/strategy": {

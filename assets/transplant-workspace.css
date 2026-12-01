@@ -164,3 +164,6 @@ body[data-pathway-view]:not([data-pathway-view="pathway"]):not([data-pathway-vie
 
 /* The evidence jump is an action beside the four view tabs, outside their ARIA tablist. */
 .tw .viewbar .viewtabs{display:flex;align-items:stretch;gap:inherit;flex:0 0 auto}
+
+/* Keep alternative patient findings distinct from eligibility requirements. */
+.tw .tw-finding-label{font-weight:600;color:var(--tw-muted);font-size:12px;margin:8px 0 4px}

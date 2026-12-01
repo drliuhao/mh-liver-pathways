@@ -3348,10 +3348,10 @@
           ],
           "branches": [
             {
-              "title": "Primary removed; no active extrahepatic disease",
+              "title": "Primary removed; no extrahepatic metastasis history",
               "criteria": [
                 {
-                  "text": "Unresectable liver metastases remain and the primary/extrahepatic clearance history is documented.",
+                  "text": "Unresectable liver metastases remain; the primary has been removed, and staging and history show no extrahepatic metastases.",
                   "refs": [
                     "N-net"
                   ]
@@ -3363,10 +3363,10 @@
               "refs": []
             },
             {
-              "title": "Previously involved nodes now cleared",
+              "title": "Prior extrahepatic disease removed: verify site and observation period",
               "criteria": [
                 {
-                  "text": "A historical node is not automatically current disease; document treatment/clearance and ≥6 months without recurrence before exception consideration.",
+                  "text": "Confirm complete removal, the site involved and at least 6 months without recurrence before exception consideration. Previously involved nodes may qualify after clearance; extrahepatic solid-organ metastasis history does not.",
                   "refs": [
                     "N-net"
                   ]
@@ -3380,7 +3380,7 @@
           ],
           "stops": [
             {
-              "text": "Active extrahepatic progression, including Ga-68-positive metastatic nodes, requires transplant-listing review; NLRB guidance advises delisting. It describes lung or bone metastases as permanent exclusions from this NET transplant selection framework.",
+              "text": "Current extrahepatic disease prevents proceeding under this pathway. For progression while listed, NLRB guidance advises delisting. Cleared eligible disease may be reconsidered after at least 6 months without recurrence; extrahepatic solid-organ metastases, including lung or bone, remain excluded.",
               "refs": [
                 "N-net"
               ]
@@ -10079,26 +10079,26 @@
         },
         {
           "id": "spread",
-          "label": "Extrahepatic disease history and current status?",
+          "label": "Extrahepatic metastases: current status and history?",
           "options": [
             {
               "value": "none",
-              "label": "No active or prior excluded extrahepatic site",
+              "label": "No extrahepatic metastases, now or previously",
               "details": []
             },
             {
               "value": "cleared",
-              "label": "Permitted prior extrahepatic disease now cleared",
+              "label": "Prior extrahepatic disease removed; no current disease or solid-organ metastasis history",
               "details": []
             },
             {
               "value": "active",
-              "label": "Active extrahepatic progression",
+              "label": "Current extrahepatic disease; no solid-organ metastasis history",
               "details": []
             },
             {
               "value": "solid",
-              "label": "Lung or bone metastasis history",
+              "label": "Solid-organ metastases now or previously, including lung or bone",
               "details": []
             },
             {
@@ -10110,8 +10110,22 @@
           "refs": [
             "N-net"
           ],
-          "help": "Confirm anatomic and somatostatin-receptor functional staging. A treated node is different from an active metastatic node; lung/bone exclusions remain separate.",
-          "criteria": []
+          "help": "Assess current metastatic spread and previously treated sites separately.",
+          "criteria": [
+            {
+              "title": "Requirements for transplant consideration",
+              "items": [
+                "No current extrahepatic metastases on anatomic and somatostatin-receptor functional staging.",
+                "After removal of eligible extrahepatic disease, including previously involved nodes: at least 6 months without recurrence before a MELD-exception request.",
+                "No history of extrahepatic solid-organ metastases, including lung or bone. Treatment response does not remove this exclusion from the NLRB guidance-supported route."
+              ],
+              "refs": [
+                "N-net"
+              ],
+              "show_for": []
+            }
+          ],
+          "criteriaOnly": true
         }
       ],
       "rules": [
@@ -10121,8 +10135,8 @@
           },
           "branch": null,
           "kind": "stop",
-          "title": "Review the treatment and transplant plan",
-          "text": "NLRB guidance describes lung or bone metastases as permanent exclusions from this NET transplant selection framework. Review nontransplant treatment options.",
+          "title": "Solid-organ metastasis history: outside this exception route",
+          "text": "NLRB guidance treats extrahepatic solid-organ metastases, including lung or bone, as permanent exclusions from the guidance-supported NET MELD-exception route, even after treatment. Review nontransplant treatment options with the NET team.",
           "refs": [
             "N-net"
           ]
@@ -10133,8 +10147,8 @@
           },
           "branch": null,
           "kind": "stop",
-          "title": "Review the treatment and transplant plan",
-          "text": "Active extrahepatic progression requires transplant-listing review; NLRB guidance advises delisting. Review the treatment plan with the NET team.",
+          "title": "Current extrahepatic disease: treat before reconsidering transplant",
+          "text": "Do not proceed toward transplantation while extrahepatic disease remains. Treat with the NET team; progression while listed requires listing review, and NLRB guidance advises delisting. Reconsideration after complete removal of eligible disease requires at least 6 months without recurrence; solid-organ metastasis history remains excluded.",
           "refs": [
             "N-net"
           ]
