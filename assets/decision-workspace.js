@@ -111,7 +111,7 @@
   const ahead=answer.querySelector('.ahead'),criteria=ahead?.querySelector('.rf-criteria'),related=answer.querySelector('.rf-related');
   const meta=data.topics[slug+'/'+related?.dataset.relatedFor];if(!ahead||!criteria||!related||!meta)return;
   const actual=[...criteria.querySelectorAll(':scope>ul>li')].map(n=>plain(n.textContent));
-  if(plain(ahead.querySelector('h3')?.textContent)!==plain(meta.title)||JSON.stringify(actual)!==JSON.stringify(meta.criteria.map(plain)))return;
+  if(plain(ahead.querySelector('h3')?.textContent)!==plain(meta.title)||JSON.stringify(actual)!==JSON.stringify(meta.criteria.map(c=>plain(window.RoadmapFlow?.criteriaText?.(c)||c))))return;
   const shortHeading=window.CompactTrailLabels?.roadmaps[slug+'/'+related.dataset.relatedFor]?.label;if(shortHeading)ahead.querySelector('h3').textContent=shortHeading;
   answer.classList.add('dw-ready','dw-roadmap');answer.dataset.workspaceKey=slug+'/'+related.dataset.relatedFor;
   ahead.prepend(make('p','dw-decision-kicker','Current decision'));

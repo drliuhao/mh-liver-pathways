@@ -61,7 +61,7 @@ def rebuild(path=ROOT / 'systemic/index.html'):
         if 'matrix.js' in src:
             script.set('src', f'matrix.js?v={VERSION}')
         if 'portal-navigation.js' in src:
-            script.set('src', f'/mh-liver-pathways/assets/portal-navigation.js?v={VERSION}')
+            script.set('src', f'/mh-liver-pathways/assets/portal-navigation.js?v=20261201-requirements1')
     main = page.xpath('//main')[0]
     main.set('class', (main.get('class') or '') + ' st-wrap')
 

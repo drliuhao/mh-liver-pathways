@@ -28,7 +28,7 @@ const ui=read('assets/decision-workspace.js');
 assert(ui.includes('middle.append(current,orders,result)'),'Original controls and results stay together');
 assert(ui.includes('tests.open=true;left.append(tests)'),'Original full checklist stays in input column without a duplicate findings list');
 assert(ui.includes('toolsColumn(step.owner'),'Protocol team is source-derived');
-assert(ui.includes('JSON.stringify(actual)!==JSON.stringify(meta.criteria.map(plain))'),'Roadmap metadata fails closed when criteria change');
+assert(ui.includes('JSON.stringify(actual)!==JSON.stringify(meta.criteria.map(c=>plain(window.RoadmapFlow?.criteriaText?.(c)||c)))'),'Roadmap metadata fails closed when criteria change');
 assert(ui.includes('previewLayout(content)'),'Read-ahead previews share the layout');
 assert(ui.includes('supplementalInputs(n)'),'Applicable safety checks appear in input column');
 assert(!/localStorage|sessionStorage|fetch\(|XMLHttpRequest|changeStagedAnswer|recordRiskFinding|dispatchEvent/.test(ui),'Presentation must not mutate findings or send patient data');

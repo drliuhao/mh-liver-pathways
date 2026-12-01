@@ -13,7 +13,7 @@ for(const [spread,kind] of [['none','advance'],['cleared','hold'],['active','sto
 }
 for(const primary of ['yes','no','unknown',''])for(const spread of ['active','solid'])assert.equal(R.evaluate(d.assistants['nelm/distribution'],{primary,spread},branches).kind,'stop');
 for(const spread of ['unknown',''])assert.notEqual(R.evaluate(d.assistants['nelm/distribution'],{primary:'yes',spread},branches).kind,'advance');
-const js=read('assets/transplant-workspace.js');assert(js.includes('!q.criteriaOnly'));assert(js.includes("'Possible findings'"));assert(js.includes('alternatives, not requirements to meet together'));
+const js=read('assets/transplant-workspace.js');assert(js.includes('window.PathwayCriteria?.entries'));assert(!js.includes("make('p','tw-criterion-question',q.label)"));assert(!js.includes("make('ul', 'tw-categories')"));
 assert(read('assets/roadmap-flow.js').includes('Some findings describe alternative presentations'));
-for(const p of d.index){const html=read('transplant/'+p.slug+'/index.html');assert(html.includes('20261201-criteria1'));const embedded=JSON.parse(html.match(/<script[^>]*id="protocol-data"[^>]*>([\s\S]*?)<\/script>/)[1]);assert.deepEqual(embedded.assistants,d.assistants);}
+for(const p of d.index){const html=read('transplant/'+p.slug+'/index.html');assert(html.includes('20261201-requirements1'));const embedded=JSON.parse(html.match(/<script[^>]*id="protocol-data"[^>]*>([\s\S]*?)<\/script>/)[1]);assert.deepEqual(embedded.assistants,d.assistants);}
 console.log('PASS: eligibility separate from alternatives; all NET histories, unknowns and exclusion precedence; shared rendering and seven embedded pathways consistent.');

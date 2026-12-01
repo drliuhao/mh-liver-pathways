@@ -830,7 +830,7 @@
     "hcc/data/critique.json": "f2172bd11de5f8daf52ce948117d319c83c53b21b980708ebf6a6e848dd383d2",
     "hcc/data/lrt_matrix.json": "c9278424c37fdf48489e2cfe3664a74d9090ff9f3dc3321cdce33c372c83c032",
     "hcc/data/lrt_refs.json": "ef2b4ac5fb729074748728a56f6a2ae4b5654a34f9eb8182e80086a8c9d03773",
-    "hcc/index.html": "99d401434be642667822c6f79e58d79348c4e86105f64e219de24db05ea9205f",
+    "hcc/index.html": "a5c85c11d5e16d843c4219fdb1cea999a0d9991857197ecb7221f04d43e3eadd",
     "hilar/data/critique.json": "ddb38514eebfad4c65f48b899486ecc880eff9f6c5c97232b66288da6a0406cd",
     "hilar/data/pathway.json": "1c8355b52aabd25e449f1a9a96e0105f3337230028c635cd68ef9c364fa79b30",
     "icca/data/critique.json": "eb4eaeb16aa74b490e0fb80d59ba602078c239c07795cdb58cb91b99988e78e3",
@@ -839,7 +839,7 @@
     "icca/data/pathway.json": "e461329f6caf3f5ceb0f54bfe15b7ec5d6a99f3a3c24fca09f0b5cd40e29a171",
     "incidental/data/critique.json": "bc0e12a34bd5761080e06ba2545619f767bc49635b7b1fdf5950be0fafa9c385",
     "incidental/data/pathway.json": "5e5b550ee99d00996eab36c8d154539e1f5ff34328cc856b44cfa03cb4082f8e",
-    "lrt/index.html": "259ed428fe1ed1a25f3e4809a146c6eb884cc7d7b4911544c92ee10000fecfa2",
+    "lrt/index.html": "29a4d90c92f18473cff3acf40f589730b2f29f2a0a100b0b569ccf45b51fdb98",
     "lrt/matrix.json": "afa468d361bfba9a1fc944d1e085b9ed94efdb5093eabfb54dae75a285b4a3a6",
     "nelm/data/critique.json": "7dc108a430301a2b35b6108e54429c967148900e7972039c347ed4d6e6a1f065",
     "nelm/data/lrt_matrix.json": "c9278424c37fdf48489e2cfe3664a74d9090ff9f3dc3321cdce33c372c83c032",
@@ -863,9 +863,9 @@
     "lrt/comparisons.json": "228faa89e20fb14b2f743b405321f2964a123e975a9a984de78752788baea3f7",
     "assets/lrt-comparisons.js": "0f31375b60e641a03ce896cbe9e5fe82eb9a4e891021b5467795702e6f84c038",
     "tools/build_lrt_comparisons.py": "5a8ad25405d3daf77c9e932daf3d5dec526360a16aaef85ac40921ac39cf0f97",
-    "crlm/index.html": "720b2677008d3aa8f57a5d4bc2a4b0feb5dd4c51da731768e9b8a67828db2246",
-    "icca/index.html": "e56a880dd490a556bc16e8e1009237730ef66e226469030f7a4141878f589160",
-    "nelm/index.html": "12e050823d532f16f80b41cbe483bcba5c3682972e19df1bfce06c909f5ed5d7",
+    "crlm/index.html": "c6439ce9448738894f08cc1bb2fc0ca7d5cfeb0f12aa8de09adc4754444e484a",
+    "icca/index.html": "d409994af928c7634a454fc93d0f478619ce28dee8829fe6f8bf34e86409a9cc",
+    "nelm/index.html": "1aa7c1254c1204f281ea60605d94baefa94cc4fdfd956df1aa1dd3eb304bac8f",
     "tools/lrt_pairwise_layout.py": "ae5a3ea9a77f24aa740efefc62a7c823de1f01c6fdcbfa024bcc1aadfa8e9f2a",
     "tools/lrt_screen_summary.py": "25abc3308b7d4b5209fa60af980d2329c4fcc7151a68fe786e5397e28983c697",
     "tools/hcc_waitlist_comparisons.json": "b904eb05b04adcacacc0b5fd105b970e971753213862252f833ba17864e9e5ac",
@@ -879,7 +879,10 @@
     "assets/contextual-copy.js": "a0d19a2798ad453a721147e27f324ccdf6be5907bdee42addf8a63798986309b",
     "tools/systemic_evidence_rows.json": "4893c6958d59521071c80f8b3c8a990942774feae063c90b79752fd94fd6f855",
     "assets/document-references.js": "55e70fb916ccb69292debf6267766e4e5c3d394a085443faec9140dcfbd959ab",
-    "tools/transplant_sections/hcc.json": "b4f0cf0361416157ceee67375bec7a1a9ee28318e81fed438b0b8009f75eeadf"
+    "tools/transplant_sections/hcc.json": "b4f0cf0361416157ceee67375bec7a1a9ee28318e81fed438b0b8009f75eeadf",
+    "assets/pathway-criteria-data.js": "02bb1c1ade15fbb38249e7e3b8f0e1ca4ae3dc5b9a683e68b670215f1eb68401",
+    "tools/pathway_criteria_reviewed.json": "ef9de793e41e154bb83e4c04c399caa375c10b2545be072d056766c424ede348",
+    "tools/roadmap_criteria_copy.json": "c3ae227b21be6d5cc92e213dc1e295a15c79851387f03a27b10177026f5f411d"
   },
   "verification_limits": "Review covers design, population, key outcomes, relevant tables/figures and clinical limitations in 34 downloaded papers. It is not an every-statement or every-supplement audit. Nine modified Word sections rendered separately and in the full documents. All 40 comparative PPT cards rendered; all 12 clinically changed cards inspected visually. Twenty modified decks passed package/layout/import checks. All pre-comparative slide, chart, table, media and workbook parts remain byte-identical to the V18 base. Prior comparative cards were replaced in place, not duplicated. Unchanged documents and slides were not re-reviewed in full.",
   "counts": {
@@ -1069,8 +1072,8 @@
   },
   "presentation_review": {
     "date": "2026-12-01",
-    "package": "NET_Criteria_Clarity_Release_2026-12-01",
-    "reason": "Alternative findings distinguished from requirements. NET wording reconciled with existing standard-pathway text. Clinical document and evidence-deck files retained unchanged.",
+    "package": "Decision_Requirements_Release_2026-12-01",
+    "reason": "Declarative criteria presentation for all 102 pathway assessment items and four roadmap instructions; existing clinical source data and Word/PPT positions retained.",
     "unchanged_word_files": 65,
     "unchanged_evidence_decks": 34
   }

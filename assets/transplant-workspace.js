@@ -251,22 +251,26 @@
   function criteriaCard(step) {
     const config = data.assistants?.[slug + '/' + step.id];
     const box = make('section', 'tw-static-criteria');
-    box.append(make('h4', 'tw-kicker', 'Findings & criteria'));
-    box.append(make('p', 'tw-logic', 'Possible findings are alternatives, not requirements to meet together. Results & next steps shows the action for each finding.'));
+    box.append(make('h4', 'tw-kicker', 'Criteria and requirements'));
+    box.append(make('p', 'tw-logic', 'Requirements and definitions for this decision. The result cards below show the corresponding next steps.'));
     const list = make('div', 'tw-criteria-table');
     const refs = new Set();
     for (const q of config?.questions || []) {
       const row = make('section', 'tw-criterion'); row.dataset.criterion = q.id;
-      const short = window.CompactTrailLabels?.core[slug + '/' + step.id + '/' + q.id];
-      row.append(make('h5', '', short?.label || q.label));
+      const display = window.PathwayCriteria?.entries[slug + '/' + step.id + '/' + q.id];
       const body = make('div', 'tw-criterion-body');
-      if(!q.help && !(q.options||[]).some(o=>o.value!=='unknown'&&!['Yes','No'].includes(o.label)))body.append(make('p','tw-criterion-question',q.label));
-      if (q.help) body.append(make('p', 'tw-assess-help', q.help));
-      const choices = (q.options || []).filter(o => o.value !== 'unknown');
-      if (!q.criteriaOnly && choices.some(o => !['Yes','No'].includes(o.label))) {
-        body.append(make('p', 'tw-finding-label', 'Possible findings'));
-        const ul = make('ul', 'tw-categories');
-        choices.forEach(o => {const li = make('li', '', o.label); for(const d of o.details || []) li.append(make('p','',typeof d==='string'?d:d.text||''));ul.append(li);}); body.append(ul);
+      if (display) {
+        row.append(make('h5', '', display.title));
+        if (display.items.length) {
+          const ul = make('ul', 'tw-requirements');
+          for (const item of display.items) ul.append(make('li', '', item));
+          body.append(ul);
+        }
+        if (q.help && !display.suppressHelp && !display.items.includes(q.help)) body.append(make('p', 'tw-assess-help', q.help));
+      } else {
+        // Never substitute a yes/no prompt for a missing clinical requirement.
+        row.append(make('h5', '', 'Criteria unavailable'));
+        body.append(make('p', 'tw-caution', 'Open the cited protocol before using this decision.'));
       }
       for(const c of q.criteria || []) {
         const definition = make('section','tw-definition'); definition.append(make('h6','',c.title));
@@ -285,16 +289,6 @@
     box.append(list);
     if(slug==='pcca' && step.id==='phenotype') {
       box.querySelector('.tw-logic').textContent='All of the following are needed for protocol entry review; program acceptance and allocation approval remain separate.';
-      const required={
-        size:'No discrete mass, or one mass <3 cm in radial diameter.',
-        unresectable:'Unresectable because of anatomy or underlying liver disease.',
-        spread:'No confirmed regional nodal disease and no intrahepatic or extrahepatic metastases.',
-        diagnosis:'Accepted diagnostic basis and no transperitoneal aspiration or biopsy of the primary tumor.'
-      };
-      for(const row of list.querySelectorAll('.tw-criterion')) {
-        const body=row.querySelector('.tw-criterion-body');body.querySelectorAll(':scope>.tw-criterion-question,:scope>.tw-categories,:scope>.tw-finding-label').forEach(n=>n.remove());
-        body.prepend(make('p','tw-key-rule',required[row.dataset.criterion]));
-      }
     }
     if(slug==='pcca' && ['diagnosis','phenotype'].includes(step.id)) {
       const note = make('aside','tw-timing-note');
@@ -325,7 +319,14 @@
       const criteria = Object.entries(r.when).map(([qid, values]) => {
         const q = config.questions.find(q => q.id === qid);
         const choices = (Array.isArray(values) ? values : [values]).map(v => q.options.find(o => o.value === v));
-        return {text: q.label + ' ' + choices.map(o => o.label).join(' OR '), refs: q.refs || [], children: []};
+        const display = window.PathwayCriteria?.entries[slug + '/' + step.id + '/' + qid];
+        const title = display?.title || 'Finding';
+        const text = choices.map(o => {
+          if (!['Yes','No'].includes(o.label)) return title + ': ' + o.label;
+          const qualifying = (slug==='hca' && step.id==='standard-care' && qid==='bleeding') || (slug==='pcca' && qid==='biopsy') ? 'no' : 'yes';
+          return (o.value===qualifying ? 'Meets criterion: ' : 'Does not meet criterion: ') + (display?.condition || display?.items[0] || title);
+        }).join(' OR ');
+        return {text, refs: q.refs || [], children: []};
       });
       results.push([{kind:r.kind,title:r.title,action:r.text,criteria,refs:r.refs},null,ri]);
     });
