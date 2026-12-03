@@ -9,7 +9,7 @@ for(const [key,c] of Object.entries(D.assistants))for(const q of c.questions){
 assert.equal(count,102);assert.equal(Object.keys(M.entries).length,count);
 const primary=M.entries['nelm/distribution/primary'];assert(primary.items.some(x=>x.includes('primary tumor must be resected')));assert(primary.items.some(x=>x.includes('remain unresectable')));assert(primary.items.some(x=>x.includes('Before a MELD-exception request')));
 const body=read('assets/transplant-workspace.js');assert(!body.includes('q.label +'));assert(!body.includes("make('p','tw-criterion-question',q.label)"));assert(body.includes("'Criteria and requirements'"));assert(body.includes("'All of the following"));
-const nav=read('assets/portal-navigation.js');assert(nav.indexOf("'pathway-criteria-data.js'")<nav.indexOf("'transplant-workspace.js'"));assert(nav.includes("'assets/'+file+'?v=20261201-requirements1'"));
+const nav=read('assets/portal-navigation.js');assert(nav.indexOf("'pathway-criteria-data.js'")<nav.indexOf("'transplant-workspace.js'"));assert(nav.includes("'assets/'+file+'?v=20261203-hcc-conversion1'"));
 console.log('PASS: all 102 assessment items have source-guarded declarative criteria; NET primary treatment, resectability and exception timing explicit; required source data loads before rendering.');
 
 const replacements=JSON.parse(read('tools/roadmap_criteria_copy.json'));assert.equal(Object.keys(replacements).length,4);

@@ -7,7 +7,7 @@
 <meta name="description" content="Hepatocellular carcinoma — Memorial Hermann system roadmap v0.9, draft under development.">
 <title>Memorial Hermann HCC Roadmap</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;display=swap">
-<link rel="stylesheet" href="../assets/portal-navigation.css?v=20261125-alignment1"><script src="../assets/portal-navigation.js?v=20261201-requirements1" defer></script><link rel="stylesheet" href="/mh-liver-pathways/assets/roadmap-evidence.css?v=20261125-alignment1"><script src="/mh-liver-pathways/assets/document-references.js?v=20261125-alignment1"></script><script src="/mh-liver-pathways/assets/roadmap-evidence.js?v=20261125-alignment1"></script><link rel="stylesheet" href="../assets/clarity-presentation.css?v=20261125-alignment1"><script src="../assets/clarity-presentation.js?v=20261125-alignment1"></script></head>
+<link rel="stylesheet" href="../assets/portal-navigation.css?v=20261203-hcc-conversion1"><script src="../assets/portal-navigation.js?v=20261203-hcc-conversion1" defer></script><link rel="stylesheet" href="/mh-liver-pathways/assets/roadmap-evidence.css?v=20261203-hcc-conversion1"><script src="/mh-liver-pathways/assets/document-references.js?v=20261203-hcc-conversion1"></script><script src="/mh-liver-pathways/assets/roadmap-evidence.js?v=20261203-hcc-conversion1"></script><link rel="stylesheet" href="../assets/clarity-presentation.css?v=20261203-hcc-conversion1"><script src="../assets/clarity-presentation.js?v=20261203-hcc-conversion1"></script></head>
 <body>
 <style>
 /* Layout: a decision strip on top, a stage answer below it, then topic sections, then the evidence library everything links back into. */
@@ -345,10 +345,10 @@ footer p + p{margin-top:8px}
 }
 @media (prefers-reduced-motion:reduce){ *{transition:none !important} }
 </style>
-<link rel="stylesheet" href="../assets/lrt-comparisons.css?v=20261125-alignment1">
-<script defer src="../assets/lrt-comparisons.js?v=20261125-alignment1"></script>
-<link rel="stylesheet" href="../assets/roadmap-flow.css?v=20261125-alignment1">
-<script src="../assets/roadmap-flow.js?v=20261201-requirements1"></script>
+<link rel="stylesheet" href="../assets/lrt-comparisons.css?v=20261203-hcc-conversion1">
+<script defer src="../assets/lrt-comparisons.js?v=20261203-hcc-conversion1"></script>
+<link rel="stylesheet" href="../assets/roadmap-flow.css?v=20261203-hcc-conversion1">
+<script src="../assets/roadmap-flow.js?v=20261203-hcc-conversion1"></script>
 
 <header class="top">
   <div class="devbar">Clinical review draft · Not approved institutional policy · Not an automated eligibility tool.</div>
@@ -866,7 +866,11 @@ const REF = {
   "40201962": ["#HOPE4LIVER one year", "Liver-directed", "One-year follow-up. PMID 40201962."],
   "26628466": ["Wahl 2016", "Radiotherapy", "Wahl et al. SBRT versus RFA. J Clin Oncol 2016. PMID 26628466."],
   "28257902": ["Sapisochin 2017", "Radiotherapy", "Sapisochin et al. SBRT versus TACE or RFA as a bridge to transplant. J Hepatol 2017."],
-  "28799575": ["Mohamed 2016", "Radiotherapy", "Mohamed et al. Bridge to transplantation with different liver-directed treatments. Adv Radiat Oncol 2016."]
+  "28799575": ["Mohamed 2016", "Radiotherapy", "Mohamed et al. Bridge to transplantation with different liver-directed treatments. Adv Radiat Oncol 2016."],
+ "42624156":["TALENTOP","Resection & recurrence","Sun et al. Lancet. 2026. PMID 42624156. DOI 10.1016/S0140-6736(26)01252-3."],
+ "41820518":["GUIDANCE002","Resection & recurrence","Yang et al. Communications Medicine. 2026. PMID 41820518. DOI 10.1038/s43856-025-01303-w."],
+ "37730273":["Lenvatinib–PD-1 conversion","Resection & recurrence","Zhang et al. J Immunother Cancer. 2023. PMID 37730273. DOI 10.1136/jitc-2023-007366."],
+ "43025725":["LIFT-HCC-1","Transplant & downstaging","Rezaee-Zavareh et al. Clin Gastroenterol Hepatol. 2026. PMID 43025725. DOI 10.1016/j.cgh.2026.09.058."]
 };
 const NONPM = {
   "doc-imfinzi-label": ["FDA durvalumab label", "Guidelines & policy", "IMFINZI US prescribing information, 2026; section 1.4. HCC indication in combination with tremelimumab; de novo monotherapy is not the labeled regimen.", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761069s059lbl.pdf"],
@@ -990,7 +994,7 @@ const STAGES = [
   alt:[{t:"Consider external beam radiotherapy for selected liver-dominant or portal-vein tumor invasion control, coordinated with systemic treatment.", l:"Reasonable", g:"B", refs:["39699905","29543938","34688956"],
        pref:"Liver-dominant control, portal-vein tumour thrombus, or symptom control, where the anatomy is liver-confined, reserve is preserved and dosimetry is feasible.",
        avoid:"Do not delay or displace an indicated systemic treatment for an unproven combination. Record the local-control or symptom goal, liver and adjacent-organ dose constraints, and the coordinated systemic treatment schedule.",
-       note:"RTOG 1112 tested SBRT plus sorafenib: the primary survival endpoint was not met (HR 0.77, 90% CI 0.59–1.01, one-sided p=0.06); 13/85 assigned to the combination and 3/92 assigned to sorafenib never received sorafenib. The Asan trial tested TACE plus radiotherapy instead of sorafenib, with estimated 90.7% comparator crossover by 24 weeks. Neither establishes benefit from adding EBRT to a modern immunotherapy backbone, and neither tested Y90."}],
+       note:"RTOG 1112 tested SBRT plus sorafenib: the primary survival endpoint was not met (HR 0.77, 90% CI 0.59–1.01, one-sided p=0.06); 13/85 assigned to the combination and 3/92 assigned to sorafenib never received sorafenib. The Asan trial tested TACE plus radiotherapy instead of sorafenib, with estimated 90.7% comparator crossover by 24 weeks. Neither establishes benefit from adding EBRT to a modern immunotherapy backbone, and neither tested Y90."},{"t": "After disease control on systemic treatment, reassess selected liver-limited HCC for resection.", "l": "Reasonable", "g": "B", "refs": ["42624156", "37730273"], "pref": "HPB multidisciplinary review confirms R0 feasibility, sufficient functional liver remnant and acceptable operative risk. TALENTOP studied Child-Pugh A, ECOG 0–1 patients with macrovascular invasion and no extrahepatic spread, randomized after partial response or stable disease on induction atezolizumab–bevacizumab.", "avoid": "Do not extrapolate to all patients starting systemic therapy, decompensated cirrhosis, or transplantation after extrahepatic disease. Surgery adds perioperative risk; overall-survival benefit is not established.", "note": "Among 201 randomized patients, independent-review median time to treatment failure was 20.4 versus 11.8 months; HR 0.60 (95% CI 0.39–0.91), P=.015. Follow-up was 18.4 months. Overall survival was immature: HR 0.67 (0.35–1.29); no established OS benefit. 31/56 (55.4%) met conversion criteria; 21/56 (37.5%) underwent protocol-defined conversion resection. R0: 18/21 (85.7%); pCR: 8/21 (38.1%). These equal 18/56 (32.1%) and 8/56 (14.3%) of all enrolled patients."}],
   avoid:[{t:"Do not routinely add Y90 to systemic therapy.", l:"Avoid", g:"D", refs:["37199193","39690085"],
          note:"Systemic therapy remains the advanced-HCC backbone. The benefit of adding Y90 to modern systemic therapy is unestablished; SBRT-plus-sorafenib and TACE-plus-radiotherapy results do not establish that benefit. Consider a clinical trial. Any proposed local off-trial combination remains pending institutional protocol approval under HCC-D21. This does not make selected EBRT trial-only or prohibit every individualized Y90 local-control treatment."},
          {t:"Radioembolisation as a substitute for systemic therapy.", l:"Avoid", g:"", refs:["29107679","29498924"]},
@@ -1053,7 +1057,7 @@ const TOPICS = [
 
 {id:"cure", name:"Curative", html:`
 <div class="card">
-  <h3>Resection</h3><p>For a solitary HCC ≥10 cm, establish whether complete resection could prolong life and leave a functioning remnant. Discuss upfront resection and prospective perioperative treatment when recurrence risk is high. Agree on when to restage and what would preclude surgery. If transplantation remains plausible, involve the transplant team before checkpoint inhibition. Allocation, graft rejection risk and immunosuppression require separate assessment. <a href="perioperative-evidence.html">Large resectable HCC: Hwang, NEO-START and CARES-009</a></p>
+  <h3>Resection</h3><p>After disease control on systemic therapy, reassess selected liver-limited HCC with an HPB surgeon for complete resection, functional remnant and operative risk. TALENTOP supports a resection strategy in patients with partial response or stable disease who remained resectable after induction; it does not establish an overall-survival benefit or transplant eligibility. <a href="perioperative-evidence.html#study-42624156">Conversion and perioperative evidence</a></p><p>For a solitary HCC ≥10 cm, establish whether complete resection could prolong life and leave a functioning remnant. Discuss upfront resection and prospective perioperative treatment when recurrence risk is high. Agree on when to restage and what would preclude surgery. If transplantation remains plausible, involve the transplant team before checkpoint inhibition. Allocation, graft rejection risk and immunosuppression require separate assessment. <a href="perioperative-evidence.html">Large resectable HCC: Hwang, NEO-START and CARES-009</a></p>
   <p class="kicker"><span class="pill p-std">Standard</span> <span class="grade A">A</span> <span class="flag">EXPERTISE</span> &nbsp; Localised HCC with technically complete resection, adequate future remnant, preserved function and acceptable portal-hypertension risk.</p>
   <p>In selected multifocal or larger tumours, resectability is determined by expert hepatobiliary review rather than size alone. After resection, obtain multiphase liver imaging and chest imaging every 3–6 months and continue long-term surveillance, because recurrence risk persists indefinitely.</p>
   <div class="callout"><b>AASLD advises against routine neoadjuvant or adjuvant systemic therapy for resection or local ablation; use clinical trials.</b> The updated IMbrave050 analysis lost the recurrence-free survival signal seen at the first interim analysis (HR 0.90, 95% CI 0.72–1.12), with overall survival immature and numerically unfavourable (HR 1.26). {{37871608|41580093|39992051}}</div>
@@ -1108,7 +1112,7 @@ const TOPICS = [
    <tr><td><b>AFP rule</b></td><td>An AFP above 1,000 ng/mL blocks the standard exception until it falls below 500 ng/mL following locoregional therapy. After a prior AFP above 1,000, an AFP of 500 ng/mL or higher at any time after treatment requires NLRB review. If AFP was 1,000 ng/mL or lower at the initial request, a later rise above 1,000 prevents automatic extension. Record every AFP value with its date and the intervening treatment.</td><td class="small">OPTN policy — verify current text</td></tr>
    <tr><td><b>Macrovascular invasion or extrahepatic spread</b></td><td>Excludes the standardized HCC exception. NLRB guidance permits consideration of selected treated primary portal-vein branch invasion or ruptured HCC after at least 12 months of stability; main portal-vein or hepatic-vein invasion remains a contraindication. See the <a href="../transplant/hcc/">transplant assessment pathway</a> for the separate nonstandard review. For prior proven nodal or distant HCC, see <a href="../transplant/hcc/#high-risk-hcc-b5">nodal disease and transplant eligibility</a>. In 105 recipients with noncirrhotic HCC, five-year survival was 17% with positive hilar nodes at transplant and 54% with negative nodes. Outcomes after previously proven nodal disease cleared were not reported. {{22521348}}</td><td class="small">OPTN policy and registry evidence</td></tr>
    <tr><td><b>Beyond the downstaging pool</b><br><span class="small muted">“all-comers”</span></td><td>Not an automatic exception route and not a recognised standard. Consider only for selected patients through transplant governance and the national liver review board, or within a clinical protocol, using sustained response and tumour biology rather than anatomy alone. Outcomes must be tracked prospectively.</td><td class="small">Local policy + registry</td></tr>
-   <tr><td><b>Checkpoint exposure before transplant</b></td><td>Does not categorically exclude transplant, but the rejection risk and the required washout interval are unresolved; reported allograft rejection after pre-transplant checkpoint exposure is substantial and has been fatal. Require transplant-specific multidisciplinary review and a documented washout and immunosuppression plan agreed <b>before</b> the first dose, not after. For routine bridging, use feasible liver-directed treatment. The small randomized studies have not shown a gain in transplant receipt from systemic treatment. {{25957784}} {{24681342}} {{38995162}} <span class="flag">TX-TIMING</span></td><td class="small">Evidence (low) + local policy</td></tr>
+   <tr><td><b>Checkpoint exposure before transplant</b></td><td>Does not categorically exclude transplant, but the rejection risk and the required washout interval are unresolved; reported allograft rejection after pre-transplant checkpoint exposure is substantial and has been fatal. Require transplant-specific multidisciplinary review and a documented washout and immunosuppression plan agreed <b>before</b> the first dose, not after. For routine bridging, use feasible liver-directed treatment. LIFT-HCC-1 adds recipient-only safety data: rejection occurred in 19% of 408 ICI-exposed recipients. Longer washout was associated with less rejection, but no interval guarantees safety; full-text appraisal remains pending. {{43025725}} The small randomized studies have not shown a gain in transplant receipt from systemic treatment. {{25957784}} {{24681342}} {{38995162}} <span class="flag">TX-TIMING</span></td><td class="small">Evidence (low) + local policy</td></tr>
    <tr><td><b>Post-transplant checkpoint blockade</b></td><td><span class="pill p-avoid">Avoid</span> outside exceptional governance review. Pooled series report graft rejection in a substantial minority with appreciable graft loss and mortality. {{36102312}}</td><td class="small">Evidence (low)</td></tr>
   </tbody></table></div>
   <p style="margin-top:12px"><b>Refer early</b> — when within Milan criteria, when the downstaging pool may apply, or when recurrent HCC combined with the severity of the underlying liver disease makes resection or ablation a poor long-term solution. Repeated locoregional procedures while transplant referral is pending can delay assessment and reduce liver reserve. Refer early.</p>
@@ -1756,12 +1760,12 @@ document.getElementById("mcards").addEventListener("click", e=>{
 
 /* the critique store loads on its own and re-renders the library when it lands,
    so a missing or slow file never holds up the rest of the page */
-fetch("data/critique.json?v=20261125-alignment1").then(r=>r.ok?r.json():{}).catch(()=>({}))
+fetch("data/critique.json?v=20261203-hcc-conversion1").then(r=>r.ok?r.json():{}).catch(()=>({}))
   .then(c=>{ CRIT = c || {}; renderEv(); });
 
 Promise.all([
-  fetch("../lrt/matrix.json?v=20261125-alignment1").then(r=>r.json()),
-  fetch("data/lrt_refs.json?v=20261125-alignment1").then(r=>r.json())
+  fetch("../lrt/matrix.json?v=20261203-hcc-conversion1").then(r=>r.json()),
+  fetch("data/lrt_refs.json?v=20261203-hcc-conversion1").then(r=>r.json())
 ]).then(([mx, refs])=>{
   MX = mx;
   renderTierLegend(); renderCards(); renderCell();

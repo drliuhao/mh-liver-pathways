@@ -979,17 +979,66 @@
         "37774329"
       ],
       "links": []
+    },
+    {
+      "id": "hcc-conversion-resection",
+      "tumors": [
+        "hcc"
+      ],
+      "setting": "perioperative",
+      "title": "Reassess resection after systemic disease control",
+      "position": "Selected HPB multidisciplinary assessment",
+      "who": "Controlled liver-limited disease with feasible complete resection, sufficient liver reserve and acceptable operative risk. TALENTOP randomized selected patients after induction, not all patients starting treatment.",
+      "evidence": "TALENTOP: Among 201 randomized patients, independent-review median time to treatment failure was 20.4 versus 11.8 months; HR 0.60 (95% CI 0.39–0.91), P=.015. Follow-up was 18.4 months. Overall survival was immature: HR 0.67 (0.35–1.29); no established OS benefit. Zhang phase II: 31/56 (55.4%) met conversion criteria; 21/56 (37.5%) underwent protocol-defined conversion resection. R0: 18/21 (85.7%); pCR: 8/21 (38.1%). These equal 18/56 (32.1%) and 8/56 (14.3%) of all enrolled patients.",
+      "limits": "TALENTOP enrolled Child-Pugh A, ECOG 0–1 HCC with macrovascular invasion and no extrahepatic disease. Only 201/489 induction-treated patients were randomized; the trial compared complete treatment strategies, with immature overall survival. Grade 3–4 treatment-related adverse events were 39% versus 21%, with two treatment-related deaths in the surgical strategy. Zhang was single-arm and included extrahepatic disease; grade ≥3 treatment-related adverse events occurred in 24/56 (42.9%). Neither study supports routine surgery for every responder or transplantation outside existing eligibility.",
+      "transplant": "Conversion to resection is separate from downstaging for transplantation. These studies do not change transplant eligibility or allocation.",
+      "refs": [
+        "42624156",
+        "37730273"
+      ],
+      "links": [
+        [
+          "Detailed resection evidence",
+          "../hcc/perioperative-evidence.html#study-42624156"
+        ]
+      ]
+    },
+    {
+      "id": "hcc-perioperative-triple",
+      "tumors": [
+        "hcc"
+      ],
+      "setting": "perioperative",
+      "title": "Neoadjuvant TACE plus immunotherapy and antiangiogenic therapy",
+      "position": "Investigational perioperative strategy",
+      "who": "Initially resectable intermediate/advanced HCC in specialist or trial discussion; not routine transplant bridging.",
+      "evidence": "GUIDANCE002: Whole-cohort OS association: HR 0.70 (95% CI 0.53–0.92); 3-year OS 52.9% versus 49.3%. Only 106/205 (51.7%) received subsequent surgery; 16/205 (7.8%) lost resectability through progression.",
+      "limits": "Retrospective, initially resectable population with heterogeneous regimens, residual confounding and substantial selection for surgery. Approximately one-third had grade 3–4 adverse events; postoperative morbidity was higher after neoadjuvant treatment. Control-group EFS medians differ between the abstract and main Results. These data do not establish that delaying otherwise suitable resection, or TACE alone, improves survival.",
+      "transplant": "These are resection data, not transplant-bridging or transplant-safety evidence.",
+      "refs": [
+        "41820518"
+      ],
+      "links": [
+        [
+          "Detailed appraisal",
+          "../hcc/perioperative-evidence.html#study-41820518"
+        ]
+      ]
     }
   ],
   "safety": [
     [
       "Checkpoint inhibitors",
       "Review solid-organ transplant history, unresolved immune toxicity, significant autoimmune disease, immunosuppression and infection. These are different clinical situations; obtain oncology/transplant input rather than treating them as one blanket label contraindication.",
-      "After liver transplantation, rejection and graft loss are major concerns. Before transplantation, no washout interval guarantees safety.",
+      "After liver transplantation, rejection and graft loss are major concerns. Before transplantation, no washout interval guarantees safety. Rejection occurred in 19% overall. Washout >90 days was associated with lower rejection risk: adjusted subdistribution HR 0.49 (95% CI 0.26–0.93). This is an association, not a guaranteed safe washout interval. Abstract-level appraisal; recipient outcomes cannot estimate waitlist benefit.",
       [
         [
           "HCC immunotherapy / transplant review",
           "/mh-liver-pathways/transplant/hcc/#high-risk-hcc-b3"
+        ],
+        [
+          "LIFT-HCC-1 · PMID 43025725",
+          "https://pubmed.ncbi.nlm.nih.gov/43025725/"
         ]
       ]
     ],

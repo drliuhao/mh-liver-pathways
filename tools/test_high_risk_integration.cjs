@@ -61,7 +61,7 @@ for(const p of data.index){
  const ids=[...full.matchAll(/ id="([^"]+)"/g)].map(x=>x[1]);
  assert.equal(new Set(ids).size,ids.length,p.slug+' duplicate IDs');
 }
-assert.equal(count,26);assert.equal(h.readiness.length,4);assert.equal(Object.keys(h.sources).length,146);
+assert.equal(count,26);assert.equal(h.readiness.length,4);assert.equal(Object.keys(h.sources).length,147);
 for(const r of h.readiness)checkEvidenceCard('hcc',r);
 for(const r of Object.values(h.sources)){
  if(r.doi){assert(r.author&&r.journal&&r.year&&r.pmid,r.key);assert(decodeURIComponent(r.tmc).includes(r.doi),r.key);}

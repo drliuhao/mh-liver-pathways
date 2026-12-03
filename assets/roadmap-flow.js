@@ -3,7 +3,7 @@
  'use strict';
  const root=new URL('../',document.currentScript.src),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  let state=null,links=null,configLoaded=false;
- const configPromise=fetch(new URL('assets/roadmap-links.json?v=20261125-alignment1',root)).then(r=>{if(!r.ok)throw Error('Navigation unavailable');return r.json();}).catch(()=>null);
+ const configPromise=fetch(new URL('assets/roadmap-links.json?v=20261203-hcc-conversion1',root)).then(r=>{if(!r.ok)throw Error('Navigation unavailable');return r.json();}).catch(()=>null);
  const title=s=>s.name.replace(/^\d+\s*·\s*/, '');
  const criteriaCopy = {"What would have to change for resection to become possible is recorded alongside the plan": "Document the anatomic or treatment-response changes needed to make resection feasible.", "What this institution can actually deliver confirmed — pump, personalised dosimetry, device and radiopharmaceutical availability, payer authorisation": "Confirm local treatment capability: pump services, personalised dosimetry, device and radiopharmaceutical availability, and payer authorisation.", "The question the aspirate is meant to answer stated first — is it mucinous, or does it harbour advanced neoplasia?": "Specify the purpose of cyst-fluid analysis: identifying mucinous lineage, advanced neoplasia, or both.", "Which component predominates, stated as a proportion where the specimen allows it": "Report the predominant histologic component and its proportion when the specimen permits."};
  const criteriaText = text => criteriaCopy[text] || text;

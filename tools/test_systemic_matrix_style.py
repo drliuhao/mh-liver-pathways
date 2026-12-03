@@ -25,6 +25,22 @@ refs = json.loads((ROOT / 'systemic/references.json').read_text())
 rows = json.loads((ROOT / 'tools/systemic_evidence_rows.json').read_text())
 norm = lambda s: ' '.join(s.split())
 
+# Explicitly approved December 3 additions; existing external links remain protected.
+ADDED_CARDS = {'hcc-conversion-resection', 'hcc-perioperative-triple'}
+ADDED_PMIDS = ['42624156','41820518','37730273','43025725']
+def added_links():
+    out=[]
+    for c in matrix['cards']:
+        if c['id'] not in ADDED_CARDS: continue
+        for pm in c['refs']:
+            r=refs[pm];out += [r['pubmed'],'https://doi.org/'+r['doi'],r['tmc']]
+        out += [u for _,u in c['links']]
+    for pm in ADDED_PMIDS:
+        r=refs[pm];out += [r['pubmed'],'https://doi.org/'+r['doi'],r['tmc']]
+    out += ['https://pubmed.ncbi.nlm.nih.gov/43025725/']
+    return out
+
+
 assert page.get('data-systemic-layout') == 'lrt-matrix'
 ids = {e.get('id') for e in page.xpath('//*[@id]')}
 cards = {c['id']: c for c in matrix['cards']}
@@ -65,12 +81,13 @@ assert not page.xpath('//details[@open]')
 # Matrix: tumor rows × setting columns, every original cell entry kept.
 table = page.xpath('//table[@class="therapy-matrix"]')[0]
 assert len(table.xpath('./tbody/tr')) == 9 and len(table.xpath('./thead/tr/th')) == 7
-assert len(table.xpath('.//div[@class="matrix-option"]')) == len(old.xpath('//table[@class="therapy-matrix"]//div[@class="matrix-option"]'))
+assert len(table.xpath('.//div[@class="matrix-option"]')) == len(old.xpath('//table[@class="therapy-matrix"]//div[@class="matrix-option"]')) + 2
 assert sorted(norm(x.text_content()) for x in table.xpath('.//span[@class="empty-cell"]')) == sorted(norm(x.text_content()) for x in old.xpath('//table[@class="therapy-matrix"]//span[@class="empty-cell"]'))
 before = Counter(u for u in old.xpath('//a/@href') if not u.startswith('#'))
 after = Counter(u for u in page.xpath('//a/@href') if not u.startswith('#'))
 for cid in ['crlm-conversion', 'hcc-tki', 'hcc-tace-combination', 'btc-adjuvant']:
     before.update(u for _, u in cards[cid]['links'])
+before.update(added_links())
 assert before == after, 'External source links changed beyond the recorded CAIRO5, HCC bridging, TACE-combination and biliary adjuvant guideline sources'
 for u in page.xpath('//a/@href'):
     if u.startswith('#'):
@@ -82,5 +99,5 @@ for row, node in zip(matrix['safety'],page.xpath('//details[@class="safety-discl
 for node in page.xpath('//article[@class="library-entry"]'):
     pm=next(u.rstrip('/').split('/')[-1] for u in node.xpath('.//a/@href') if 'pubmed.ncbi.nlm.nih.gov/' in u)
     assert sorted(node.get('data-tumors').split())==sorted(refs[pm]['diseases'])
-print(f'PASS: 49 regimen cards in LRT layout; {tied} evidence rows with PMID chips and {statements} statement rows reassemble every evidence sentence; '
+print(f'PASS: 51 regimen cards in LRT layout; {tied} evidence rows with PMID chips and {statements} statement rows reassemble every evidence sentence; '
       '9×6 matrix keeps all 66 entries and empty-cell notes; peers, anchors and external links verified.')

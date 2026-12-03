@@ -42,7 +42,7 @@ assert data['high_risk']['pathways']['icca']['reviews'][0]['anchor']=='icca-b1'
 assert 'Systemic treatment options' not in (ROOT/'transplant/high-risk/hca/index.html').read_text()
 
 matrix=json.loads((ROOT/'systemic/matrix.json').read_text());refs=json.loads((ROOT/'systemic/references.json').read_text())
-assert len({c['id'] for c in matrix['cards']})==len(matrix['cards'])==49
+assert len({c['id'] for c in matrix['cards']})==len(matrix['cards'])==51
 assert set(t for c in matrix['cards'] for t in c['tumors'])=={'hcc','pcca','icca','crlm','nelm','pdac','pnet','ampullary','chcca'}
 for c in matrix['cards']:
  assert c['refs'] or c['links'],c['id']
@@ -62,4 +62,4 @@ for row in authored:assert row['path'].startswith('documents/') and row['path'].
 home=(ROOT/'index.html').read_text()
 assert home.index('id="therapy-matrices"')>home.index('id="hpb-roadmaps"')
 assert 'href="systemic/"' in home and 'href="transplant/high-risk/"' in home
-print(f'PASS: exact release baseline plus recorded clinical revisions; {len(review_links)} valid high-risk review destinations; 49 treatment summaries; {len(refs)} complete citations and TMC links; no PDAC transplant route, local paths or licensed PDFs published.')
+print(f'PASS: exact release baseline plus recorded clinical revisions; {len(review_links)} valid high-risk review destinations; 51 treatment summaries; {len(refs)} complete citations and TMC links; no PDAC transplant route, local paths or licensed PDFs published.')
