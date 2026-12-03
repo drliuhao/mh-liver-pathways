@@ -364,6 +364,7 @@ footer p + p{margin-top:8px}
 
 <div class="hero">
   <h1>Treatment decisions and supporting evidence</h1><p class="sub">Use the HCC roadmap to review diagnosis, staging, treatment, and follow-up. Select a clinical situation to compare the recommended approach, alternatives, precautions, and supporting evidence. The liver-directed therapy matrix compares treatment options across liver tumor types.</p>
+  <p class="sub"><a href="perioperative-evidence.html">Large resectable HCC: Hwang, NEO-START and CARES-009</a></p>
   <div class="statusbar">
     <span class="chip warn">Draft — not approved clinical policy</span>
     <span class="chip">HCC roadmap v0.9 · Batch 08 full-text revision</span>
@@ -938,7 +939,7 @@ const STAGES = [
  {id:"A", tone:"cure", name:"A · Early", req:"all", crit:["Solitary of any size, or ≤3 nodules each ≤3 cm","ECOG 0","Preserved liver function","No macrovascular invasion or extrahepatic spread"],
   standard:[{l:"Standard", g:"A", rank:false, opts:[
       {name:"Resection", g:"A", flags:["EXPERTISE"],
-       when:"Resection may offer curative treatment for tumors larger than 3 cm. Resectability in selected multifocal or larger tumours is determined by expert hepatobiliary review, not by size alone.",
+       when:"Resection may offer curative treatment for tumors larger than 3 cm. Resectability in selected multifocal or larger tumours is determined by expert hepatobiliary review, not by size alone. For solitary HCC ≥10 cm, the Hwang cohort estimated 62% recurrence at one year. Discuss upfront resection and prospective perioperative treatment (NEO-START, CARES-009).",
        pref:"Solitary tumour, adequate future liver remnant, no clinically significant portal hypertension.",
        avoid:"Preserved Child-Pugh and MELD do not establish the absence of portal hypertension — see the portal hypertension assessment under Curative. Adjuvant atezolizumab–bevacizumab is not recommended afterwards.",
        refs:["41151697","25212123","39322951","41580093"]},
@@ -1052,7 +1053,7 @@ const TOPICS = [
 
 {id:"cure", name:"Curative", html:`
 <div class="card">
-  <h3>Resection</h3>
+  <h3>Resection</h3><p>For a solitary HCC ≥10 cm, establish whether complete resection could prolong life and leave a functioning remnant. Discuss upfront resection and prospective perioperative treatment when recurrence risk is high. Agree on when to restage and what would preclude surgery. If transplantation remains plausible, involve the transplant team before checkpoint inhibition. Allocation, graft rejection risk and immunosuppression require separate assessment. <a href="perioperative-evidence.html">Large resectable HCC: Hwang, NEO-START and CARES-009</a></p>
   <p class="kicker"><span class="pill p-std">Standard</span> <span class="grade A">A</span> <span class="flag">EXPERTISE</span> &nbsp; Localised HCC with technically complete resection, adequate future remnant, preserved function and acceptable portal-hypertension risk.</p>
   <p>In selected multifocal or larger tumours, resectability is determined by expert hepatobiliary review rather than size alone. After resection, obtain multiphase liver imaging and chest imaging every 3–6 months and continue long-term surveillance, because recurrence risk persists indefinitely.</p>
   <div class="callout"><b>AASLD advises against routine neoadjuvant or adjuvant systemic therapy for resection or local ablation; use clinical trials.</b> The updated IMbrave050 analysis lost the recurrence-free survival signal seen at the first interim analysis (HR 0.90, 95% CI 0.72–1.12), with overall survival immature and numerically unfavourable (HR 1.26). {{37871608|41580093|39992051}}</div>
