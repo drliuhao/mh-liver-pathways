@@ -1,5 +1,5 @@
 window.ClarityPresentation={
-  "version": "20261203-hcc-conversion1",
+  "version": "20261228-hcc-rupture1",
   "riskLinks": {
     "hcc/curative-route/r0": [
       "hcc-b5"

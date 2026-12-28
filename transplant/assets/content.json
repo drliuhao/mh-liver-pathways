@@ -92,6 +92,15 @@
           ],
           "stops": [
             {
+              "text": "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board. For instability or ongoing bleeding, arrange urgent embolization where feasible.",
+              "refs": [
+                "H-afef",
+                "H-42618020",
+                "H-32025166",
+                "H-cnlc"
+              ]
+            },
+            {
               "text": "For LR-M imaging or non-HCC histology, establish the tumor type before applying HCC treatment or MELD-exception criteria.",
               "refs": [
                 "H-aasld"
@@ -165,6 +174,35 @@
                   ]
                 }
               ]
+            },
+            {
+              "label": "Suspected or previous rupture",
+              "items": [
+                {
+                  "text": "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board. For hemodynamic instability or ongoing bleeding, prioritize urgent arterial embolization (TAE) when feasible. If embolization is unavailable or fails and bleeding persists, pursue emergency surgical hemostasis. In stable patients with resectable disease and adequate liver reserve, an experienced team may consider immediate resection.",
+                  "refs": [
+                    "H-afef",
+                    "H-42618020",
+                    "H-32025166",
+                    "H-cnlc"
+                  ]
+                },
+                {
+                  "text": "After bleeding control, review multiphasic liver imaging, vessels, chest and abdominal staging including the peritoneum, AFP trend, functional status, liver reserve and future liver remnant. Visceral peritoneal perforation is AJCC T4. Rupture alone does not establish peritoneal metastasis or BCLC C. Reassess for staged curative-intent resection when complete removal is safe. Otherwise select liver-directed therapy, systemic therapy or supportive care according to disease extent, liver function and goals. Review the peritoneum on follow-up imaging.",
+                  "refs": [
+                    "H-38627031",
+                    "H-37328589",
+                    "H-cnlc"
+                  ]
+                },
+                {
+                  "text": "Confirm the rupture date and imaging or operative findings. Distinguish isolated intratumoral hemorrhage from rupture. Document initial burden, AFP trend, treatment, serial response, liver reserve and peritoneal and distant staging.",
+                  "refs": [
+                    "N-hcc",
+                    "H-34733878"
+                  ]
+                }
+              ]
             }
           ],
           "branches": [
@@ -201,9 +239,10 @@
           ],
           "stops": [
             {
-              "text": "Active extrahepatic HCC, macrovascular tumor invasion or ruptured HCC prevents a standardized HCC MELD exception. Selected patients with previously treated rupture or portal-branch invasion require individual transplant-program and MELD-exception review.",
+              "text": "Treat active bleeding first. Active macrovascular invasion or extrahepatic spread precludes a standard HCC exception. Refer a history of rupture for individual review.",
               "refs": [
-                "N-hcc"
+                "N-hcc",
+                "H-afef"
               ]
             }
           ],
@@ -357,6 +396,13 @@
           ],
           "stops": [
             {
+              "text": "Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+              "refs": [
+                "N-hcc",
+                "H-34733878"
+              ]
+            },
+            {
               "text": "Before submitting a standardized HCC MELD-exception request, resolve Class 5 classification, verify pretreatment tumor burden and confirm the applicable AFP requirement. These findings affect exception eligibility; transplant suitability requires a separate clinical assessment.",
               "refs": [
                 "H-policy"
@@ -462,6 +508,13 @@
                 "N-hcc",
                 "H-aasld"
               ]
+            },
+            {
+              "text": "New suspected rupture requires emergency assessment. Pause routine transplant progression, control bleeding, restage including the peritoneum and have the program reassess candidacy and exception status.",
+              "refs": [
+                "H-afef",
+                "N-hcc"
+              ]
             }
           ],
           "issues": [
@@ -556,6 +609,13 @@
               "refs": [
                 "H-policy"
               ]
+            },
+            {
+              "text": "New suspected rupture requires emergency assessment. Pause routine transplant progression, control bleeding, restage including the peritoneum and have the program reassess candidacy and exception status.",
+              "refs": [
+                "H-afef",
+                "N-hcc"
+              ]
             }
           ],
           "issues": [
@@ -631,6 +691,13 @@
               "text": "If tumor burden or AFP no longer meets the automatic-extension criteria, obtain individual review of the HCC MELD-exception renewal. New metastasis or macrovascular invasion also requires reassessment of transplant suitability.",
               "refs": [
                 "H-policy",
+                "N-hcc"
+              ]
+            },
+            {
+              "text": "New suspected rupture requires emergency assessment. Pause routine transplant progression, control bleeding, restage including the peritoneum and have the program reassess candidacy and exception status.",
+              "refs": [
+                "H-afef",
                 "N-hcc"
               ]
             }
@@ -757,13 +824,19 @@
             },
             {
               "ref": "N-hcc",
-              "text": "Guidance permits selected review after downstaging beyond standardized criteria. For previously treated rupture or primary portal-vein branch invasion, it describes a prolonged stable interval of at least 12 months before some cases may be considered.",
+              "text": "For rupture, measure at least 12 months of stability from the rupture. For primary portal-vein branch invasion, measure from treatment. NLRB may consider selected cases individually. OPTN §9.5.I does not specify a rupture interval.",
               "quote": false,
-              "locator": ""
+              "locator": "NLRB adult transplant oncology guidance, p. 3"
+            },
+            {
+              "ref": "H-34733878",
+              "text": "Among five selected living-donor recipients, four survived over five years and two developed peritoneal recurrence. These outcomes overlap. This series cannot define safe selection criteria or a waiting interval.",
+              "locator": "Results and Table 2",
+              "quote": false
             }
           ],
-          "proposal": "Continue individual transplant-program review when standard criteria are not met; seek separate NLRB review if HCC MELD-exception points are requested. Record pretreatment burden, AFP, prior rupture or invasion, response and observation. For previously treated rupture, agree explicit clinical selection criteria: confirmation of rupture, peritoneal and distant staging, durable response, liver reserve, tumor biology, combined-risk exclusions and review ownership. No treated-rupture cohort is activated by this discussion.",
-          "rationale": "NLRB guidance allows selected exception consideration after prolonged stability, including at least 12 months for previously treated rupture or primary portal-vein branch invasion. That interval is not a complete clinical transplant protocol or automatic eligibility. The initial portal-invasion pilot continues to exclude prior rupture; previously proven extrahepatic or nodal disease remains a separate HCC-B5 decision.",
+          "proposal": "Keep individual review for excess burden and treated branch invasion. For prior rupture, decide what establishes rupture, how to document stability, whether staging laparoscopy is needed, which combined risks exclude consideration and who signs off. Confirm the rupture date and imaging or operative findings. Distinguish isolated intratumoral hemorrhage from rupture. Document initial burden, AFP trend, treatment, serial response, liver reserve and peritoneal and distant staging.",
+          "rationale": "Clinical candidacy and exception review are separate. For rupture, measure at least 12 months of stability from the rupture. For primary portal-vein branch invasion, measure from treatment. NLRB may consider selected cases individually. OPTN §9.5.I does not specify a rupture interval. Prior rupture excludes the proposed B2 portal-invasion pilot. Proven nodal, peritoneal or other extrahepatic metastasis follows B5 even after response. No local rupture cohort is open.",
           "owners": "Transplant surgery and hepatology · HPB surgery · diagnostic radiology · medical oncology · coordinator",
           "record": "HCC G3",
           "status": "Discussion required — not yet approved"
@@ -5208,9 +5281,9 @@
       "short": "NLRB · HCC",
       "title": "Adult MELD exception review guidance — HCC",
       "kind": "NLRB guidance",
-      "locator": "December 2025 · HCC section · pp.2–4",
-      "url": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=2",
-      "pdf": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=2",
+      "locator": "December 2025 · HCC, pp. 2–4 · rupture on p. 3",
+      "url": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=3",
+      "pdf": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=3",
       "note": ""
     },
     "N-icca": {
@@ -6428,6 +6501,94 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025725/",
       "pdf": "",
       "note": "408 ICI-exposed recipients transplanted in 2015–2025. Milan criteria were met by 23% at ICI initiation and 43% at transplantation. Follow-up starts at transplantation; median 21.2 months. This is not the denominator of patients starting ICI or joining a waiting list. Rejection occurred in 19% overall. Washout >90 days was associated with lower rejection risk: adjusted subdistribution HR 0.49 (95% CI 0.26–0.93). This is an association, not a guaranteed safe washout interval. Abstract-level appraisal only. Recipient selection and no waitlist comparator prevent inference about transplant receipt, dropout or net benefit from starting ICI. Potential cohort overlap is unresolved. The study is distinct from the prospective LIFT feasibility trial NCT05185505."
+    },
+    "H-42618020": {
+      "short": "KLCA–NCC 2026",
+      "title": "2026 KLCA–NCC Korea practice guidelines for the management of hepatocellular carcinoma",
+      "kind": "Guideline",
+      "locator": "PDF p. 39",
+      "url": "https://www.e-cmh.org/upload/pdf/cmh-2026-0943.pdf#page=39",
+      "pdf": "https://www.e-cmh.org/upload/pdf/cmh-2026-0943.pdf#page=39",
+      "note": "After hemostasis, reassess hepatic function and suitability for elective resection.",
+      "pmid": "42618020",
+      "doi": "10.3350/cmh.2026.0943",
+      "author": "KLCA–NCC",
+      "journal": "Clin Mol Hepatol",
+      "year": "2026"
+    },
+    "H-38627031": {
+      "short": "Suddle 2024",
+      "title": "British Society of Gastroenterology guidelines for the management of hepatocellular carcinoma in adults",
+      "kind": "Guideline",
+      "locator": "PDF pp. 2, 16–17",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11287576.1/PMC11287576.1.pdf#page=17",
+      "pdf": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11287576.1/PMC11287576.1.pdf#page=17",
+      "note": "Selected patients may undergo resection after rupture following multidisciplinary review. Weak recommendation.",
+      "pmid": "38627031",
+      "doi": "10.1136/gutjnl-2023-331695",
+      "author": "Suddle",
+      "journal": "Gut",
+      "year": "2024"
+    },
+    "H-32025166": {
+      "short": "Kumar 2020",
+      "title": "Indian National Association for Study of the Liver consensus on prevention, diagnosis and management of hepatocellular carcinoma in India · Puri II",
+      "kind": "Guideline",
+      "locator": "PDF p. 25",
+      "url": "https://inasl.org.in/wp-content/uploads/2026/01/2.pdf#page=25",
+      "pdf": "https://inasl.org.in/wp-content/uploads/2026/01/2.pdf#page=25",
+      "note": "TAE or TACE can control acute bleeding. The immediate goal is hemostasis.",
+      "pmid": "32025166",
+      "doi": "10.1016/j.jceh.2019.09.007",
+      "author": "Kumar",
+      "journal": "J Clin Exp Hepatol",
+      "year": "2020"
+    },
+    "H-37328589": {
+      "short": "Pan 2024",
+      "title": "Transarterial embolization followed by staged hepatectomy versus emergency hepatectomy for ruptured HCC",
+      "kind": "Study",
+      "locator": "pp. 155–170, results p. 157",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37328589/",
+      "pdf": "",
+      "note": "In 18 observational studies (871 patients), embolization followed by staged resection was associated with lower in-hospital mortality than emergency resection (OR 0.17, 95% CI 0.08–0.37). Patients had to survive to staged surgery. Selection limits causal inference.",
+      "pmid": "37328589",
+      "doi": "10.1007/s12094-023-03232-3",
+      "author": "Pan",
+      "journal": "Clin Transl Oncol",
+      "year": "2024"
+    },
+    "H-34733878": {
+      "short": "Lee 2021",
+      "title": "Outcomes of living donor liver transplantation in patients with a history of ruptured hepatocellular carcinoma",
+      "kind": "Study",
+      "locator": "Results and Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8558350/",
+      "pdf": "",
+      "note": "Among five selected living-donor recipients, four survived over five years and two developed peritoneal recurrence. These outcomes overlap. This series cannot define safe selection criteria or a waiting interval.",
+      "pmid": "34733878",
+      "doi": "10.3389/fsurg.2021.722098",
+      "author": "Lee",
+      "journal": "Front Surg",
+      "year": "2021"
+    },
+    "H-cnlc": {
+      "short": "CNLC 2026",
+      "title": "China National Health Commission. Primary liver cancer guideline, 2026.",
+      "kind": "Guideline",
+      "locator": "PDF pp. 112–113",
+      "url": "https://wjw.shanxi.gov.cn/tzgg/sjzcwj/202604/P020260410321679756652.pdf#page=113",
+      "pdf": "https://wjw.shanxi.gov.cn/tzgg/sjzcwj/202604/P020260410321679756652.pdf#page=113",
+      "note": "Immediate resection is an option in selected stable patients with adequate reserve and resectable HCC. Evidence level 3, recommendation B."
+    },
+    "H-afef": {
+      "short": "AFEF 2025",
+      "title": "AFEF. Prise en charge du carcinome hépatocellulaire. 2025.",
+      "kind": "Guideline",
+      "locator": "§7 R7.1, PDF pp. 69, 76",
+      "url": "https://afef.asso.fr/wp-content/uploads/2025/03/Recommandations-Afef-2025-CHC.pdf#page=76",
+      "pdf": "https://afef.asso.fr/wp-content/uploads/2025/03/Recommandations-Afef-2025-CHC.pdf#page=76",
+      "note": "Embolize first for instability and reconsider curative treatment after restaging. Grade 2+."
     }
   },
   "assistants": {
@@ -6526,18 +6687,33 @@
           "label": "What is the status of vascular invasion, extrahepatic spread or prior tumor rupture?",
           "options": [
             {
+              "value": "acute",
+              "label": "Suspected active bleeding from HCC",
+              "details": []
+            },
+            {
               "value": "clear",
               "label": "None of these findings",
               "details": []
             },
             {
               "value": "excluded",
-              "label": "Active invasion, spread or rupture",
+              "label": "Active macrovascular invasion or extrahepatic spread",
               "details": []
             },
             {
               "value": "prior",
-              "label": "Previously treated rupture, vascular invasion or extrahepatic metastasis",
+              "label": "Prior invasion or metastasis, with or without rupture",
+              "details": []
+            },
+            {
+              "value": "rupture",
+              "label": "Previous rupture, bleeding controlled and no invasion or metastasis",
+              "details": []
+            },
+            {
+              "value": "possible",
+              "label": "Bleeding controlled, rupture history uncertain",
               "details": []
             },
             {
@@ -6547,9 +6723,11 @@
             }
           ],
           "refs": [
-            "N-hcc"
+            "N-hcc",
+            "H-afef",
+            "H-38627031"
           ],
-          "help": "",
+          "help": "Active bleeding takes priority. With a history of rupture and invasion or metastasis, record the invasion or spread and document the rupture as well.",
           "criteria": []
         },
         {
@@ -6593,7 +6771,7 @@
           "branch": null,
           "kind": "stop",
           "title": "Review the treatment and transplant plan",
-          "text": "Active extrahepatic spread, macrovascular invasion or tumor rupture prevents a standardized HCC MELD exception. Reassess the transplant plan and review other HCC treatments.",
+          "text": "Reassess transplant candidacy and cancer treatment. Active macrovascular invasion or extrahepatic disease prevents a standard HCC exception.",
           "refs": [
             "N-hcc"
           ]
@@ -6604,15 +6782,16 @@
           },
           "branch": null,
           "kind": "hold",
-          "title": "Review treated rupture, vascular invasion or prior metastasis separately",
-          "text": "Previously treated rupture or portal-branch invasion requires individual clinical selection and NLRB review if HCC MELD-exception points are requested. The observation interval alone does not establish transplant eligibility; local treated-rupture selection remains under HCC G3 discussion. Previously proven extrahepatic or nodal HCC follows the separate HCC-B5 position.",
+          "title": "Review prior invasion or metastasis",
+          "text": "Document the original vessels and sites. Previously proven extrahepatic or nodal disease follows B5 even after response. Prior rupture excludes the B2 invasion pilot. Review any request for points separately with the transplant team.",
           "refs": [
             "N-hcc"
           ]
         },
         {
           "when": {
-            "operation": "review"
+            "operation": "review",
+            "spread": "clear"
           },
           "branch": null,
           "kind": "hold",
@@ -6644,6 +6823,48 @@
           "title": null,
           "text": null,
           "refs": []
+        },
+        {
+          "when": {
+            "spread": "acute"
+          },
+          "branch": null,
+          "kind": "stop",
+          "title": "Control bleeding now",
+          "text": "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board. For hemodynamic instability or ongoing bleeding, prioritize urgent arterial embolization (TAE) when feasible. If embolization is unavailable or fails and bleeding persists, pursue emergency surgical hemostasis. In stable patients with resectable disease and adequate liver reserve, an experienced team may consider immediate resection.",
+          "refs": [
+            "H-afef",
+            "H-42618020",
+            "H-32025166",
+            "H-cnlc"
+          ]
+        },
+        {
+          "when": {
+            "spread": "rupture"
+          },
+          "branch": null,
+          "kind": "hold",
+          "title": "Reassess after bleeding control",
+          "text": "Restage including the peritoneum and assess for staged resection. Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+          "refs": [
+            "N-hcc",
+            "H-34733878",
+            "H-38627031",
+            "H-37328589"
+          ]
+        },
+        {
+          "when": {
+            "spread": "possible"
+          },
+          "branch": null,
+          "kind": "hold",
+          "title": "Verify whether rupture occurred",
+          "text": "Review the original imaging, intervention and operative reports. Intratumoral bleeding alone does not prove rupture. Resolve uncertainty with the treating and transplant teams before a standard request.",
+          "refs": [
+            "N-hcc"
+          ]
         }
       ],
       "example": {
@@ -6773,16 +6994,31 @@
         },
         {
           "id": "spread",
-          "label": "Has imaging excluded macrovascular tumor invasion and extrahepatic disease?",
+          "label": "Has staging excluded macrovascular invasion, extrahepatic disease and rupture history?",
           "options": [
             {
+              "value": "acute",
+              "label": "Suspected active bleeding from HCC",
+              "details": []
+            },
+            {
               "value": "yes",
-              "label": "Yes",
+              "label": "No invasion, extrahepatic disease or rupture history",
               "details": []
             },
             {
               "value": "no",
-              "label": "No",
+              "label": "Macrovascular invasion or extrahepatic disease",
+              "details": []
+            },
+            {
+              "value": "rupture",
+              "label": "Previous rupture, bleeding controlled and no invasion or metastasis",
+              "details": []
+            },
+            {
+              "value": "possible",
+              "label": "Bleeding controlled, rupture history uncertain",
               "details": []
             },
             {
@@ -6793,9 +7029,11 @@
           ],
           "refs": [
             "H-policy",
-            "N-hcc"
+            "N-hcc",
+            "H-afef",
+            "H-38627031"
           ],
-          "help": "",
+          "help": "Active bleeding takes priority. With a history of rupture and invasion or metastasis, record the invasion or spread and document the rupture as well.",
           "criteria": []
         }
       ],
@@ -6807,7 +7045,7 @@
           "branch": null,
           "kind": "stop",
           "title": "Review the treatment and transplant plan",
-          "text": "Macrovascular tumor invasion or extrahepatic disease prevents a standardized HCC MELD exception. Reassess transplant suitability and review other HCC treatment options.",
+          "text": "Active macrovascular invasion or extrahepatic disease precludes a standard exception. Review any prior involvement individually. Document coexisting rupture separately.",
           "refs": [
             "H-policy",
             "N-hcc"
@@ -6815,7 +7053,8 @@
         },
         {
           "when": {
-            "burden": "other"
+            "burden": "other",
+            "spread": "yes"
           },
           "branch": null,
           "kind": "hold",
@@ -6827,7 +7066,8 @@
         },
         {
           "when": {
-            "burden": "beyond"
+            "burden": "beyond",
+            "spread": "yes"
           },
           "branch": 3,
           "kind": null,
@@ -6848,7 +7088,8 @@
         },
         {
           "when": {
-            "afp": "not-met"
+            "afp": "not-met",
+            "spread": "yes"
           },
           "branch": null,
           "kind": "hold",
@@ -6883,6 +7124,48 @@
           "title": null,
           "text": null,
           "refs": []
+        },
+        {
+          "when": {
+            "spread": "acute"
+          },
+          "branch": null,
+          "kind": "stop",
+          "title": "Control bleeding now",
+          "text": "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board. For hemodynamic instability or ongoing bleeding, prioritize urgent arterial embolization (TAE) when feasible. If embolization is unavailable or fails and bleeding persists, pursue emergency surgical hemostasis. In stable patients with resectable disease and adequate liver reserve, an experienced team may consider immediate resection.",
+          "refs": [
+            "H-afef",
+            "H-42618020",
+            "H-32025166",
+            "H-cnlc"
+          ]
+        },
+        {
+          "when": {
+            "spread": "rupture"
+          },
+          "branch": null,
+          "kind": "hold",
+          "title": "Reassess after bleeding control",
+          "text": "Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+          "refs": [
+            "N-hcc",
+            "H-34733878",
+            "H-38627031",
+            "H-37328589"
+          ]
+        },
+        {
+          "when": {
+            "spread": "possible"
+          },
+          "branch": null,
+          "kind": "hold",
+          "title": "Verify whether rupture occurred",
+          "text": "Review the original imaging, intervention and operative reports. Intratumoral bleeding alone does not prove rupture. Resolve uncertainty with the treating and transplant teams before a standard request.",
+          "refs": [
+            "N-hcc"
+          ]
         }
       ],
       "example": {
@@ -18153,11 +18436,13 @@
           "Document pretreatment tumor burden, treatment response, AFP history, staging, liver function and expected transplant benefit. Review calculated MELD and donor options separately from an exception request.",
           "For prior AFP >1,000, the standardized requirement remains a treatment response to <500 and continued AFP <500. NLRB guidance permits individual consideration in selected cases; approval is not assured.",
           "For an AFP-only departure, arrange a high-risk HCC multidisciplinary review of AFP trend, treatment response, occult spread, liver reserve and expected benefit. The guidance generally views persistent AFP nonresponse unfavorably, but allows selected individual cases. The beyond-UNOS tumor-burden pilot has its own AFP <100 entry limit and is not an AFP-only protocol.",
-          "If the request is deferred or declined, continue an appropriate cancer-treatment or supportive-care plan. Do not leave the patient waiting without a care plan."
+          "If the request is deferred or declined, continue an appropriate cancer-treatment or supportive-care plan. Do not leave the patient waiting without a care plan.",
+          "After rupture, seek early transplant review. Confirm the rupture date and imaging or operative findings. Distinguish isolated intratumoral hemorrhage from rupture. Document initial burden, AFP trend, treatment, serial response, liver reserve and peritoneal and distant staging. For rupture, measure at least 12 months of stability from the rupture. For primary portal-vein branch invasion, measure from treatment. NLRB may consider selected cases individually. OPTN §9.5.I does not specify a rupture interval. Prior rupture excludes the proposed B2 portal-invasion pilot. Proven nodal, peritoneal or other extrahepatic metastasis follows B5 even after response. No local rupture cohort is open."
         ],
         "refs": [
           "H-policy",
-          "N-hcc"
+          "N-hcc",
+          "H-34733878"
         ],
         "actions": [
           {
@@ -19229,6 +19514,47 @@
             "care": "treatment",
             "url": null
           }
+        ],
+        "5": [
+          {
+            "label": "Emergency care and restaging",
+            "detail": "After stabilization, restage before selecting cancer treatment.",
+            "step": null,
+            "care": null,
+            "url": "/mh-liver-pathways/hcc/#rupture"
+          }
+        ],
+        "6": [
+          {
+            "label": "Assess resection",
+            "detail": "Check liver reserve, anatomy and remnant.",
+            "step": null,
+            "care": "resection",
+            "url": null
+          },
+          {
+            "label": "Individual transplant review",
+            "detail": "Prior rupture excludes B2. Confirm the event and review serial imaging and AFP.",
+            "step": null,
+            "care": "exception",
+            "url": null
+          },
+          {
+            "label": "Other cancer care",
+            "detail": "If surgery is unsuitable, select treatment or supportive care.",
+            "step": null,
+            "care": "treatment",
+            "url": null
+          }
+        ],
+        "7": [
+          {
+            "label": "Review staging and history",
+            "detail": "If rupture is confirmed, assess individually.",
+            "step": null,
+            "care": "exception",
+            "url": null
+          }
         ]
       },
       "clarify": [
@@ -19361,6 +19687,47 @@
             "detail": "If further tumor-directed treatment is unsuitable or declined.",
             "step": null,
             "care": "supportive",
+            "url": null
+          }
+        ],
+        "7": [
+          {
+            "label": "Emergency care and restaging",
+            "detail": "After stabilization, restage before selecting cancer treatment.",
+            "step": null,
+            "care": null,
+            "url": "/mh-liver-pathways/hcc/#rupture"
+          }
+        ],
+        "8": [
+          {
+            "label": "Assess resection",
+            "detail": "Check liver reserve, anatomy and remnant.",
+            "step": null,
+            "care": "resection",
+            "url": null
+          },
+          {
+            "label": "Individual transplant review",
+            "detail": "Prior rupture excludes B2. Confirm the event and review serial imaging and AFP.",
+            "step": null,
+            "care": "exception",
+            "url": null
+          },
+          {
+            "label": "Other cancer care",
+            "detail": "If surgery is unsuitable, select treatment or supportive care.",
+            "step": null,
+            "care": "treatment",
+            "url": null
+          }
+        ],
+        "9": [
+          {
+            "label": "Review staging and history",
+            "detail": "If rupture is confirmed, assess individually.",
+            "step": null,
+            "care": "exception",
             "url": null
           }
         ]

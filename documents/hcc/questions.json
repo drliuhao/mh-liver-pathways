@@ -148,9 +148,16 @@
      "status": "OPEN — not yet decided",
      "resolved": false,
      "where": [],
-     "positions": [],
-     "divergence": "No source positions; programme decision.",
-     "proposal": "The Epic submission form records diagnosis, clinical question, BCLC stage, AFP, liver scores, imaging availability, prior treatment, transplant status, referring clinician and urgency. The Epic note, due within one business day, records recommendation, alternatives, owner, due date and reassessment plan. Urgent lane: same or next business day with chair approval and a named owner. The registry tracks closure.",
+     "positions": [
+      {
+       "source": "KLCA–NCC 2026",
+       "key": "pm42618020",
+       "says": "Unstable patients need bleeding control before elective surgical assessment.",
+       "locator": "PDF p. 39"
+      }
+     ],
+     "divergence": "Emergency bleeding control is separate from the proposed local board response times.",
+     "proposal": "Suspected bleeding from HCC bypasses routine and urgent board scheduling. Resuscitate and call interventional radiology and HPB surgery immediately. After hemostasis, restage and reassess resection. The Epic submission form records diagnosis, clinical question, BCLC stage, AFP, liver scores, imaging availability, prior treatment, transplant status, referring clinician and urgency. The Epic note, due within one business day, records recommendation, alternatives, owner, due date and reassessment plan. Urgent lane: same or next business day with chair approval and a named owner. The registry tracks closure.",
      "proposal_locator": "Operations · Tumour board table (Submission, Urgent lane, Documentation, Closure rows); Decisions table #2 (why)",
      "rationale": "BCLC stage, the liver scores, AFP and the curative-assessment fields are what the whole pathway is built on, so they have to be captured at submission rather than reconstructed afterwards. Programme operations owns the registry dataset and who is accountable for entry.",
      "audit": "",
@@ -1686,12 +1693,19 @@
        "source": "NLRB · HCC",
        "key": "std-N-hcc",
        "kind": "NLRB guidance",
-       "says": "Guidance permits selected review after downstaging beyond standardized criteria. For previously treated rupture or primary portal-vein branch invasion, it describes a prolonged stable interval of at least 12 months before some cases may be considered.",
-       "locator": "December 2025 · HCC section · pp.2–4"
+       "says": "For rupture, measure at least 12 months of stability from the rupture. For primary portal-vein branch invasion, measure from treatment. NLRB may consider selected cases individually. OPTN §9.5.I does not specify a rupture interval.",
+       "locator": "NLRB adult transplant oncology guidance, p. 3"
+      },
+      {
+       "source": "Lee 2021",
+       "key": "std-H-34733878",
+       "kind": "Study",
+       "says": "Among five selected living-donor recipients, four survived over five years and two developed peritoneal recurrence. These outcomes overlap. This series cannot define safe selection criteria or a waiting interval.",
+       "locator": "Results and Table 2"
       }
      ],
-     "proposal": "Continue individual transplant-program review when standard criteria are not met; seek separate NLRB review if HCC MELD-exception points are requested. Record pretreatment burden, AFP, prior rupture or invasion, response and observation. For previously treated rupture, agree explicit clinical selection criteria: confirmation of rupture, peritoneal and distant staging, durable response, liver reserve, tumor biology, combined-risk exclusions and review ownership. No treated-rupture cohort is activated by this discussion.",
-     "rationale": "NLRB guidance allows selected exception consideration after prolonged stability, including at least 12 months for previously treated rupture or primary portal-vein branch invasion. That interval is not a complete clinical transplant protocol or automatic eligibility. The initial portal-invasion pilot continues to exclude prior rupture; previously proven extrahepatic or nodal disease remains a separate HCC-B5 decision.",
+     "proposal": "Keep individual review for excess burden and treated branch invasion. For prior rupture, decide what establishes rupture, how to document stability, whether staging laparoscopy is needed, which combined risks exclude consideration and who signs off. Confirm the rupture date and imaging or operative findings. Distinguish isolated intratumoral hemorrhage from rupture. Document initial burden, AFP trend, treatment, serial response, liver reserve and peritoneal and distant staging.",
+     "rationale": "Clinical candidacy and exception review are separate. For rupture, measure at least 12 months of stability from the rupture. For primary portal-vein branch invasion, measure from treatment. NLRB may consider selected cases individually. OPTN §9.5.I does not specify a rupture interval. Prior rupture excludes the proposed B2 portal-invasion pilot. Proven nodal, peritoneal or other extrahepatic metastasis follows B5 even after response. No local rupture cohort is open.",
      "owners": "Transplant surgery and hepatology · HPB surgery · diagnostic radiology · medical oncology · coordinator",
      "web": "transplant/hcc/#meeting-beyond-downstaging"
     },
@@ -3411,6 +3425,14 @@
     "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
    }
   },
+  "pm42618020": {
+   "short": "KLCA–NCC 2026",
+   "title": "",
+   "kind": "",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42618020/"
+   }
+  },
   "pm33166497": {
    "short": "DOSISPHERE-01",
    "title": "",
@@ -3688,7 +3710,15 @@
    "title": "Adult MELD exception review guidance — HCC",
    "kind": "NLRB guidance",
    "links": {
-    "url": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=2"
+    "url": "https://www.hrsa.gov/sites/default/files/hrsa/optn/adult-meld-exception-transplant-oncology-review-guidance.pdf#page=3"
+   }
+  },
+  "std-H-34733878": {
+   "short": "Lee 2021",
+   "title": "Outcomes of living donor liver transplantation in patients with a history of ruptured hepatocellular carcinoma",
+   "kind": "Study",
+   "links": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8558350/"
    }
   },
   "std-LRT-32749512": {

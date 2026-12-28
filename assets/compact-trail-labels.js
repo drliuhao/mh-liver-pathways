@@ -22,9 +22,9 @@ window.CompactTrailLabels = {
       "label": "AFP"
     },
     "hcc/allocation/spread": {
-      "source": "Has imaging excluded macrovascular tumor invasion and extrahepatic disease?",
-      "label": "Macrovascular invasion / extrahepatic spread",
-      "mobile": "Macrovascular / extrahepatic"
+      "source": "Has staging excluded macrovascular invasion, extrahepatic disease and rupture history?",
+      "label": "Invasion, spread or rupture",
+      "mobile": "Invasion / spread / rupture"
     },
     "hcc/treatment/response": {
       "source": "What does post-treatment imaging show?",

@@ -21,9 +21,16 @@
       "question": "Approve the Epic submission form, the MDT note template, the registry minimum dataset and the urgent-case rule.",
       "kind": "operational",
       "decisions": [],
-      "positions": [],
-      "divergence": "No source positions; programme decision.",
-      "proposal": "The Epic submission form records diagnosis, clinical question, BCLC stage, AFP, liver scores, imaging availability, prior treatment, transplant status, referring clinician and urgency. The Epic note, due within one business day, records recommendation, alternatives, owner, due date and reassessment plan. Urgent lane: same or next business day with chair approval and a named owner. The registry tracks closure.",
+      "positions": [
+        {
+          "ref": "42618020",
+          "source": "KLCA–NCC 2026",
+          "position": "Unstable patients need bleeding control before elective surgical assessment.",
+          "locator": "PDF p. 39"
+        }
+      ],
+      "divergence": "Emergency bleeding control is separate from the proposed local board response times.",
+      "proposal": "Suspected bleeding from HCC bypasses routine and urgent board scheduling. Resuscitate and call interventional radiology and HPB surgery immediately. After hemostasis, restage and reassess resection. The Epic submission form records diagnosis, clinical question, BCLC stage, AFP, liver scores, imaging availability, prior treatment, transplant status, referring clinician and urgency. The Epic note, due within one business day, records recommendation, alternatives, owner, due date and reassessment plan. Urgent lane: same or next business day with chair approval and a named owner. The registry tracks closure.",
       "proposal_locator": "Operations · Tumour board table (Submission, Urgent lane, Documentation, Closure rows); Decisions table #2 (why)",
       "rationale": "BCLC stage, the liver scores, AFP and the curative-assessment fields are what the whole pathway is built on, so they have to be captured at submission rather than reconstructed afterwards. Programme operations owns the registry dataset and who is accountable for entry.",
       "audit": ""

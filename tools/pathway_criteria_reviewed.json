@@ -1,6 +1,6 @@
 {
-  "version": "20261201-requirements1",
-  "scope": "Declarative display criteria for existing pathway questions; no routing or threshold changes.",
+  "version": "20261228-hcc-rupture1",
+  "scope": "Reviewed decision criteria including acute and prior rupture in HCC.",
   "entries": {
     "hcc/diagnosis/diagnosis": {
       "title": "Diagnosis",
@@ -15,14 +15,17 @@
       ]
     },
     "hcc/curative-route/spread": {
-      "title": "Invasion, spread or rupture",
+      "title": "Invasion, spread and rupture",
       "items": [
-        "Standard transplant assessment requires no active macrovascular tumor invasion, extrahepatic metastasis or tumor rupture.",
-        "A history of treated invasion, rupture or extrahepatic metastasis requires its separate eligibility review; it is not the same as never having these findings."
+        "Standard assessment requires exclusion of macrovascular invasion and extrahepatic spread. Prior involvement requires separate review.",
+        "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board.",
+        "After hemostasis, restage including the peritoneum. Rupture alone does not establish metastasis. Reassess for safe complete resection and refer early for individual transplant evaluation."
       ],
-      "question_sha256": "8cc7aaa1f4277e592709015d8e1a71a7fe789b0c2ca05b2c26828cb6f5750aa9",
+      "question_sha256": "b09af9c079c2823f14cb1a4a537263b3af0a22470292bc1e09f10ea2de76801a",
       "refs": [
-        "N-hcc"
+        "N-hcc",
+        "H-afef",
+        "H-38627031"
       ]
     },
     "hcc/curative-route/operation": {
@@ -59,14 +62,18 @@
       ]
     },
     "hcc/allocation/spread": {
-      "title": "Macrovascular invasion / extrahepatic spread",
+      "title": "Invasion, spread and rupture",
       "items": [
-        "Staging must show no macrovascular tumor invasion and no extrahepatic metastases for the standard HCC exception."
+        "Standard assessment requires exclusion of macrovascular invasion and extrahepatic spread. Prior involvement requires separate review.",
+        "Suspected bleeding from ruptured HCC requires immediate resuscitation and urgent interventional radiology and HPB surgical assessment. Do not wait for tumor board.",
+        "After hemostasis, restage including the peritoneum. Rupture alone does not establish metastasis. NLRB guidance allows individual consideration in selected cases with at least 12 months of stability after rupture. Listing and points are separate decisions."
       ],
-      "question_sha256": "e855d2428c7b80360d3b4d31ef002f2ae58b763a50ef30f6ea82ec84a4bddd90",
+      "question_sha256": "43ae8b29e51b66a3f005a3389b04b0ebf120efb19eb17701c883c736c004f872",
       "refs": [
         "H-policy",
-        "N-hcc"
+        "N-hcc",
+        "H-afef",
+        "H-38627031"
       ]
     },
     "hcc/treatment/response": {
