@@ -81,14 +81,17 @@ for key, t in manifest.items():
             if b'file:' in dec or b'/Users/' in dec:
                 fail.append(f'{name}: private path inside a citation payload'); break
         text = re.sub(r'<[^>]+>', '', doc)
-        if slot.endswith('_questions'):
-            for q in data['sets'][slot.replace('_questions', '')]['questions']:
-                if q['id'] not in text:
-                    fail.append(f'{name}: {q["id"]} missing')
-        if slot == 'decision':
-            for i in ids:
-                if i not in text:
-                    fail.append(f'{name}: {i} missing')
+        def numbered_record(q):
+            n=q['number']
+            name='Question_'+str(n)+'_'+re.sub('[^A-Za-z0-9]','_',q['id'])
+            return ('w:name="'+name+'"') in doc and re.search(r'Q'+str(n)+r'(?![0-9])', text)
+        if slot.endswith('_questions') or slot=='decision':
+            selected=list(data['sets'].values()) if slot=='decision' else [data['sets'][slot.replace('_questions', '')]]
+            records=[q for section in selected for field in ('questions','ratify','shared') for q in section.get(field,[])]
+            for q in records:
+                if not numbered_record(q):fail.append(f'{name}: missing question number or stable bookmark for {q["id"]}')
+            if slot=='decision' and sorted(q['number'] for q in records)!=list(range(1,len(records)+1)):
+                fail.append(f'{name}: numbering must be continuous and unique')
 app = (ROOT / 'transplant/assets/app.js').read_text()
 if 'docbox' in app or 'Protocol & meeting documents' in app:
     fail.append('transplant meeting record still lists its own documents')

@@ -102,7 +102,9 @@
      "counter": "All evidence is observational and selected.",
      "certainty": "Low.",
      "change": "Comparative data by extrahepatic site.",
-     "web": "nelm/#question-NELM-R1"
+     "web": "nelm/#question-NELM-R1",
+     "number": 6,
+     "total": 31
     },
     {
      "id": "NELM-D1",
@@ -125,9 +127,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "No completed randomised study compares bland embolisation with conventional TACE, so both are acceptable; drug-eluting embolics are advised against for increased hepatobiliary toxicity in NET.",
-       "locator": "Gate 7 · Reasonable option 'Bland embolisation or conventional TACE' · when; Gate 3 · Reasonable 'Add a liver-directed procedure…' · note"
+       "locator": "Gate 7 · Reasonable option 'Bland embolisation or conventional TACE' · when; Gate 3 · Reasonable 'Add a liver-directed procedure…' · note",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "ENETS 2024 small intestine",
@@ -155,11 +158,13 @@
       }
      ],
      "divergence": "NCCN accepts both techniques while ENETS 2024 leans to bland embolisation in small-intestine NET and ENETS 2023 to chemoembolisation in functioning pancreatic NET, and the comparative data are either underpowered or confounded by referral.",
-     "proposal": "No default is set. Bland embolisation and conventional TACE are both Reasonable (grade C), chosen by burden, symptoms, liver reserve and biliary-infection risk and not treated as interchangeable; drug-eluting embolics are avoided. The roadmap calls the default an expertise-and-availability decision, with technique, goal, hepatic progression-free survival and toxicity recorded for every procedure.",
+     "proposal": "The group has not chosen a default approach. Bland embolisation and conventional TACE are both Reasonable (grade C), chosen by burden, symptoms, liver reserve and biliary-infection risk and not treated as interchangeable; drug-eluting embolics are avoided. The roadmap calls the default an expertise-and-availability decision, with technique, goal, hepatic progression-free survival and toxicity recorded for every procedure.",
      "proposal_locator": "Gate 7 · Reasonable option 'Bland embolisation or conventional TACE'; Gate 7 · Avoid 'Avoid drug-eluting embolics in NET.' · pref; Gate 7 · flag note; What we are not sure about #14",
      "rationale": "RETNET reported randomized TAE-versus-cTACE results at NANETS 2025 without a significant hepatic-PFS difference; this does not establish equivalence. Its drug-eluting-bead arm had closed after an early safety signal. One small randomised TAE versus TACE trial (Maire 2012, 26 patients, cited from ENETS rather than read in full) found no significant 2-year progression-free survival difference but was underpowered. The best non-randomised comparison favours bland embolisation on response in carcinoid disease (81.0% versus 44.4%, odds ratio 6.41) with no survival difference, but treatment was chosen by the referring physician; ENETS 2024 prefers bland in small-intestine NET while ENETS 2023 calls chemoembolisation possibly more effective in functioning pancreatic NET. Any choice is expertise and availability.",
      "audit": "Registry: technique, goal, hepatic progression-free survival, toxicity.",
-     "web": "nelm/#question-NELM-D1"
+     "web": "nelm/#question-NELM-D1",
+     "number": 4,
+     "total": 31
     },
     {
      "id": "NELM-D2",
@@ -200,17 +205,20 @@
       },
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "First-line PRRT can be considered in receptor-positive GEP-NET with Ki-67 10–55%.",
-       "locator": "Quick reference 'Ki-67 thresholds that change the pathway' · row 'Ki-67 10–55%'"
+       "locator": "Quick reference 'Ki-67 thresholds that change the pathway' · row 'Ki-67 10–55%'",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       }
      ],
      "divergence": "Itanet and NCCN support or permit first-line PRRT while EANM confines it to highly selected patients, and the roadmap downgrades to B because NETTER-2 is open-label with immature survival and narrow entry criteria.",
-     "proposal": "Standard, grade B, for the phenotype NETTER-2 tested: uptake above normal liver in target disease, Ki-67 10–55%, documented renal, marrow and hepatic reserve, and clinically significant burden (a local criterion). Ki-67 above 55%, receptor-negative or FDG-avid disease and prior liver-directed therapy fall outside the evidence; the B downgrade and who qualifies remain open decisions.",
+     "proposal": "For patients who resemble the NETTER-2 population, the roadmap lists this treatment as Standard, grade B. Confirm target uptake above normal liver, a Ki-67 index of 10–55%, and adequate documented kidney, marrow and liver reserve. The program also proposes requiring a clinically significant tumor burden. The evidence does not directly cover Ki-67 above 55%, receptor-negative or FDG-avid disease, or prior liver-directed treatment. The group still needs to confirm eligibility and the proposed evidence grade.",
      "proposal_locator": "Gate 4 · Standard option '177Lu-DOTATATE, well-differentiated G3, receptor-positive' · pref and caveat; Gate 6 · flag note",
      "rationale": "One open-label randomised trial with a progression-free survival endpoint; overall survival immature. Depends on radiopharmaceutical availability and payer authorisation.",
      "audit": "Registry: every PRRT course, progression-free survival, hepatic and renal function.",
-     "web": "nelm/#question-NELM-D2"
+     "web": "nelm/#question-NELM-D2",
+     "number": 7,
+     "total": 31
     },
     {
      "id": "NELM-D3",
@@ -229,9 +237,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Still prints debulking of more than 90% of metastatic disease for symptom relief and progression-free survival; the roadmap notes the 90% figure began as a symptom-relief observation never validated oncologically.",
-       "locator": "Quick reference 'Cytoreduction thresholds, and what supports them' · row 'More than 90% of metastatic disease — NCCN'"
+       "locator": "Quick reference 'Cytoreduction thresholds, and what supports them' · row 'More than 90% of metastatic disease — NCCN'",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "NANETS 2017 surgical",
@@ -259,11 +268,13 @@
       }
      ],
      "divergence": "Targets run from more than 90% (NCCN) through 70% (NANETS 2017) and 70–90% (ENETS 2023) to none at all (ENETS 2024, ESMO), and no comparative study supports any of them.",
-     "proposal": "No percentage is adopted as evidence. Operate only when a named target can be cleared, with the expected residual stated beforehand, in a patient fit for a long operation with enough functional parenchyma; avoid diffuse-miliary disease and liver replacement above roughly 50–70%. The open NELM-R1 proposal uses at least 70% achievable debulking when extrahepatic disease is present.",
+     "proposal": "No percentage is adopted as evidence. Operate only when a named target can be cleared, with the expected residual stated beforehand, in a patient fit for a long operation with enough functional parenchyma. Avoid diffuse-miliary disease and liver replacement above roughly 50–70%. The open NELM-R1 proposal uses at least 70% achievable debulking when extrahepatic disease is present.",
      "proposal_locator": "What we are not sure about #1; Gate 5 · Reasonable 'Operate for meaningful reduction…' · caveat; Gate 5 · Avoid 'Do not call debulking complete eradication…'; NELM-R1 · proposed position",
      "rationale": "Debulking series are single-arm and selection-driven and no threshold is evidence-derived. The 90% figure was an observation about symptom relief, never validated oncologically; the 70% figure was set by consensus on two retrospective series from the championing centres, and the cohort most cited for it excluded by design every patient in whom 70% was unachievable, so it has no sub-70% arm. NANETS 2020 reached no consensus for pancreatic primaries.",
      "audit": "Registry: burden before and after, residual, liver progression-free survival.",
-     "web": "nelm/#question-NELM-D3"
+     "web": "nelm/#question-NELM-D3",
+     "number": 2,
+     "total": 31
     },
     {
      "id": "NELM-D4",
@@ -286,9 +297,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Permits radioembolisation, especially for lobar or segmental distribution or after Whipple or biliary instrumentation; a mandatory exhaustion-of-all-options rule before Y90 is a local restriction, not NCCN.",
-       "locator": "Gate 7 · Reasonable option 'Radioembolisation — Y-90 or holmium-166' · when; Gate 7 · flag note; What we are not sure about #31"
+       "locator": "Gate 7 · Reasonable option 'Radioembolisation — Y-90 or holmium-166' · when; Gate 7 · flag note; What we are not sure about #31",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "NANETS 2017 medical",
@@ -316,11 +328,13 @@
       }
      ],
      "divergence": "NCCN allows earlier radioembolisation for specific anatomy and NANETS reached no modality consensus, while the supporting series are retrospective or historically controlled and the late hepatic-injury risk is real but unquantified.",
-     "proposal": "Radioembolisation (Y-90 or holmium-166) is Reasonable, grade C and expertise-dependent for selected lobar or segmental liver-dominant disease with a stated rationale, not restricted to last resort; it is avoided in low-burden disease with a long horizon, where cumulative hepatic radiation raises the threshold. Whether the programme offers it at all is unresolved.",
+     "proposal": "Radioembolisation (Y-90 or holmium-166) is Reasonable, grade C and expertise-dependent for selected lobar or segmental liver-dominant disease with a stated rationale, not restricted to last resort. It is avoided in low-burden disease with a long horizon, where cumulative hepatic radiation raises the threshold. Whether the programme offers it at all is unresolved.",
      "proposal_locator": "Gate 7 · Reasonable option 'Radioembolisation — Y-90 or holmium-166'; Gate 2 · Avoid 'Do not offer Y90 radioembolisation without a phenotype-specific rationale.'; Gate 7 · flag note",
      "rationale": "Evidence is minimal and the long treatment horizon makes cumulative hepatic radiation injury the dominant consideration.",
      "audit": "Registry required if offered; long-term hepatic follow-up.",
-     "web": "nelm/#question-NELM-D4"
+     "web": "nelm/#question-NELM-D4",
+     "number": 5,
+     "total": 31
     },
     {
      "id": "NELM-D5",
@@ -351,9 +365,10 @@
       },
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Deems liver transplantation investigational, acknowledging considerable associated risks.",
-       "locator": "Gate 9 · Reasonable 'Offer transplantation only…' · caveat"
+       "locator": "Gate 9 · Reasonable 'Offer transplantation only…' · caveat",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "ENETS 2024 small intestine",
@@ -373,7 +388,9 @@
      "proposal_locator": "Gate 9 · Reasonable 'Offer transplantation only within a trial or prospective registry…'; Gate 9 · Reasonable 'Where disease is limited enough to clear…'; Gate 9 · Avoid 'Do not list G3 disease…' · note",
      "rationale": "Non-randomised series: 42 transplanted patients at one centre over 15 years, with recipients 15 years younger, a self-selected comparison arm, a pre-targeted-therapy comparator and 88% marginal grafts; adjustment for measured factors narrowed the benefit to 6.82 months at 5 years and unmeasured selection remains, and 6 of the 9 deaths after transplantation were from transplant sequelae. NCCN still calls transplantation investigational and NELM is a nonstandard exception, not a standardised one. Graft stewardship is an institutional judgement.",
      "audit": "Registry required if opened.",
-     "web": "nelm/#question-NELM-D5"
+     "web": "nelm/#question-NELM-D5",
+     "number": 10,
+     "total": 31
     },
     {
      "id": "NELM-D6",
@@ -392,9 +409,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Prophylactic octreotide is likely ineffective at preventing intraoperative carcinoid crisis, yet NCCN preserves short-acting octreotide before embolisation for hormonal syndromes.",
-       "locator": "Gate 8 · Avoid 'Do not rely on prophylactic octreotide…' · caveat; Gate 8 · Standard 'Give short-acting octreotide before embolisation…' · note"
+       "locator": "Gate 8 · Avoid 'Do not rely on prophylactic octreotide…' · caveat; Gate 8 · Standard 'Give short-acting octreotide before embolisation…' · note",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "NANETS 2017 surgical",
@@ -420,7 +438,9 @@
      "proposal_locator": "Gate 8 · Standard 'Write a procedure-specific crisis plan…'; Operations · board meeting · Output; Operations · dashboard · Functional disease; Gate 8 · Standard 'Give short-acting octreotide…' · caveat",
      "rationale": "Not an evidence question. It is a named safety process that fails when it lives in individual memory.",
      "audit": "Audit: prophylaxis documented before every procedure in functional patients.",
-     "web": "nelm/#question-NELM-D6"
+     "web": "nelm/#question-NELM-D6",
+     "number": 13,
+     "total": 31
     },
     {
      "id": "NELM-D7",
@@ -453,7 +473,9 @@
      "proposal_locator": "Gate 1 · Reasonable 'Consider re-biopsy on unexpected behavioural change…' · pref, caveat and note; Gate 1 · Standard 'Get a biopsy with the Ki-67 index…' · pref",
      "rationale": "No evidence defines the trigger or interval; behaviour-driven in practice.",
      "audit": "Audit: re-biopsy rate, change in pathway when performed.",
-     "web": "nelm/#question-NELM-D7"
+     "web": "nelm/#question-NELM-D7",
+     "number": 1,
+     "total": 31
     },
     {
      "id": "NELM-D8",
@@ -463,14 +485,22 @@
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "nelm/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
+     "divergence": "The program must decide this question locally.",
      "proposal": "Source reconciliation is complete in this version (NCCN v1.2026; OPTN Policy 9 checked 1 October 2026). A named owner should verify each later NCCN edition and current OPTN allocation requirements on an agreed cycle, tracked on the dashboard, and ratify the documented institutional positions; the owner and cycle are not yet named.",
      "proposal_locator": "Decisions table #8 · why; Operations · dashboard · Source recency; Provenance",
      "rationale": "Source reconciliation is complete in this version. An owner is assigned to verify subsequent editions and current allocation requirements, ratify the documented institutional positions, and maintain the update cycle.",
      "audit": "Named owner plus edition and date plus update cycle.",
-     "web": "nelm/#question-NELM-D8"
+     "web": "nelm/#question-NELM-D8",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 14,
+     "total": 31
     },
     {
      "id": "NELM-D9",
@@ -527,7 +557,9 @@
      "proposal_locator": "Gate 4 · flag note; Gate 4 · Avoid 'Do not apply a universal platinum regimen to all G3 NET…'; What we are not sure about #34",
      "rationale": "The roadmap is silent and the guidelines conflict. Both NANETS surgical papers advise against cytoreducing G3 liver metastases, NANETS 2020 conceding that its well-differentiated G3 recommendations are unsupported; ENETS 2023 excludes well-differentiated G3 by scope; ASCO permits the G1–G2 menu on very low quality informal consensus. NETTER-2 meanwhile gives this phenotype the strongest randomised systemic evidence on the page, so the surgical question will be asked at board. Alignment area 15.",
      "audit": "Registry: every G3 hepatic operation with differentiation, Ki-67, residual disease and liver progression-free survival.",
-     "web": "nelm/#question-NELM-D9"
+     "web": "nelm/#question-NELM-D9",
+     "number": 3,
+     "total": 31
     },
     {
      "id": "NELM-D10",
@@ -574,11 +606,13 @@
       }
      ],
      "divergence": "No source has tested first-line PRRT after liver-directed therapy: NETTER-2 excluded such patients and NANETS and NANETS/SNMMI flag cumulative hepatotoxicity as unstudied or concerning.",
-     "proposal": "No explicit answer. Before every PRRT course the roadmap requires uptake above normal liver in target disease and documented renal, marrow and hepatic reserve, and reviews cumulative hepatic-directed exposure before either PRRT or radioembolisation, recording it in the registry; it notes the first-line evidence does not describe previously treated patients.",
+     "proposal": "The group has not settled this question. Before every PRRT course the roadmap requires uptake above normal liver in target disease and documented renal, marrow and hepatic reserve, and reviews cumulative hepatic-directed exposure before either PRRT or radioembolisation, recording it in the registry; it notes the first-line evidence does not describe previously treated patients.",
      "proposal_locator": "Gate 6 · Standard 'Document somatostatin-receptor uptake greater than normal liver…' and note; Operations · dashboard · Radioembolisation; What we are not sure about #12",
      "rationale": "NETTER-2 excluded any previous hepatic artery embolisation or radiofrequency ablation, and required uptake score 3 or 4 in every target lesion, so the first-line evidence does not describe this patient at all. NANETS states cumulative hepatic radiation from radioembolisation followed by PRRT is unstudied, and NANETS/SNMMI that prior liver-directed therapy raises concern for PRRT hepatotoxicity.",
      "audit": "Registry: cumulative hepatic-directed exposure before each PRRT course, with hepatic and renal function.",
-     "web": "nelm/#question-NELM-D10"
+     "web": "nelm/#question-NELM-D10",
+     "number": 8,
+     "total": 31
     },
     {
      "id": "NELM-D11",
@@ -597,9 +631,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Advises against drug-eluting embolics in NET because they carry increased hepatobiliary toxicity in this population.",
-       "locator": "Gate 7 · Avoid 'Avoid drug-eluting embolics in NET.' · caveat"
+       "locator": "Gate 7 · Avoid 'Avoid drug-eluting embolics in NET.' · caveat",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "DEB-TACE phase 2",
@@ -621,11 +656,13 @@
       }
      ],
      "divergence": "All sources point to avoidance, but the roadmap judges the basis thin, one 13-patient interim analysis plus an early RETNET arm closure subsequently reported in conference safety/results material, so the position is precautionary rather than a demonstrated class effect.",
-     "proposal": "Keep the avoidance (Avoid, downgraded to grade C) and state its basis: a precautionary institutional choice, justified because serious hepatobiliary harm, including potentially permanent injury, was reported, not a demonstrated class effect; use bland embolisation or conventional TACE instead. Any drug-eluting embolic use in NET is recorded as an exception with named approval.",
+     "proposal": "Keep the avoidance (Avoid, downgraded to grade C) and state its basis: a precautionary institutional choice, justified because serious hepatobiliary harm, including potentially permanent injury, was reported, not a demonstrated class effect. Use bland embolisation or conventional TACE instead. Any drug-eluting embolic use in NET is recorded as an exception with named approval.",
      "proposal_locator": "Gate 7 · Avoid 'Avoid drug-eluting embolics in NET.' · pref and note; What we are not sure about #16; Decisions table #11 · audit",
      "rationale": "The position is kept but it is a precautionary institutional choice, not a demonstrated class effect: a 13-patient interrupted interim analysis in which bilomas fell on the lowest-burden patients, with invisible beads and a tactile endpoint, and a biliary injury rate far out of line with other drug-eluting series. The RETNET safety signal was also reported in conference material; the 2025 results remain conference evidence. Stating the basis matters because serious harm may be permanent and the treatment alternatives must be considered.",
      "audit": "Audit: any drug-eluting embolic use in NET recorded as an exception with named approval.",
-     "web": "nelm/#question-NELM-D11"
+     "web": "nelm/#question-NELM-D11",
+     "number": 15,
+     "total": 31
     },
     {
      "id": "NELM-D12",
@@ -660,7 +697,9 @@
      "proposal_locator": "Gate 7 · flag note; What we are not sure about #15; Decisions table #12 · why and audit",
      "rationale": "The protocol and later conference results are distinct sources. Correcting their attribution is completed editorial work, not an unresolved treatment choice. The availability of a final full-text efficacy publication remains to be checked and recorded separately.",
      "audit": "Source-recency check: matrix entries reconciled against the depot abstracts by a named owner each cycle.",
-     "web": "nelm/#question-NELM-D12"
+     "web": "nelm/#question-NELM-D12",
+     "number": 31,
+     "total": 31
     },
     {
      "id": "NELM-D13",
@@ -679,9 +718,10 @@
      "positions": [
       {
        "source": "NCCN NE v1.2026",
-       "key": "np-nelm-nccn",
+       "key": "reading-66",
        "says": "Observation with serial imaging is an option at low tumour burden, with imaging every 12 weeks to 12 months.",
-       "locator": "Gate 2 · Reasonable option 'Observation with scheduled imaging' · when and caveat"
+       "locator": "Gate 2 · Reasonable option 'Observation with scheduled imaging' · when and caveat",
+       "kind": "NCCN guideline directory · Sign-in may be required to view the cited edition."
       },
       {
        "source": "ASCO 2023 systemic",
@@ -713,7 +753,9 @@
      "proposal_locator": "Gate 2 · Reasonable option 'Observation with scheduled imaging' · pref, caveat and flag note; What we are not sure about #30",
      "rationale": "No trial compares intervals. NCCN allows every 12 weeks to 12 months, ASCO suggests 3 to 6 months, NANETS suggests 3 to 4 months while splitting evenly on whether to observe at all, ENETS restricts watch and wait to selected G1 and ESMO to Ki-67 under 2%. The roadmap's 3-to-4-month choice is local, and alignment area 3 asks whether observation is a documented alternative and whether grade B fits it.",
      "audit": "Audit: documented interval and the alternative considered on every observed patient; progression at first scan after a missed interval.",
-     "web": "nelm/#question-NELM-D13"
+     "web": "nelm/#question-NELM-D13",
+     "number": 9,
+     "total": 31
     },
     {
      "id": "NELM-D14",
@@ -748,7 +790,9 @@
      "proposal_locator": "Gate 9 · Standard 'Maintain the allocation record and assign responsibility for renewals from the start…' · pref and caveat; What we are not sure about #25; Decisions table #14 · audit",
      "rationale": "The guidance requires extrahepatic workup 'at least 3 months prior to initial or extension request (submit date)', which read literally sets a minimum age for the imaging rather than the recency requirement a clinician assumes. The page reproduces the wording unchanged rather than correcting it; somebody has to resolve the intent before a listing depends on it.",
      "audit": "Allocation record: imaging dates against submit dates for every request and extension, with the named coordinator's sign-off.",
-     "web": "nelm/#question-NELM-D14"
+     "web": "nelm/#question-NELM-D14",
+     "number": 12,
+     "total": 31
     },
     {
      "id": "NELM-D15",
@@ -783,7 +827,9 @@
      "proposal_locator": "NELM transplant pathway · Verify disease control; NELM G7",
      "rationale": "Potential symptom relief must be balanced against uncertain tumour biology, alternative therapy and transplant risk. A shorter clinical observation period cannot itself waive MELD-exception requirements.",
      "audit": "If a protocol change is approved: syndrome severity, treatments attempted, response duration, selection rationale, allocation route and patient outcomes.",
-     "web": "nelm/#question-NELM-D15"
+     "web": "nelm/#question-NELM-D15",
+     "number": 11,
+     "total": 31
     }
    ],
    "ratify": []
@@ -826,7 +872,9 @@
      "proposal": "Obtain expert pathology review and reconcile discordant samples/units. Do not carry a historical G1 label forward if current biology suggests G3 or NEC.",
      "rationale": "Tumor grade affects transplant selection as well as prognosis.",
      "owners": "NET pathology · oncology",
-     "web": "transplant/nelm/#meeting-biology"
+     "web": "transplant/nelm/#meeting-biology",
+     "number": 16,
+     "total": 31
     },
     {
      "id": "NELM G2 / G5",
@@ -872,7 +920,9 @@
      "proposal": "Document treatment of previously involved nodes and the recurrence-free interval separately from current staging. Active nodal disease prevents transplant listing under this approach; treated nodes may be reconsidered under NLRB guidance. Lung or bone metastases remain a separate exclusion.",
      "rationale": "Prior nodal disease that has been removed is assessed differently from active nodal metastasis when considering NET transplantation.",
      "owners": "NET MDT · nuclear medicine · transplant surgery",
-     "web": "transplant/nelm/#meeting-extrahepatic"
+     "web": "transplant/nelm/#meeting-extrahepatic",
+     "number": 17,
+     "total": 31
     },
     {
      "id": "NELM G3 / G5",
@@ -915,10 +965,12 @@
        "locator": "December 2025 · pp.8–9"
       }
      ],
-     "proposal": "Decide and label local age/burden thresholds explicitly; compare expected transplant benefit with nontransplant options.",
+     "proposal": "Specify the program’s proposed age and tumor burden limits. Compare the expected benefit of transplantation with the available alternatives.",
      "rationale": "Cohort selection rules must not be presented as universally binding allocation policy.",
      "owners": "NET MDT · transplant governance",
-     "web": "transplant/nelm/#meeting-selection"
+     "web": "transplant/nelm/#meeting-selection",
+     "number": 18,
+     "total": 31
     },
     {
      "id": "NELM G4",
@@ -950,10 +1002,12 @@
        "locator": "Mazzaferro et al. · AJT · 2016 · Table 1, PDF p.2"
       }
      ],
-     "proposal": "Require a treatment-exposure and reserve review by nuclear medicine, IR and transplant teams before further liver-directed treatment.",
+     "proposal": "Before further liver-directed therapy, ask nuclear medicine, interventional radiology and transplant clinicians to review prior treatments and remaining liver function.",
      "rationale": "This is a local multidisciplinary safety decision; avoid unsupported numeric stop rules.",
      "owners": "Nuclear medicine · IR · oncology",
-     "web": "transplant/nelm/#meeting-sequencing"
+     "web": "transplant/nelm/#meeting-sequencing",
+     "number": 19,
+     "total": 31
     },
     {
      "id": "NELM G5 / G6",
@@ -985,10 +1039,12 @@
        "locator": "Table 1"
       }
      ],
-     "proposal": "Track clearance, control and scan dates separately. Confirm allocation interpretation rather than assuming the wording means a simple maximum scan age.",
+     "proposal": "Record when disease cleared, how long control has lasted and when scans were performed. Confirm how the allocation guidance applies to each interval before using it to judge whether imaging is current.",
      "rationale": "Different observation periods and imaging intervals must not be collapsed.",
      "owners": "Coordinator · NET oncology · allocation leadership",
-     "web": "transplant/nelm/#meeting-observation"
+     "web": "transplant/nelm/#meeting-observation",
+     "number": 20,
+     "total": 31
     },
     {
      "id": "NELM G6",
@@ -1024,10 +1080,12 @@
        "locator": "Mazzaferro et al. · AJT · 2016 · Table 1, PDF p.2"
       }
      ],
-     "proposal": "Assign nuclear-medicine/radiology review, renewal and post-transplant follow-up owners in the local program.",
+     "proposal": "Identify who will review the nuclear medicine and radiology studies, renew the exception request and coordinate follow-up after transplant.",
      "rationale": "Avoid gaps between transplant and NET oncology care.",
      "owners": "Transplant team · NET oncology · coordinator",
-     "web": "transplant/nelm/#meeting-ownership"
+     "web": "transplant/nelm/#meeting-ownership",
+     "number": 21,
+     "total": 31
     },
     {
      "id": "NELM G7",
@@ -1066,7 +1124,9 @@
      "proposal": "Keep the current observation requirement. Discuss any symptom-driven exception only through an explicitly approved clinical protocol and applicable allocation review; no shorter interval is activated here.",
      "rationale": "The potential benefit is symptom relief in a patient with refractory functioning disease, balanced against uncertain tumour biology and transplant risk.",
      "owners": "NET oncology · endocrinology · transplant selection",
-     "web": "transplant/nelm/#meeting-functional-observation"
+     "web": "transplant/nelm/#meeting-functional-observation",
+     "number": 22,
+     "total": 31
     }
    ]
   },
@@ -1097,7 +1157,7 @@
        "locator": "2026 full-text PDF p3, transplant-benefit discussion"
       }
      ],
-     "proposal": "Require a demonstrable benefit trigger; excellent predicted post-LT survival alone is not enough.",
+     "proposal": "Document why transplantation is expected to improve the patient’s outcome compared with other treatments. A favorable prediction of survival after transplant alone is insufficient.",
      "rules": [
       "Proposed requirements: favorable-biology unresectable liver disease with controlled primary, plus at least one trigger—refractory functioning syndrome, clinically meaningful liver-related functional compromise, or a prospectively documented credible threat to durable hepatic control despite reasonable alternatives. Do not require established irreversible failure before assessing benefit.",
       "NET oncology and an independent transplant/HPB reviewer must agree that LT offers meaningful additional survival or symptom/function benefit over the patient’s accessible options, with B2 biological stability satisfied.",
@@ -1175,7 +1235,9 @@
        "locator": "J Neuroendocrinol 2026;38:e70250; complete position-statement PDF burden, benefit, age, stability and extrahepatic discussion."
       }
      ],
-     "web": "transplant/nelm/#high-risk-net-b1"
+     "web": "transplant/nelm/#high-risk-net-b1",
+     "number": 23,
+     "total": 31
     },
     {
      "id": "NET-B2",
@@ -1219,7 +1281,7 @@
        "locator": "2026 full-text PDF p3, section 4, proposed candidate profile"
       }
      ],
-     "proposal": "Activate only well-differentiated G1/G2 disease from a known portal-drained GEP primary; retain a six-month biology test.",
+     "proposal": "Limit initial eligibility to well-differentiated grade 1 or 2 tumors from a known gastroenteropancreatic primary that drains into the portal system. Assess disease behavior over six months.",
      "rules": [
       "Require expert pathology with Ki-67 <20% and the applicable mitotic criterion; use the highest reliable representative grade. Resolve uncertain or discordant Ki-67 measurements through expert pathology review; use Ki-67 <20% for NLRB exception assessment. Do not impose an unsupported Ki-67 <10 rule or blanket G2 ban.",
       "G3, NEC and unknown/nonportal primary have no active cohort in this edition. Extrahepatic disease, active or previously treated, follows NET-B4: resected nodes may qualify after clearance; previous solid-organ metastases do not.",
@@ -1297,7 +1359,9 @@
        "locator": "J Neuroendocrinol 2026;38:e70250; complete position-statement PDF burden, benefit, age, stability and extrahepatic discussion."
       }
      ],
-     "web": "transplant/nelm/#high-risk-net-b2"
+     "web": "transplant/nelm/#high-risk-net-b2",
+     "number": 24,
+     "total": 31
     },
     {
      "id": "NET-B3",
@@ -1327,7 +1391,7 @@
        "locator": "2026 full-text PDF p5, Table 2"
       }
      ],
-     "proposal": "Use age as a review trigger, not an absolute exclusion; retain a conservative opening burden and a separately declared expansion band.",
+     "proposal": "Use age to prompt individual review. Keep the initial tumor burden limit conservative and define separate criteria for any proposed expansion.",
      "rules": [
       "Age ≥60 triggers explicit physiological-reserve, competing-mortality and benefit review; no absolute chronological-age ceiling or invented NET-specific frailty score is adopted.",
       "Reproducibly estimate liver involvement. <50% is the conservative Milan-derived reference; 50–70% is a separate prospective expansion stratum, not automatically active. >70% is outside the initial local program for conservative risk control, not because published evidence proves futility. The 50–70/>70 choices are local proposals, not national limits.",
@@ -1397,7 +1461,9 @@
        "locator": "J Neuroendocrinol 2026;38:e70250; complete position-statement PDF burden, benefit, age, stability and extrahepatic discussion."
       }
      ],
-     "web": "transplant/nelm/#high-risk-net-b3"
+     "web": "transplant/nelm/#high-risk-net-b3",
+     "number": 25,
+     "total": 31
     },
     {
      "id": "NET-B4",
@@ -1418,7 +1484,7 @@
       }
      ],
      "positions": [],
-     "proposal": "Allow previously resected nodal disease after complete clearance and ≥6 months without recurrence. Keep previous lung, bone or other solid-organ metastases closed. Nodal disease cleared only by non-surgical treatment needs individual review.",
+     "proposal": "Patients with previously resected nodal disease may be considered after complete clearance and ≥6 months without recurrence. Review patients individually if nonsurgical treatment alone cleared the nodes. A history of lung, bone or other solid-organ metastases remains an exclusion.",
      "rules": [
       "Previously resected regional or mesenteric nodal disease may qualify after complete clearance, as Milan-NET requires: the primary and all extrahepatic deposits removed in a separate curative operation, no recurrence for ≥6 months after that resection, and negative SSTR PET with CT/MRI repeated within 3 months of transplant consideration. Document stations, pathology and dates.",
       "Nodal disease that resolved only after PRRT, ablation or radiotherapy is not equivalent to resection: individual review only, with SSTR-PET-negative status for ≥6 months. Persistent SSTR-avid or morphologically visible disease is active disease.",
@@ -1497,7 +1563,9 @@
        "locator": "J Surg Oncol 2015; Methods and Results (full text)."
       }
      ],
-     "web": "transplant/nelm/#high-risk-net-b4"
+     "web": "transplant/nelm/#high-risk-net-b4",
+     "number": 26,
+     "total": 31
     }
    ],
    "shared": [
@@ -1524,7 +1592,7 @@
        "locator": "Policy 14.2.A, PDF p285, living donor advocate requirements"
       }
      ],
-     "proposal": "Require 100% completion of the applicable clinical, allocation, donor and research determinations before activation.",
+     "proposal": "Before opening the protocol, document every applicable decision about clinical eligibility, allocation, donor safety and research approval. The target is 100% completion.",
      "rules": [
       "Complete six separate dated determinations: clinical suitability; standardized-exception eligibility; nonstandard NLRB review status; calculated-MELD access; LDLT donor clearance; and research authorization. Mark nonapplicable domains explicitly with a reason—do not manufacture six approvals for every patient.",
       "Any required missing, pending or adverse determination is a HOLD. An exception application is not approval, a donor is not recipient benefit, and clinical approval is not study activation.",
@@ -1574,7 +1642,9 @@
        "locator": "Introduction; utility/justice/respect-for-persons sections."
       }
      ],
-     "web": "transplant/nelm/#high-risk-alloc-b1"
+     "web": "transplant/nelm/#high-risk-alloc-b1",
+     "number": 27,
+     "total": 31
     },
     {
      "id": "ALLOC-B2",
@@ -1599,7 +1669,7 @@
        "locator": "2026 published report, abstract background"
       }
      ],
-     "proposal": "Require two independent recipient-benefit reviews and an explicit organ-use case; do not adopt a universal five-year survival cutoff.",
+     "proposal": "Obtain two independent assessments of the expected benefit to the recipient and explain why use of a graft is justified. The proposal sets no universal five-year survival threshold.",
      "rules": [
       "Proposed requirements: two reviewers not both responsible for recruitment must document expected incremental benefit over the actual contemporary alternative, with unresolved disagreement referred to the full committee.",
       "For DDLT, show local expected access/dropout and sensitivity scenarios at 6, 12 and 18 months, total graft use including retransplantation, and plausible alternative recipients. These are planning scenarios, not imposed waiting periods.",
@@ -1674,7 +1744,9 @@
        "locator": "J Hepatol. 2024;81:471–478. Table 3, p. 475."
       }
      ],
-     "web": "transplant/nelm/#high-risk-alloc-b2"
+     "web": "transplant/nelm/#high-risk-alloc-b2",
+     "number": 28,
+     "total": 31
     },
     {
      "id": "ALLOC-B3",
@@ -1699,7 +1771,7 @@
        "locator": "2026 full report, section 3.1"
       }
      ],
-     "proposal": "Do not relax donor criteria; fund independent follow-up and pause after a serious sentinel donor event.",
+     "proposal": "Retain existing donor criteria and fund independent donor follow-up. Pause the program if a serious sentinel event affects a donor.",
      "rules": [
       "Proposed readiness requirements: independent donor evaluation/advocacy, documented freedom to withdraw, recipient-benefit uncertainty consent, and funded medical, psychological, recovery and financial follow-up before investigational LDLT.",
       "Proposed local follow-up: baseline, six weeks, six months, one year, two years, then annually through five years. Meet current OPTN reporting duties separately; this five-year support plan is not claimed to be a national reporting requirement.",
@@ -1757,7 +1829,9 @@
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       }
      ],
-     "web": "transplant/nelm/#high-risk-alloc-b3"
+     "web": "transplant/nelm/#high-risk-alloc-b3",
+     "number": 29,
+     "total": 31
     },
     {
      "id": "ALLOC-B4",
@@ -1776,7 +1850,7 @@
        "locator": "Transplant trial design and intention-to-treat endpoints, pp. 634–635."
       }
      ],
-     "proposal": "Use a small staged pilot with all-screened accounting and explicit safety pauses; no automatic expansion on favorable recipient survival.",
+     "proposal": "Start with a small pilot in stages. Track everyone screened and define when safety concerns require a pause. Favorable recipient survival alone should not trigger expansion.",
      "rules": [
       "Proposed initial cap: ten transplants per separately approved biological stratum. Review after the first five have 90-day follow-up; no expansion decision until all first ten have at least 12-month follow-up. Reconcile vital status, graft events and known serious harms for every participant; require ≥90% completeness for other prespecified key outcomes.",
       "In an initial experimental cohort, one all-cause recipient death, graft loss or retransplantation within 90 days triggers a pause of further experimental enrollment/transplantation pending independent review. A later possibly treatment-related death/graft loss or a donor sentinel event also triggers review/pause. Rescue care is never withheld; reopening requires independent authorization.",
@@ -1844,7 +1918,9 @@
        "locator": "BJS 2025; 112: znaf054; main text, Table 1 and Figure 1; complete indexed letter."
       }
      ],
-     "web": "transplant/nelm/#high-risk-alloc-b4"
+     "web": "transplant/nelm/#high-risk-alloc-b4",
+     "number": 30,
+     "total": 31
     }
    ]
   }
@@ -2458,6 +2534,14 @@
     "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914714/pdf/znaf054.pdf",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914714/",
     "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1093%2Fbjs%2Fznaf054&lang=en"
+   }
+  },
+  "reading-66": {
+   "short": "NCCN NE v1.2026",
+   "title": "NCCN NE v1.2026",
+   "kind": "Reference",
+   "links": {
+    "url": "https://www.nccn.org/guidelines/category_1"
    }
   }
  }

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-29-zz-question-numbers",
+  "scope": "Use the same visible question numbers in the discussion records and consensus reader.",
+  "edits": [],
+  "files": [
+    {
+      "file": "transplant/assets/app.js",
+      "old": "function renderIssue(i,n){",
+      "new": "const issueNumbers={\"HCC G1\": \"Q23\", \"HCC G2\": \"Q24\", \"HCC G3\": \"Q25\", \"HCC G4 / G6\": \"Q26\", \"HCC G4\": \"Q27\", \"HCC G5 / G6\": \"Q28\", \"HCC G6\": \"Q29\", \"HCC B1.1a\": \"Q30\", \"HCC B1.1b\": \"Q31\", \"HCC B1.1c\": \"Q32\", \"HCC B1.1d\": \"Q33\", \"HCC B1.1e\": \"Q34\", \"HCC B1.1f\": \"Q35\", \"pCCA G1\": \"Q18\", \"pCCA G2\": \"Q19\", \"pCCA G3\": \"Q20\", \"pCCA G4\": \"Q21\", \"pCCA G5 / G6\": \"Q22\", \"pCCA G6\": \"Q23\", \"iCCA G1 / G2\": \"Q19\", \"iCCA G2\": \"Q20\", \"iCCA G3\": \"Q21\", \"iCCA G4\": \"Q22\", \"iCCA G5\": \"Q23\", \"iCCA G6\": \"Q24\", \"CRLM G1\": \"Q20\", \"CRLM G1 — detailed web subquestion\": \"Q21\", \"CRLM G2\": \"Q22\", \"CRLM G3\": \"Q23\", \"CRLM G4\": \"Q24\", \"CRLM G4 / G6\": \"Q37\", \"CRLM G5\": \"Q25\", \"CRLM G6\": \"Q26\", \"NELM G1\": \"Q16\", \"NELM G2 / G5\": \"Q17\", \"NELM G3 / G5\": \"Q18\", \"NELM G4\": \"Q19\", \"NELM G5 / G6\": \"Q20\", \"NELM G6\": \"Q21\", \"NELM G7\": \"Q22\", \"HEHE G1\": \"Q1\", \"HEHE G2\": \"Q2\", \"HEHE G3\": \"Q3\", \"HEHE G4\": \"Q4\", \"HEHE G5\": \"Q5\", \"HEHE G6\": \"Q6\", \"HEHE G7\": \"Q7\", \"HCA G1\": \"Q18\", \"HCA G2\": \"Q19\", \"HCA G3 / G5\": \"Q20\", \"HCA G4\": \"Q21\", \"HCA G5\": \"Q22\", \"HCA G6\": \"Q23\"};\nfunction renderIssue(i,n){"
+    },
+    {
+      "file": "transplant/assets/app.js",
+      "old": "${String(n+1).padStart(2,'0')}</span><div><p class=\"eyebrow\">Source-document item: ${e(i.record)}",
+      "new": "${e(issueNumbers[i.record])}</span><div><p class=\"eyebrow\">Consensus question"
+    },
+    {
+      "file": "tools/decision_assistant_source/app.js",
+      "old": "function renderIssue(i,n){",
+      "new": "const issueNumbers={\"HCC G1\": \"Q23\", \"HCC G2\": \"Q24\", \"HCC G3\": \"Q25\", \"HCC G4 / G6\": \"Q26\", \"HCC G4\": \"Q27\", \"HCC G5 / G6\": \"Q28\", \"HCC G6\": \"Q29\", \"HCC B1.1a\": \"Q30\", \"HCC B1.1b\": \"Q31\", \"HCC B1.1c\": \"Q32\", \"HCC B1.1d\": \"Q33\", \"HCC B1.1e\": \"Q34\", \"HCC B1.1f\": \"Q35\", \"pCCA G1\": \"Q18\", \"pCCA G2\": \"Q19\", \"pCCA G3\": \"Q20\", \"pCCA G4\": \"Q21\", \"pCCA G5 / G6\": \"Q22\", \"pCCA G6\": \"Q23\", \"iCCA G1 / G2\": \"Q19\", \"iCCA G2\": \"Q20\", \"iCCA G3\": \"Q21\", \"iCCA G4\": \"Q22\", \"iCCA G5\": \"Q23\", \"iCCA G6\": \"Q24\", \"CRLM G1\": \"Q20\", \"CRLM G1 — detailed web subquestion\": \"Q21\", \"CRLM G2\": \"Q22\", \"CRLM G3\": \"Q23\", \"CRLM G4\": \"Q24\", \"CRLM G4 / G6\": \"Q37\", \"CRLM G5\": \"Q25\", \"CRLM G6\": \"Q26\", \"NELM G1\": \"Q16\", \"NELM G2 / G5\": \"Q17\", \"NELM G3 / G5\": \"Q18\", \"NELM G4\": \"Q19\", \"NELM G5 / G6\": \"Q20\", \"NELM G6\": \"Q21\", \"NELM G7\": \"Q22\", \"HEHE G1\": \"Q1\", \"HEHE G2\": \"Q2\", \"HEHE G3\": \"Q3\", \"HEHE G4\": \"Q4\", \"HEHE G5\": \"Q5\", \"HEHE G6\": \"Q6\", \"HEHE G7\": \"Q7\", \"HCA G1\": \"Q18\", \"HCA G2\": \"Q19\", \"HCA G3 / G5\": \"Q20\", \"HCA G4\": \"Q21\", \"HCA G5\": \"Q22\", \"HCA G6\": \"Q23\"};\nfunction renderIssue(i,n){"
+    },
+    {
+      "file": "tools/decision_assistant_source/app.js",
+      "old": "${String(n+1).padStart(2,'0')}</span><div><p class=\"eyebrow\">Source-document item: ${e(i.record)}",
+      "new": "${e(issueNumbers[i.record])}</span><div><p class=\"eyebrow\">Consensus question"
+    }
+  ]
+}

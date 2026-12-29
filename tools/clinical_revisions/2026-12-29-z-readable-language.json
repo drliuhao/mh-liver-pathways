@@ -1,0 +1,1296 @@
+{
+  "id": "2026-12-29-z-readable-language",
+  "scope": "Reader-facing wording. Retain all clinical criteria, review status and decision routes.",
+  "edits": [
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        0,
+        "proposal"
+      ],
+      "old": "Do not count unresolved LR-4/indeterminate lesions as Class 5. If immediate diagnosis changes treatment or allocation, discuss biopsy rather than waiting by default.",
+      "new": "Do not count an indeterminate observation, including LR-4, as Class 5. Discuss biopsy if an immediate diagnosis would change treatment or allocation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        4,
+        "proposal"
+      ],
+      "old": "Explicitly discuss the AASLD 3-month recommendation, agent/last dose, rejection risk and urgency. Any departure needs a documented multidisciplinary rationale; no washout guarantees safety.",
+      "new": "Discuss the AASLD recommendation to wait 3 months, the drug used, the last dose, rejection risk and transplant urgency. If the team proposes a different interval, document the multidisciplinary rationale. No interval eliminates the risk of rejection."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        7,
+        "question"
+      ],
+      "old": "Should AFP-only failure have a distinct high-risk review entry even when tumor burden is within Milan?",
+      "new": "If imaging shows that HCC is within the Milan criteria, should an AFP result that fails the standard exception criteria trigger a separate high-risk review?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        7,
+        "proposal"
+      ],
+      "old": "Propose yes; cross-reference the standard AFP gate. Do not require beyond-UNOS burden or inherit its AFP below 100 rule. OPEN; not activated.",
+      "new": "We propose a separate high-risk review when AFP is the only reason a patient does not meet the standard HCC exception criteria. Patients could be reviewed even if their tumors are within Milan. The proposed AFP cutoff of <100 ng/mL applies only to the separate study for patients whose initial tumor burden exceeded UNOS downstaging limits. This review process awaits approval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        7,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        8,
+        "question"
+      ],
+      "old": "Should confirmed AFP at least 500 trigger a clinical hold even without a prior AFP above 1000?",
+      "new": "Should the team pause transplant planning when AFP is confirmed at ≥500 ng/mL, even if it has never exceeded 1,000 ng/mL?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        8,
+        "proposal"
+      ],
+      "old": "Propose yes for the high-risk LT review, with documented MDT reassessment. State clearly that this is stricter than the automatic exception rule for some patients. OPEN; not activated.",
+      "new": "We propose pausing transplant planning for multidisciplinary reassessment when AFP is confirmed at ≥500 ng/mL. The team would document its decision. This proposed local precaution is stricter than the standard MELD exception criteria for some patients and has not been approved."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        8,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        9,
+        "question"
+      ],
+      "old": "How should rising AFP below 500 with controlled imaging be handled?",
+      "new": "What should the team do if AFP rises but remains below 500 ng/mL and imaging shows stable or responding disease?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        9,
+        "proposal"
+      ],
+      "old": "Propose repeat in 2–4 weeks and expedited restaging. AFP at least 200 plus serial rise or confirmed doubling triggers a temporary hold; slope alone is an alert, not a permanent exclusion. OPEN; not activated.",
+      "new": "We propose repeating AFP in 2–4 weeks and expediting restaging. If the rise is unexplained and AFP is ≥200 ng/mL, either two consecutive increases or a confirmed doubling would prompt a temporary pause in transplant planning. A rising AFP trend alone does not justify permanent exclusion. This approach awaits approval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        9,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        10,
+        "question"
+      ],
+      "old": "What permits release from a biochemical hold?",
+      "new": "When can transplant planning resume after a pause prompted by AFP results?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        10,
+        "proposal"
+      ],
+      "old": "Propose two stable/falling AFP measurements at least 4 weeks apart below the applicable threshold, reviewed imaging and documented allocation plan. Preserve every longer route-specific observation interval. OPEN; not activated.",
+      "new": "Under the proposal, the team could lift the hold after reviewing current imaging and documenting an allocation plan. Two AFP measurements at least 4 weeks apart must both be below the applicable threshold and show stable or falling values. Any longer observation period required by the patient’s protocol still applies. This approach awaits approval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        10,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        11,
+        "question"
+      ],
+      "old": "Can persistent AFP failure ever proceed to LT or LDLT?",
+      "new": "Can a patient whose AFP remains above the applicable limit still be considered for a deceased or living donor transplant?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        11,
+        "proposal"
+      ],
+      "old": "No routine bypass. Require individual oncology/transplant review, expected-benefit justification, donor-risk review for LDLT and the appropriate allocation route. Whether to establish a prospective AFP-only study remains OPEN. OPEN; not activated.",
+      "new": "We propose individual review by oncology and transplant teams for any patient whose AFP remains above the applicable limit. The teams would document the expected benefit, identify the appropriate allocation process and assess donor risk for living donation. The group has not approved a routine exception or decided whether to open a prospective study for these patients."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        11,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        12,
+        "question"
+      ],
+      "old": "What must be audited?",
+      "new": "Which findings and outcomes should we track for patients evaluated because of their AFP results?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        12,
+        "proposal"
+      ],
+      "old": "Peak and serial AFP with dates; liver inflammation; imaging viability; treatment exposure; reason and duration of hold; exception decision; waitlist dropout; explant viability/MVI; recurrence and post-LT survival. Include all evaluated patients, not only those transplanted. OPEN; not activated.",
+      "new": "We propose tracking everyone evaluated, including patients who do not receive a transplant. Record dated AFP values and the peak level, liver inflammation, viable tumor on imaging, treatment history, reasons for and duration of any hold, exception decisions and waitlist dropout. After transplant, record viable tumor and microvascular invasion in the explant, recurrence and survival. The audit plan awaits approval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "issues",
+        12,
+        "rationale"
+      ],
+      "old": "These data justify risk review but do not validate the proposed operational thresholds or AFP-only transplant benefit.",
+      "new": "The studies support reassessing risk when AFP remains elevated. They do not establish which AFP thresholds should prompt a hold or whether transplantation improves survival when AFP is the only concern."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        1,
+        "issues",
+        0,
+        "proposal"
+      ],
+      "old": "Request radiology/HPB localization before a primary needle biopsy when hilar origin is plausible.",
+      "new": "If the primary tumor could be perihilar, ask radiology and hepatobiliary surgery to confirm its location before considering a needle biopsy of the primary."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        1,
+        "issues",
+        3,
+        "proposal"
+      ],
+      "old": "Use the formally approved center regimen and document treatment milestones; require named multidisciplinary approval for deviations.",
+      "new": "Follow the center’s approved regimen and document each treatment milestone. Any change requires multidisciplinary approval. Record who approved it."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        1,
+        "issues",
+        4,
+        "proposal"
+      ],
+      "old": "Separate initial-request imaging, extension imaging and mandatory pretransplant operative staging; assign a date/owner to each.",
+      "new": "Record a date and a responsible clinician for each step. Distinguish imaging for the initial request, imaging for extensions and the required operative staging before transplantation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        1,
+        "issues",
+        5,
+        "proposal"
+      ],
+      "old": "Keep center approval, patient selection and post-transplant surveillance sign-off as three distinct recorded actions.",
+      "new": "Document approval of the center’s protocol, selection of the individual patient and approval of the surveillance plan after transplant as three separate decisions."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        2,
+        "issues",
+        0,
+        "proposal"
+      ],
+      "old": "Document expert pathology and obtain explicit local program acceptance for mixed tumors; do not silently equate the two evidence bases.",
+      "new": "Obtain expert pathology review. For a mixed tumor, confirm that the local program accepts this diagnosis and explain how the evidence differs from that for pure iCCA."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        2,
+        "issues",
+        1,
+        "proposal"
+      ],
+      "old": "Retain a prospective/registry-based institutional restriction until the group approves the program and consent requirements.",
+      "new": "Limit treatment to a prospective program or registry until the team approves the program and consent requirements."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        2,
+        "issues",
+        2,
+        "proposal"
+      ],
+      "old": "Use a patient-specific MDT control plan and separately review any checkpoint exposure. Record intended effect and transplant implications before treatment.",
+      "new": "Agree on a plan for tumor control at multidisciplinary review. Assess prior or planned checkpoint inhibitor use separately. Before treatment, record the goal and how treatment could affect transplantation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        3,
+        "issues",
+        3,
+        "proposal"
+      ],
+      "old": "Record both clinical treatment-response milestones and the complete NLRB chronology; do not use a shorter response interval as a substitute.",
+      "new": "Record the dates of clinical responses and the complete timeline required by the NLRB. A shorter clinical response interval cannot substitute for the required observation period."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        3,
+        "issues",
+        5,
+        "question"
+      ],
+      "old": "CEA and progression criteria for MELD-exception requests",
+      "new": "Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        3,
+        "issues",
+        6,
+        "proposal"
+      ],
+      "old": "Use ctDNA as additional prognostic/research information only. Coordinate the PET interval safely; seek interpretation rather than silently omit a specified test.",
+      "new": "Use circulating tumor DNA (ctDNA) only for prognosis or research. Plan PET timing around safe care. If the requested interval is unclear, seek clarification before omitting a required test."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        3,
+        "issues",
+        7,
+        "proposal"
+      ],
+      "old": "Assign separate owners for imaging/CEA renewal, clinical candidacy and postoperative oncology; record new concerns at each transition.",
+      "new": "Name the people responsible for repeat imaging and CEA testing, reassessment of transplant candidacy and postoperative oncology care. Record new concerns at each handoff."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        2,
+        "proposal"
+      ],
+      "old": "Decide and label local age/burden thresholds explicitly; compare expected transplant benefit with nontransplant options.",
+      "new": "Specify the program’s proposed age and tumor burden limits. Compare the expected benefit of transplantation with the available alternatives."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        3,
+        "proposal"
+      ],
+      "old": "Require a treatment-exposure and reserve review by nuclear medicine, IR and transplant teams before further liver-directed treatment.",
+      "new": "Before further liver-directed therapy, ask nuclear medicine, interventional radiology and transplant clinicians to review prior treatments and remaining liver function."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        4,
+        "proposal"
+      ],
+      "old": "Track clearance, control and scan dates separately. Confirm allocation interpretation rather than assuming the wording means a simple maximum scan age.",
+      "new": "Record when disease cleared, how long control has lasted and when scans were performed. Confirm how the allocation guidance applies to each interval before using it to judge whether imaging is current."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        5,
+        "proposal"
+      ],
+      "old": "Assign nuclear-medicine/radiology review, renewal and post-transplant follow-up owners in the local program.",
+      "new": "Identify who will review the nuclear medicine and radiology studies, renew the exception request and coordinate follow-up after transplant."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "issues",
+        1,
+        "proposal"
+      ],
+      "old": "Describe every extrahepatic site and tempo; obtain explicit selection approval rather than importing HCC/CRLM exclusions.",
+      "new": "Record every site of extrahepatic disease and how quickly it is changing. Seek explicit approval from the selection team. HCC and CRLM exclusion criteria do not automatically apply to HEHE."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "issues",
+        3,
+        "proposal"
+      ],
+      "old": "Document disease tempo, symptoms, alternatives and expected benefit before approval of the transplant plan; choose observation selectively, without imposing a universal mandatory observation interval.",
+      "new": "Document disease tempo, symptoms, alternatives and expected benefit before approval of the transplant plan. Choose observation selectively, without imposing a universal mandatory observation interval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "issues",
+        4,
+        "proposal"
+      ],
+      "old": "Assign pathology, imaging and allocation owners and explicitly document any extrahepatic disease decision.",
+      "new": "Name the people responsible for pathology, imaging and allocation review. Document how extrahepatic disease affected the decision."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "issues",
+        5,
+        "proposal"
+      ],
+      "old": "Ratify a joint sarcoma/transplant schedule, updated by explant risk and previous extrahepatic disease.",
+      "new": "The sarcoma and transplant teams should agree on a follow-up schedule and adjust it for the explant findings and any history of extrahepatic disease."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        6,
+        "issues",
+        0,
+        "proposal"
+      ],
+      "old": "Record pathology/molecular method and specific result when it drives management; do not infer β-catenin status from MRI.",
+      "new": "When a molecular finding affects management, record the pathology or molecular test used and its result. MRI cannot establish β-catenin status."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        6,
+        "issues",
+        1,
+        "proposal"
+      ],
+      "old": "Document the patient-specific resection/local-treatment assessment and response to appropriate risk-factor changes; distinguish inability from treatment failure.",
+      "new": "Document the patient-specific resection/local-treatment assessment and response to appropriate risk-factor changes. Distinguish inability from treatment failure."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        6,
+        "issues",
+        2,
+        "proposal"
+      ],
+      "old": "Show all four alternatives separately. Require all three components only for the fourth alternative; maintain a separate clinical benefit-risk review.",
+      "new": "Assess each of the four alternatives separately. Only the fourth requires all three components. In every case, weigh the expected clinical benefit of transplantation against its risks."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Open a bounded prospective beyond-UNOS downstaging cohort, not an unrestricted all-comers pathway.",
+      "new": "We propose a prospective study for selected patients whose initial tumor burden exceeded UNOS downstaging limits. Only patients meeting the proposed entry criteria would be considered."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "title"
+      ],
+      "old": "AFP-only failure or discordance with imaging",
+      "new": "When should AFP prompt a separate transplant review despite reassuring imaging?"
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Use a distinct biological-risk review; confirm the signal and restage. Do not permanently delist or treat a nonexistent target based on one AFP result.",
+      "new": "If AFP rises or remains elevated despite reassuring imaging, repeat the test and restage the disease. A single AFP result should never lead to permanent removal from the waiting list or to treatment without an identifiable target."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        0
+      ],
+      "old": "Repeat AFP using the same laboratory/assay in 2–4 weeks, sooner for a major jump or clinical concern. Review all dated prior values, baseline and peak AFP, treatment dates and the current response scan. The 2–4 week interval is an OPEN local operational proposal.",
+      "new": "The team proposes repeating AFP in 2–4 weeks using the same laboratory and assay. Repeat it sooner if the rise is substantial or there is clinical concern. Review the dates and results of prior tests, including baseline and peak AFP, alongside treatment dates and the latest response scan."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        1
+      ],
+      "old": "Check ALT/AST, bilirubin and active viral hepatitis or other plausible hepatic inflammation. Consider assay interference or an extrahepatic AFP source when clinically indicated; do not order indiscriminate tests without a differential diagnosis.",
+      "new": "Check ALT, AST and bilirubin. Look for active viral hepatitis or other causes of liver inflammation. Investigate assay interference or a source of AFP outside the liver only when the clinical findings suggest one."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        2
+      ],
+      "old": "Have transplant radiology re-review adequate multiphasic CT/MRI and the treatment-specific response category. With a persistent unexplained rise, consider the alternate contrast modality and chest/pelvic evaluation. PET is selective after unrevealing evaluation, not routine proof of no HCC.",
+      "new": "Ask a transplant radiologist to review the multiphasic CT or MRI for technical adequacy and assess response using the criteria for the treatment given. If the rise persists without explanation, consider the other contrast imaging modality and evaluate the chest and pelvis. Reserve PET for selected cases after an unrevealing workup. A negative PET scan cannot exclude HCC."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        3
+      ],
+      "old": "The governing allocation rule is met, or an individual review outcome is documented; technically adequate imaging shows no exclusionary progression, vascular invasion or extrahepatic disease; no unresolved alternative cause or unexplained accelerating AFP remains.",
+      "new": "Before resuming transplant planning, document that the patient meets the applicable allocation rule or record the outcome of individual review. Adequate imaging must exclude disqualifying progression, vascular invasion and extrahepatic disease. Resolve any alternative explanation for the AFP elevation or unexplained acceleration in AFP."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        4
+      ],
+      "old": "OPEN proposal after a biochemical hold: at least two AFP values at least 4 weeks apart showing a stable or falling trajectory below the applicable threshold, with contemporaneous reviewed imaging. Do not require AFP normalization or below 100 for every within-Milan patient. This confirmation interval is not prospectively validated.",
+      "new": "After a pause for rising AFP, the team proposes confirming that AFP is stable or falling below the applicable threshold on at least two measurements at least 4 weeks apart. Review imaging from the same period. Patients within Milan do not all need a normal AFP or a value below 100 ng/mL. This interval has not been prospectively validated."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        5
+      ],
+      "old": "All other observation requirements remain in force. B1 expanded-burden patients retain the separately proposed AFP below 100 and longer biology observation; satisfying B1.1 does not shorten B1, ICI washout, or OPTN waiting requirements.",
+      "new": "All other observation periods still apply. The proposed study for patients above the UNOS downstaging limits (B1) retains its own AFP threshold of <100 ng/mL and longer observation period. Completing this review does not shorten that period, the interval after checkpoint inhibitors or the OPTN waiting period."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        6
+      ],
+      "old": "POLICY: after any prior AFP above 1000, AFP at least 500 after treatment prevents automatic advancement through the standardized exception route and requires NLRB consideration. The team should not promise exception approval.",
+      "new": "If AFP ever exceeded 1,000 ng/mL and remains at or rises to ≥500 ng/mL after treatment, a standardized exception cannot proceed automatically. Refer the case to the National Liver Review Board (NLRB) for individual consideration. Approval is uncertain."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        7
+      ],
+      "old": "OPEN clinical proposal: confirmed AFP at least 500 is a high-risk LT hold pending biological and allocation review even if AFP never exceeded 1000. This deliberately conservative local rule is supported by retrospective outcomes, not mandated by OPTN for every candidate.",
+      "new": "Under the local proposal, a confirmed AFP ≥500 ng/mL would pause transplant planning for review of tumor biology and allocation, even if AFP never exceeded 1,000 ng/mL. Retrospective outcomes inform this precaution. OPTN does not require it for every candidate."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        8
+      ],
+      "old": "OPEN clinical proposal below 500: AFP at least 200 with two consecutive increases or a confirmed doubling prompts temporary hold and expedited restaging if the rise is unexplained. Lesser rises prompt repeat testing and MDT review, not automatic delisting. These combined thresholds are operational proposals, not a validated prediction rule.",
+      "new": "For an unexplained rise below 500 ng/mL, the team proposes pausing transplant planning and expediting restaging if AFP reaches ≥200 ng/mL with two consecutive increases or if a repeat test confirms a doubling. For smaller rises, repeat AFP and discuss the results with the multidisciplinary team. A smaller rise alone does not warrant delisting. These proposed criteria have not been validated as a prediction rule."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        9
+      ],
+      "old": "A fitted slope above 7.5 ng/mL per month is an additional warning, not a stand-alone stop. Review multiple dated values, timing of LRT and inflammation; do not extrapolate a long-term slope model from two closely spaced noisy measurements.",
+      "new": "An AFP slope above 7.5 ng/mL per month warrants closer review. Use multiple dated values and consider when liver-directed treatment occurred and whether inflammation is present. Two closely spaced measurements cannot establish a long-term trend. The slope alone should not stop transplant planning."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        10
+      ],
+      "old": "Do not permanently exclude for one AFP result. Persistent biochemical nonresponse after adequate evaluation may lead the group to decline the current transplant plan, but the rationale and possibility of reassessment must be documented.",
+      "new": "A single AFP result should never permanently exclude a patient. If AFP fails to respond despite a thorough evaluation, the team may decline the current transplant plan. Document why and whether reassessment is possible."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        11
+      ],
+      "old": "Do not call AFP-only rise RECIST or LI-RADS treatment progression. Do not give empiric LRT without an identified target, or add systemic therapy solely to make the AFP cross an allocation threshold without a justified oncologic indication.",
+      "new": "An AFP rise alone cannot establish progression under RECIST or LI-RADS. Liver-directed treatment requires a target. Use systemic therapy only when there is an oncologic indication, even if lowering AFP could help meet an allocation requirement."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        1,
+        "rules",
+        12
+      ],
+      "old": "Do not treat LDLT as an automatic escape from unfavorable tumor biology. Donor risk, recipient benefit and recurrence must be reviewed independently. New ICI use requires the separate B3 transplant safety decision.",
+      "new": "When considering living donor transplantation, assess recurrence risk, recipient benefit and donor risk separately. A living donor does not resolve concerns about tumor biology. If starting a checkpoint inhibitor, also review the transplant safety criteria in B3."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        2,
+        "stance"
+      ],
+      "old": "Develop an initial Vp1–2-only transplanting study; keep Vp3 registry-first and Vp4/hepatic-vein expansion closed.",
+      "new": "We propose limiting the initial transplant study to patients with Vp1 or Vp2 portal vein invasion. Follow patients with Vp3 in a registry first. The study would exclude Vp4 and hepatic vein invasion."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        3,
+        "stance"
+      ],
+      "old": "Use ≥90 days after the last ICI dose as the elective LT planning threshold, with a separate assessment of immune toxicity.",
+      "new": "For elective liver transplantation, we propose waiting at least 90 days after the last immune checkpoint inhibitor dose. The team would also assess immune-related toxicity separately."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        4,
+        "stance"
+      ],
+      "old": "Give the survival-benefit score zero clinical or allocation weight now; evaluate it in research-only evaluation only.",
+      "new": "Use the survival benefit score for research only. It should have no influence on clinical decisions or organ allocation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "pcca",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Keep size expansion, primary transperitoneal-biopsy exposure and cleared malignant nodes as three separate closed transplant strata. Distant or peritoneal metastasis, even after response, ends the transplant route.",
+      "new": "Review larger tumors, prior transperitoneal biopsy of the primary tumor and previously positive nodes that have cleared as three separate proposals. None is open for transplantation. A history of distant or peritoneal metastases excludes transplantation even after response."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "pcca",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Use resection first when an R0 operation and an adequate functional remnant are feasible.",
+      "new": "Favor resection when the surgeon expects to achieve negative margins and preserve enough functioning liver."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "pcca",
+        "reviews",
+        2,
+        "stance"
+      ],
+      "old": "Keep the established Mayo-style pathway as default; develop GemCis-only and SBRT/capecitabine as separately governed alternatives, without claiming equivalence or superiority.",
+      "new": "Keep the established Mayo-style protocol as the default. Evaluate gemcitabine plus cisplatin alone and SBRT with capecitabine as separate alternatives, each requiring approval. Comparative evidence has not established that either is equivalent or superior."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Keep the small-cirrhotic pathway separate; define the initial advanced study by pure, favorable-grade, localized morphology rather than an invented size cap.",
+      "new": "Keep the pathway for small tumors in patients with cirrhosis separate. For the initial advanced iCCA study, select patients with pure iCCA, favorable histologic grade and localized disease. The proposal sets no additional size limit."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Require six months of continuous disease control, but distinguish liver-only progression with salvage from permanent exclusion.",
+      "new": "Require six months of continuous disease control. If progression is confined to the liver, reassess whether further treatment can restore disease control before permanently excluding the patient."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        2,
+        "stance"
+      ],
+      "old": "Develop a prospective LDLT feasibility study, but do not permit transplantation under this proposal yet.",
+      "new": "We propose a prospective study to assess the feasibility of living donor liver transplantation. The proposal does not authorize transplantation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        3,
+        "stance"
+      ],
+      "old": "Keep closed. Proven malignant nodes or extrahepatic disease, current or previously treated, exclude the small-cirrhotic route and the advanced-iCCA study. Confirm node-negative status pathologically before listing.",
+      "new": "Confirmed nodal or extrahepatic metastases exclude patients from both the pathway for small tumors in cirrhosis and the advanced iCCA study, even after treatment. Confirm negative nodes by pathology before listing."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Require two expert HPB certifications of persistent unresectability, not a lesion-count shortcut.",
+      "new": "Two experienced hepatobiliary surgeons should independently confirm that the liver metastases remain unresectable. The number of lesions alone cannot establish unresectability."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Do not activate LT solely for presumed microscopic disease in radiographic NED; separate residual cancer from treatment-related liver failure.",
+      "new": "If imaging shows no evidence of disease, suspected microscopic cancer alone does not justify transplantation. Assess residual cancer and treatment-related liver failure separately."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        2,
+        "stance"
+      ],
+      "old": "Do not open molecular expansions initially; permit KRAS-mutant disease when all other selected criteria are met. Previous extrahepatic disease follows CRLM-B5.",
+      "new": "Keep the current molecular eligibility criteria. A patient with a KRAS mutation may qualify if all other selection criteria are met. Use CRLM-B5 to assess any history of extrahepatic disease."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        3,
+        "stance"
+      ],
+      "old": "Accept that recurrence may coexist with meaningful survival benefit, but plan one graft and account for recurrence treatment and all additional graft use.",
+      "new": "Recurrence can occur despite a meaningful survival benefit. Plan for one graft and track treatment for recurrence and any additional grafts used."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        4,
+        "stance"
+      ],
+      "old": "Keep previously treated extrahepatic disease closed in the initial CRLM pathway. Propose one narrow study stratum for limited, completely treated lung-only metastases; every other site stays closed.",
+      "new": "The initial pathway excludes patients with previously treated extrahepatic disease. A separate proposed study would consider only patients with limited lung metastases that were completely treated. All other extrahepatic sites remain excluded."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "nelm",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Require a demonstrable benefit trigger; excellent predicted post-LT survival alone is not enough.",
+      "new": "Document why transplantation is expected to improve the patient’s outcome compared with other treatments. A favorable prediction of survival after transplant alone is insufficient."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "nelm",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Activate only well-differentiated G1/G2 disease from a known portal-drained GEP primary; retain a six-month biology test.",
+      "new": "Limit initial eligibility to well-differentiated grade 1 or 2 tumors from a known gastroenteropancreatic primary that drains into the portal system. Assess disease behavior over six months."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "nelm",
+        "reviews",
+        2,
+        "stance"
+      ],
+      "old": "Use age as a review trigger, not an absolute exclusion; retain a conservative opening burden and a separately declared expansion band.",
+      "new": "Use age to prompt individual review. Keep the initial tumor burden limit conservative and define separate criteria for any proposed expansion."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "nelm",
+        "reviews",
+        3,
+        "stance"
+      ],
+      "old": "Allow previously resected nodal disease after complete clearance and ≥6 months without recurrence. Keep previous lung, bone or other solid-organ metastases closed. Nodal disease cleared only by non-surgical treatment needs individual review.",
+      "new": "Patients with previously resected nodal disease may be considered after complete clearance and ≥6 months without recurrence. Review patients individually if nonsurgical treatment alone cleared the nodes. A history of lung, bone or other solid-organ metastases remains an exclusion."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hehe",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Use six months of documented stability as an OPEN default for clinically stable HEHE, with explicit exceptions and continued assessment of whether LT is needed.",
+      "new": "For clinically stable patients with HEHE, we propose documenting six months of stability while reassessing whether transplantation is necessary. The group still needs to define when exceptions are appropriate."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hehe",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Start with liver-only disease and no macrovascular invasion. Define a separate extrahepatic stratum, not yet activated: lung-only disease that is stable for ≥6 months or completely resected or ablated. Bone, serosal and progressive extrahepatic disease stay closed. Do not select using an explant score.",
+      "new": "Initially, consider only liver-confined disease without macrovascular invasion. A separate proposal would consider lung-only metastases that remain stable for ≥6 months or have been completely resected or ablated. That option is not open. Bone metastases, serosal involvement and progressive extrahepatic disease remain exclusions. Do not use a score that requires explant findings to select patients."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hca",
+        "reviews",
+        0,
+        "stance"
+      ],
+      "old": "Use the four NLRB routes as OR alternatives, then separately prove a clinical indication for LT.",
+      "new": "A patient may meet any one of the four NLRB criteria. The transplant team must separately establish a clinical indication for liver transplantation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hca",
+        "reviews",
+        1,
+        "stance"
+      ],
+      "old": "Keep LT exceptional; size or concern about malignancy alone is not a transplant indication.",
+      "new": "Reserve transplantation for exceptional cases. Tumor size or concern about malignancy alone is insufficient."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        0,
+        "stance"
+      ],
+      "old": "Require 100% completion of the applicable clinical, allocation, donor and research determinations before activation.",
+      "new": "Before opening the protocol, document every applicable decision about clinical eligibility, allocation, donor safety and research approval. The target is 100% completion."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        1,
+        "stance"
+      ],
+      "old": "Require two independent recipient-benefit reviews and an explicit organ-use case; do not adopt a universal five-year survival cutoff.",
+      "new": "Obtain two independent assessments of the expected benefit to the recipient and explain why use of a graft is justified. The proposal sets no universal five-year survival threshold."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        2,
+        "stance"
+      ],
+      "old": "Do not relax donor criteria; fund independent follow-up and pause after a serious sentinel donor event.",
+      "new": "Retain existing donor criteria and fund independent donor follow-up. Pause the program if a serious sentinel event affects a donor."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        3,
+        "stance"
+      ],
+      "old": "Use a small staged pilot with all-screened accounting and explicit safety pauses; no automatic expansion on favorable recipient survival.",
+      "new": "Start with a small pilot in stages. Track everyone screened and define when safety concerns require a pause. Favorable recipient survival alone should not trigger expansion."
+    }
+  ],
+  "files": [
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "        \"q\": \"CEA and progression criteria for MELD-exception requests\",",
+      "new": "        \"q\": \"Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Open a bounded prospective beyond-UNOS downstaging cohort, not an unrestricted all-comers pathway.\",",
+      "new": "          \"stance\": \"We propose a prospective study for selected patients whose initial tumor burden exceeded UNOS downstaging limits. Only patients meeting the proposed entry criteria would be considered.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"title\": \"AFP-only failure or discordance with imaging\",",
+      "new": "          \"title\": \"When should AFP prompt a separate transplant review despite reassuring imaging?\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use a distinct biological-risk review; confirm the signal and restage. Do not permanently delist or treat a nonexistent target based on one AFP result.\",",
+      "new": "          \"stance\": \"If AFP rises or remains elevated despite reassuring imaging, repeat the test and restage the disease. A single AFP result should never lead to permanent removal from the waiting list or to treatment without an identifiable target.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Repeat AFP using the same laboratory/assay in 2–4 weeks, sooner for a major jump or clinical concern. Review all dated prior values, baseline and peak AFP, treatment dates and the current response scan. The 2–4 week interval is an OPEN local operational proposal.\",",
+      "new": "            \"The team proposes repeating AFP in 2–4 weeks using the same laboratory and assay. Repeat it sooner if the rise is substantial or there is clinical concern. Review the dates and results of prior tests, including baseline and peak AFP, alongside treatment dates and the latest response scan.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Check ALT/AST, bilirubin and active viral hepatitis or other plausible hepatic inflammation. Consider assay interference or an extrahepatic AFP source when clinically indicated; do not order indiscriminate tests without a differential diagnosis.\",",
+      "new": "            \"Check ALT, AST and bilirubin. Look for active viral hepatitis or other causes of liver inflammation. Investigate assay interference or a source of AFP outside the liver only when the clinical findings suggest one.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Have transplant radiology re-review adequate multiphasic CT/MRI and the treatment-specific response category. With a persistent unexplained rise, consider the alternate contrast modality and chest/pelvic evaluation. PET is selective after unrevealing evaluation, not routine proof of no HCC.\",",
+      "new": "            \"Ask a transplant radiologist to review the multiphasic CT or MRI for technical adequacy and assess response using the criteria for the treatment given. If the rise persists without explanation, consider the other contrast imaging modality and evaluate the chest and pelvis. Reserve PET for selected cases after an unrevealing workup. A negative PET scan cannot exclude HCC.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"The governing allocation rule is met, or an individual review outcome is documented; technically adequate imaging shows no exclusionary progression, vascular invasion or extrahepatic disease; no unresolved alternative cause or unexplained accelerating AFP remains.\",",
+      "new": "            \"Before resuming transplant planning, document that the patient meets the applicable allocation rule or record the outcome of individual review. Adequate imaging must exclude disqualifying progression, vascular invasion and extrahepatic disease. Resolve any alternative explanation for the AFP elevation or unexplained acceleration in AFP.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"OPEN proposal after a biochemical hold: at least two AFP values at least 4 weeks apart showing a stable or falling trajectory below the applicable threshold, with contemporaneous reviewed imaging. Do not require AFP normalization or below 100 for every within-Milan patient. This confirmation interval is not prospectively validated.\",",
+      "new": "            \"After a pause for rising AFP, the team proposes confirming that AFP is stable or falling below the applicable threshold on at least two measurements at least 4 weeks apart. Review imaging from the same period. Patients within Milan do not all need a normal AFP or a value below 100 ng/mL. This interval has not been prospectively validated.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"All other observation requirements remain in force. B1 expanded-burden patients retain the separately proposed AFP below 100 and longer biology observation; satisfying B1.1 does not shorten B1, ICI washout, or OPTN waiting requirements.\",",
+      "new": "            \"All other observation periods still apply. The proposed study for patients above the UNOS downstaging limits (B1) retains its own AFP threshold of <100 ng/mL and longer observation period. Completing this review does not shorten that period, the interval after checkpoint inhibitors or the OPTN waiting period.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"POLICY: after any prior AFP above 1000, AFP at least 500 after treatment prevents automatic advancement through the standardized exception route and requires NLRB consideration. The team should not promise exception approval.\",",
+      "new": "            \"If AFP ever exceeded 1,000 ng/mL and remains at or rises to ≥500 ng/mL after treatment, a standardized exception cannot proceed automatically. Refer the case to the National Liver Review Board (NLRB) for individual consideration. Approval is uncertain.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"OPEN clinical proposal: confirmed AFP at least 500 is a high-risk LT hold pending biological and allocation review even if AFP never exceeded 1000. This deliberately conservative local rule is supported by retrospective outcomes, not mandated by OPTN for every candidate.\",",
+      "new": "            \"Under the local proposal, a confirmed AFP ≥500 ng/mL would pause transplant planning for review of tumor biology and allocation, even if AFP never exceeded 1,000 ng/mL. Retrospective outcomes inform this precaution. OPTN does not require it for every candidate.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"OPEN clinical proposal below 500: AFP at least 200 with two consecutive increases or a confirmed doubling prompts temporary hold and expedited restaging if the rise is unexplained. Lesser rises prompt repeat testing and MDT review, not automatic delisting. These combined thresholds are operational proposals, not a validated prediction rule.\",",
+      "new": "            \"For an unexplained rise below 500 ng/mL, the team proposes pausing transplant planning and expediting restaging if AFP reaches ≥200 ng/mL with two consecutive increases or if a repeat test confirms a doubling. For smaller rises, repeat AFP and discuss the results with the multidisciplinary team. A smaller rise alone does not warrant delisting. These proposed criteria have not been validated as a prediction rule.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"A fitted slope above 7.5 ng/mL per month is an additional warning, not a stand-alone stop. Review multiple dated values, timing of LRT and inflammation; do not extrapolate a long-term slope model from two closely spaced noisy measurements.\",",
+      "new": "            \"An AFP slope above 7.5 ng/mL per month warrants closer review. Use multiple dated values and consider when liver-directed treatment occurred and whether inflammation is present. Two closely spaced measurements cannot establish a long-term trend. The slope alone should not stop transplant planning.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Do not permanently exclude for one AFP result. Persistent biochemical nonresponse after adequate evaluation may lead the group to decline the current transplant plan, but the rationale and possibility of reassessment must be documented.\",",
+      "new": "            \"A single AFP result should never permanently exclude a patient. If AFP fails to respond despite a thorough evaluation, the team may decline the current transplant plan. Document why and whether reassessment is possible.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Do not call AFP-only rise RECIST or LI-RADS treatment progression. Do not give empiric LRT without an identified target, or add systemic therapy solely to make the AFP cross an allocation threshold without a justified oncologic indication.\",",
+      "new": "            \"An AFP rise alone cannot establish progression under RECIST or LI-RADS. Liver-directed treatment requires a target. Use systemic therapy only when there is an oncologic indication, even if lowering AFP could help meet an allocation requirement.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "            \"Do not treat LDLT as an automatic escape from unfavorable tumor biology. Donor risk, recipient benefit and recurrence must be reviewed independently. New ICI use requires the separate B3 transplant safety decision.\"",
+      "new": "            \"When considering living donor transplantation, assess recurrence risk, recipient benefit and donor risk separately. A living donor does not resolve concerns about tumor biology. If starting a checkpoint inhibitor, also review the transplant safety criteria in B3.\""
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Develop an initial Vp1–2-only transplanting study; keep Vp3 registry-first and Vp4/hepatic-vein expansion closed.\",",
+      "new": "          \"stance\": \"We propose limiting the initial transplant study to patients with Vp1 or Vp2 portal vein invasion. Follow patients with Vp3 in a registry first. The study would exclude Vp4 and hepatic vein invasion.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use ≥90 days after the last ICI dose as the elective LT planning threshold, with a separate assessment of immune toxicity.\",",
+      "new": "          \"stance\": \"For elective liver transplantation, we propose waiting at least 90 days after the last immune checkpoint inhibitor dose. The team would also assess immune-related toxicity separately.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Give the survival-benefit score zero clinical or allocation weight now; evaluate it in research-only evaluation only.\",",
+      "new": "          \"stance\": \"Use the survival benefit score for research only. It should have no influence on clinical decisions or organ allocation.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep size expansion, primary transperitoneal-biopsy exposure and cleared malignant nodes as three separate closed transplant strata. Distant or peritoneal metastasis, even after response, ends the transplant route.\",",
+      "new": "          \"stance\": \"Review larger tumors, prior transperitoneal biopsy of the primary tumor and previously positive nodes that have cleared as three separate proposals. None is open for transplantation. A history of distant or peritoneal metastases excludes transplantation even after response.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use resection first when an R0 operation and an adequate functional remnant are feasible.\",",
+      "new": "          \"stance\": \"Favor resection when the surgeon expects to achieve negative margins and preserve enough functioning liver.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep the established Mayo-style pathway as default; develop GemCis-only and SBRT/capecitabine as separately governed alternatives, without claiming equivalence or superiority.\",",
+      "new": "          \"stance\": \"Keep the established Mayo-style protocol as the default. Evaluate gemcitabine plus cisplatin alone and SBRT with capecitabine as separate alternatives, each requiring approval. Comparative evidence has not established that either is equivalent or superior.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep the small-cirrhotic pathway separate; define the initial advanced study by pure, favorable-grade, localized morphology rather than an invented size cap.\",",
+      "new": "          \"stance\": \"Keep the pathway for small tumors in patients with cirrhosis separate. For the initial advanced iCCA study, select patients with pure iCCA, favorable histologic grade and localized disease. The proposal sets no additional size limit.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Require six months of continuous disease control, but distinguish liver-only progression with salvage from permanent exclusion.\",",
+      "new": "          \"stance\": \"Require six months of continuous disease control. If progression is confined to the liver, reassess whether further treatment can restore disease control before permanently excluding the patient.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Develop a prospective LDLT feasibility study, but do not permit transplantation under this proposal yet.\",",
+      "new": "          \"stance\": \"We propose a prospective study to assess the feasibility of living donor liver transplantation. The proposal does not authorize transplantation.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep closed. Proven malignant nodes or extrahepatic disease, current or previously treated, exclude the small-cirrhotic route and the advanced-iCCA study. Confirm node-negative status pathologically before listing.\",",
+      "new": "          \"stance\": \"Confirmed nodal or extrahepatic metastases exclude patients from both the pathway for small tumors in cirrhosis and the advanced iCCA study, even after treatment. Confirm negative nodes by pathology before listing.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Require two expert HPB certifications of persistent unresectability, not a lesion-count shortcut.\",",
+      "new": "          \"stance\": \"Two experienced hepatobiliary surgeons should independently confirm that the liver metastases remain unresectable. The number of lesions alone cannot establish unresectability.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Do not activate LT solely for presumed microscopic disease in radiographic NED; separate residual cancer from treatment-related liver failure.\",",
+      "new": "          \"stance\": \"If imaging shows no evidence of disease, suspected microscopic cancer alone does not justify transplantation. Assess residual cancer and treatment-related liver failure separately.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Do not open molecular expansions initially; permit KRAS-mutant disease when all other selected criteria are met. Previous extrahepatic disease follows CRLM-B5.\",",
+      "new": "          \"stance\": \"Keep the current molecular eligibility criteria. A patient with a KRAS mutation may qualify if all other selection criteria are met. Use CRLM-B5 to assess any history of extrahepatic disease.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Accept that recurrence may coexist with meaningful survival benefit, but plan one graft and account for recurrence treatment and all additional graft use.\",",
+      "new": "          \"stance\": \"Recurrence can occur despite a meaningful survival benefit. Plan for one graft and track treatment for recurrence and any additional grafts used.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep previously treated extrahepatic disease closed in the initial CRLM pathway. Propose one narrow study stratum for limited, completely treated lung-only metastases; every other site stays closed.\",",
+      "new": "          \"stance\": \"The initial pathway excludes patients with previously treated extrahepatic disease. A separate proposed study would consider only patients with limited lung metastases that were completely treated. All other extrahepatic sites remain excluded.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Require a demonstrable benefit trigger; excellent predicted post-LT survival alone is not enough.\",",
+      "new": "          \"stance\": \"Document why transplantation is expected to improve the patient’s outcome compared with other treatments. A favorable prediction of survival after transplant alone is insufficient.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Activate only well-differentiated G1/G2 disease from a known portal-drained GEP primary; retain a six-month biology test.\",",
+      "new": "          \"stance\": \"Limit initial eligibility to well-differentiated grade 1 or 2 tumors from a known gastroenteropancreatic primary that drains into the portal system. Assess disease behavior over six months.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use age as a review trigger, not an absolute exclusion; retain a conservative opening burden and a separately declared expansion band.\",",
+      "new": "          \"stance\": \"Use age to prompt individual review. Keep the initial tumor burden limit conservative and define separate criteria for any proposed expansion.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Allow previously resected nodal disease after complete clearance and ≥6 months without recurrence. Keep previous lung, bone or other solid-organ metastases closed. Nodal disease cleared only by non-surgical treatment needs individual review.\",",
+      "new": "          \"stance\": \"Patients with previously resected nodal disease may be considered after complete clearance and ≥6 months without recurrence. Review patients individually if nonsurgical treatment alone cleared the nodes. A history of lung, bone or other solid-organ metastases remains an exclusion.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use six months of documented stability as an OPEN default for clinically stable HEHE, with explicit exceptions and continued assessment of whether LT is needed.\",",
+      "new": "          \"stance\": \"For clinically stable patients with HEHE, we propose documenting six months of stability while reassessing whether transplantation is necessary. The group still needs to define when exceptions are appropriate.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Start with liver-only disease and no macrovascular invasion. Define a separate extrahepatic stratum, not yet activated: lung-only disease that is stable for ≥6 months or completely resected or ablated. Bone, serosal and progressive extrahepatic disease stay closed. Do not select using an explant score.\",",
+      "new": "          \"stance\": \"Initially, consider only liver-confined disease without macrovascular invasion. A separate proposal would consider lung-only metastases that remain stable for ≥6 months or have been completely resected or ablated. That option is not open. Bone metastases, serosal involvement and progressive extrahepatic disease remain exclusions. Do not use a score that requires explant findings to select patients.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Use the four NLRB routes as OR alternatives, then separately prove a clinical indication for LT.\",",
+      "new": "          \"stance\": \"A patient may meet any one of the four NLRB criteria. The transplant team must separately establish a clinical indication for liver transplantation.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "          \"stance\": \"Keep LT exceptional; size or concern about malignancy alone is not a transplant indication.\",",
+      "new": "          \"stance\": \"Reserve transplantation for exceptional cases. Tumor size or concern about malignancy alone is insufficient.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "      \"stance\": \"Require 100% completion of the applicable clinical, allocation, donor and research determinations before activation.\",",
+      "new": "      \"stance\": \"Before opening the protocol, document every applicable decision about clinical eligibility, allocation, donor safety and research approval. The target is 100% completion.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "      \"stance\": \"Require two independent recipient-benefit reviews and an explicit organ-use case; do not adopt a universal five-year survival cutoff.\",",
+      "new": "      \"stance\": \"Obtain two independent assessments of the expected benefit to the recipient and explain why use of a graft is justified. The proposal sets no universal five-year survival threshold.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "      \"stance\": \"Do not relax donor criteria; fund independent follow-up and pause after a serious sentinel donor event.\",",
+      "new": "      \"stance\": \"Retain existing donor criteria and fund independent donor follow-up. Pause the program if a serious sentinel event affects a donor.\","
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "      \"stance\": \"Use a small staged pilot with all-screened accounting and explicit safety pauses; no automatic expansion on favorable recipient survival.\",",
+      "new": "      \"stance\": \"Start with a small pilot in stages. Track everyone screened and define when safety concerns require a pause. Favorable recipient survival alone should not trigger expansion.\","
+    }
+  ]
+}

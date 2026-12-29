@@ -56,11 +56,13 @@
       }
      ],
      "divergence": "The four guidelines disagree on intervals, resection thresholds and stopping, NCCN declines to choose among them, and no study compares management under any of them on any outcome.",
-     "proposal": "The roadmap uses Kyoto 2024 as its provisional spine (most recent, built on commissioned systematic reviews, cited by NCCN) while stating this is a choice, not demonstrated superiority. It takes non-IPMN management from the European guideline and ACG, and shows what the other three guidelines would do instead.",
+     "proposal": "The draft uses Kyoto 2024 as its provisional framework (most recent, built on commissioned systematic reviews, cited by NCCN) while stating this is a choice, not demonstrated superiority. It takes non-IPMN management from the European guideline and ACG, and shows what the other three guidelines would do instead.",
      "proposal_locator": "Practice choices with limited evidence · item 1; Gate 5 · Reasonable 'Where the entity cannot be settled on imaging…' note; Provenance",
      "rationale": "NCCN takes no position and tells the reader to use the most recent available cyst guideline. The four differ on intervals, on resection thresholds and on stopping, and no study compares them. Until one is named, the same patient is managed differently depending on who sees them.",
      "audit": "Guideline and version recorded on every board output; proportion of cases managed off the named schedule.",
-     "web": "pcyst/#question-PCYST-D1"
+     "web": "pcyst/#question-PCYST-D1",
+     "number": 15,
+     "total": 19
     },
     {
      "id": "PCYST-D2",
@@ -107,7 +109,9 @@
      "proposal_locator": "Gate 8 · Standard options local approval note and option 'Kyoto 2024 schedule'; Gate 8 · Standard 'Use MRI with MRCP…'; Gate 8 · Avoid 'Do not mix the four schedules…'; Gate 1 · Reasonable 'Pancreas-protocol CT is an acceptable substitute…'",
      "rationale": "The four schedules differ by a factor of three or more in imaging per patient-decade for the same cyst, and three of the four state in their own texts that their intervals are not evidence-based. A schedule assembled case by case cannot be audited and cannot generate a growth rate. The ACG 2 to 3 cm band is now resolved from the full text — MRI or EUS every 6 to 12 months for 3 years, then yearly for 4 — so the remaining question is which guideline, not which reading of a figure.",
      "audit": "Schedule assigned at enrolment; adherence to interval; proportion of scans on the assigned modality.",
-     "web": "pcyst/#question-PCYST-D2"
+     "web": "pcyst/#question-PCYST-D2",
+     "number": 7,
+     "total": 19
     },
     {
      "id": "PCYST-D3",
@@ -156,11 +160,13 @@
       }
      ],
      "divergence": "The three cohorts behind these positions reach opposite conclusions, which the roadmap attributes to differences in baseline selection, conditioning on 5-year survival, counting high-grade dysplasia as an event and length of follow-up, and no study has randomised stopping.",
-     "proposal": "No winner is picked. The roadmap applies only the shared rule (stop when the patient is no longer a surgical candidate, judged on fitness not age and reassessed each visit) and holds that competing risk, not incidence ratios, is the sound argument for stopping. Any stop is a recorded decision explained to the patient, never a lapsed recall.",
+     "proposal": "At each visit, reassess whether the patient could undergo surgery. Base this judgment on fitness and competing risks, rather than age alone. Stop surveillance if surgery is no longer an option. Explain and document the decision so that a missed recall is never mistaken for a planned stop. The team has not chosen between the other stopping rules.",
      "proposal_locator": "Gate 9 · Standard 'Stop when the patient is no longer a candidate…'; Gate 9 · Standard options order note; Practice choices with limited evidence · item 15; Gate 9 · Avoid 'Do not call stopping a discharge…' and 'Do not let surveillance stop by default…'",
      "rationale": "Each has a different failure mode. Continuing indefinitely commits imaging to patients who will die of something else; stopping at 5 years accepts a documented 4.4% rate of invasive cancer after that point in one referral cohort; the age-and-size rule rests on two and three cancers with confidence intervals compatible with a threefold excess, in a retrospective cohort no guideline has endorsed. The three supporting cohorts differ in baseline selection, in conditioning on survival to 5 years, in whether high-grade dysplasia counts as an event against an invasive-cancer comparator, and in how long they watched past the mark — and those four differences account for their opposite conclusions. Choosing a rule means choosing one of those designs.",
      "audit": "Stopping decisions by rule applied, and any pancreatic cancer diagnosed after surveillance stopped, reported as a named event.",
-     "web": "pcyst/#question-PCYST-D3"
+     "web": "pcyst/#question-PCYST-D3",
+     "number": 8,
+     "total": 19
     },
     {
      "id": "PCYST-D4",
@@ -213,11 +219,13 @@
       }
      ],
      "divergence": "Sendai and the European guideline treat size as grounds to operate (30 and 40 mm), the IAP guidelines since 2012 do not, and the only large validation found that 30 mm did not stratify risk.",
-     "proposal": "Not on size alone. The roadmap counts a cyst of 30 mm or more as one worrisome feature, lets the count, trajectory and fitness drive the next step, and advises against operating on a single worrisome feature, while acknowledging that the European 40 mm relative indication remains a live position held by serious people.",
+     "proposal": "Size alone does not determine management. The roadmap counts a cyst of 30 mm or more as one worrisome feature, lets the count, trajectory and fitness drive the next step, and advises against operating on a single worrisome feature, while acknowledging that the European 40 mm relative indication remains a live position held by serious people.",
      "proposal_locator": "Gate 2 · Avoid 'Do not treat a cyst of 30 mm or more as a high-risk stigma…'; Gate 3 · Avoid 'Do not read one worrisome feature as an indication to operate'; Decisions table · item 4 · why",
      "rationale": "Sendai 2006 made more than 30 mm a resection trigger from multivariate analyses in two series of 15 and 32 patients; Fukuoka 2012 demoted size on the ground that it is a weaker indicator than nodules or cytology; Fukuoka 2017 said size alone is not an appropriate parameter to indicate surgery while keeping 3 cm as a worrisome feature and 2 cm as a consideration under 65; Kyoto 2024 keeps it as a worrisome feature; the European guideline makes 40 mm a relative indication. A single worrisome feature carried a non-significant hazard ratio in the validation cohort, and that same cohort found risk stratified at 20 mm but not at 30 mm. The evidence does not support size alone — but the European position is live and is held by serious people.",
      "audit": "Resections by largest cyst dimension and by number of worrisome features, with final histology.",
-     "web": "pcyst/#question-PCYST-D4"
+     "web": "pcyst/#question-PCYST-D4",
+     "number": 1,
+     "total": 19
     },
     {
      "id": "PCYST-D5",
@@ -266,11 +274,13 @@
       }
      ],
      "divergence": "NCCN's summary of the international group says resect all while the European guideline says surveil under 40 mm without risk features; Kyoto 2024 does not adjudicate, and the roadmap calls this the sharpest disagreement on the page.",
-     "proposal": "The roadmap does not choose, but reports that its full-text read moves the balance toward the European position (surveil presumed MCN under 40 mm without risk features; resect at 40 mm, or with symptoms or a nodule), conceding that 'resect all' is held by serious people because invasion is hard to detect preoperatively. Age-dependent thresholds remain open.",
+     "proposal": "The group has not chosen between the alternatives. The roadmap reports that its full-text read moves the balance toward the European position (surveil presumed MCN under 40 mm without risk features; resect at 40 mm, or with symptoms or a nodule), conceding that 'resect all' is held by serious people because invasion is hard to detect preoperatively. Age-dependent thresholds remain open.",
      "proposal_locator": "Gate 5 · Standard options local approval note; Gate 5 · Standard option 'Mucinous cystic neoplasm — resect, but where is the threshold?'",
      "rationale": "NCCN, summarising the international group, says resect all; the European evidence-based guideline says it is safe to follow those under 40 mm. The malignant risk is under 15%, and the two positions differ by a substantial number of distal pancreatectomies a year.",
      "audit": "Mucinous cystic neoplasms by size, management chosen, and final histology in every resected case.",
-     "web": "pcyst/#question-PCYST-D5"
+     "web": "pcyst/#question-PCYST-D5",
+     "number": 10,
+     "total": 19
     },
     {
      "id": "PCYST-D6",
@@ -323,7 +333,9 @@
      "proposal_locator": "Gate 4 · entry criteria; Gate 4 · Standard options 'Cyst fluid glucose', 'Cytology', 'Targeted next-generation sequencing of cyst fluid'; Gate 4 · Avoid 'Do not treat a negative fluid result…'; Gate 4 local approval note",
      "rationale": "Glucose outperformed CEA head to head on pooled data, but neither ACG nor the European guideline names it, Kyoto quotes it without recommending it, and the two meta-analyses behind it pool largely the same seven primary studies so are not independent confirmation of each other. The molecular panel has good prospective multi-institutional data, is required by no guideline, is a single laboratory's assay analysed in a single laboratory, has a coverage question, and has a sensitivity of 47% rather than 90% for mucinous cystic neoplasm specifically. [PAYER]",
      "audit": "Tests sent per aspirate, non-diagnostic rate, and whether each result changed the recorded plan.",
-     "web": "pcyst/#question-PCYST-D6"
+     "web": "pcyst/#question-PCYST-D6",
+     "number": 4,
+     "total": 19
     },
     {
      "id": "PCYST-D7",
@@ -374,7 +386,9 @@
      "proposal_locator": "Gate 2 · Reasonable options 'Straight to resection without aspiration' and 'EUS with aspiration first', with local approval note; Gate 3 · Standard 'Do endoscopic ultrasound…'",
      "rationale": "Kyoto 2024 says aspiration should not be done when a high-risk stigma is obvious and surgery will follow regardless; ACG makes EUS conditional on specific triggers. A standing EUS costs a procedure in every case; a selective policy accepts that some resections are decided on cross-sectional imaging alone, in a disease where one diagnosis in four turns out to be wrong.",
      "audit": "Proportion of cyst resections with preoperative EUS, and the final histology in each.",
-     "web": "pcyst/#question-PCYST-D7"
+     "web": "pcyst/#question-PCYST-D7",
+     "number": 5,
+     "total": 19
     },
     {
      "id": "PCYST-D8",
@@ -431,7 +445,9 @@
      "proposal_locator": "Gate 3 · Standard 'Define growth rate before using it…'; Gate 1 · Avoid 'Do not enter a cyst into surveillance without a baseline…'; Gate 8 · Standard 'Use MRI with MRCP…'; Practice choices with limited evidence · item 5",
      "rationale": "There are four definitions, not three: Kyoto 2.5 mm per year, ACG more than 3 mm per year, Fukuoka 2017 5 mm over 2 years, the European guideline 5 mm per year. Kyoto adopted 2.5 because it was the value most frequently reported among candidates spanning 0.96 to 3.5 mm per year, which is a choice by vote frequency rather than performance. None has published measurement reproducibility and 2.5 mm is inside the range over which two readers can disagree. Separately, in the one cohort that measured both, the increase in main pancreatic duct diameter over 5 years predicted later carcinoma (SHR 1.71 per mm, 1.44 to 2.03) and the increase in cyst size did not show a significant association (SHR 1.46 per 10 mm, 0.96 to 2.20) — and no guideline records duct growth, Kyoto having considered and rejected it for lack of evidence.",
      "audit": "Report completeness for size and duct diameter; proportion of progression events declared on a same-modality comparison.",
-     "web": "pcyst/#question-PCYST-D8"
+     "web": "pcyst/#question-PCYST-D8",
+     "number": 2,
+     "total": 19
     },
     {
      "id": "PCYST-D9",
@@ -474,11 +490,13 @@
       }
      ],
      "divergence": "Kyoto's two statements point in opposite directions for high-grade dysplasia at the margin without invasion in a fit patient, and the margin and total-pancreatectomy data are small or pooled across indications.",
-     "proposal": "No rule is set; the roadmap asks the programme to decide in advance, with the total-pancreatectomy numbers in hand, not in theatre. Meanwhile: act on frozen-section margin grade, never accept a denuded margin as clear, and discuss total pancreatectomy with every patient before any operation in which it could arise.",
+     "proposal": "The program still needs to decide in advance, with the total-pancreatectomy numbers in hand, not in theatre. Meanwhile: act on frozen-section margin grade, never accept a denuded margin as clear, and discuss total pancreatectomy with every patient before any operation in which it could arise.",
      "proposal_locator": "Gate 7 · Reasonable options local approval note; Practice choices with limited evidence · item 20; Gate 7 · Standard 'Take an intraoperative frozen section…'; Gate 7 · Avoid 'Do not accept a denuded duct margin as clear' and 'Do not commit to an extent of resection…'",
      "rationale": "Kyoto 2024 recommends additional resection for high-grade dysplasia at the frozen-section margin and, separately, permits leaving it. The full text conditions the permission on the patient being older or frail, on invasive cancer already being present so that prognosis is set by the invasive component, and on colloid-type disease. The unresolved case is high-grade dysplasia at the margin with no invasive component in a fit patient, where clearing it may mean a total pancreatectomy at 25% major morbidity and 6% 30-day mortality (95% CI 4 to 8%). This should not be settled for the first time in theatre. [EXPERTISE]",
      "audit": "Margin grade, extent taken, 90-day morbidity and mortality, and remnant recurrence.",
-     "web": "pcyst/#question-PCYST-D9"
+     "web": "pcyst/#question-PCYST-D9",
+     "number": 11,
+     "total": 19
     },
     {
      "id": "PCYST-D10",
@@ -527,11 +545,13 @@
       }
      ],
      "divergence": "Three guidelines surveil every resected IPMN and AGA does not, and the best recurrence series and the series Fukuoka 2017 cites (62% risk of a new IPMN at 10 years) point in opposite directions.",
-     "proposal": "The page's spine is Kyoto 2024: yearly remnant imaging, 6-monthly with family history or high-grade dysplasia, assigned at discharge. It records rather than resolves the non-invasive branch-duct question; adopting the AGA position must be a written, audited departure. A resected MCN without cancer remains open; a resected serous cystadenoma or drained pseudocyst is not surveilled.",
+     "proposal": "The proposed schedule follows Kyoto 2024 guidance. It recommends yearly remnant imaging, 6-monthly with family history or high-grade dysplasia, assigned at discharge. It records rather than resolves the non-invasive branch-duct question; adopting the AGA position must be a written, audited departure. A resected MCN without cancer remains open; a resected serous cystadenoma or drained pseudocyst is not surveilled.",
      "proposal_locator": "Gate 10 · Standard option 'Kyoto 2024 — interval by risk factor'; Gate 10 · entry criteria; Gate 10 · Standard 'Base the schedule on the recurrence pattern…' note; Gate 10 · Avoid 'Do not discharge a patient after resection of a non-invasive IPMN on the AGA rule…' and 'Do not surveil a resected serous cystadenoma…'; Gate 10 local approval note",
      "rationale": "Kyoto, ACG and the European guideline surveil every resected IPMN; AGA 2015 recommends against surveillance of resected cysts without high-grade dysplasia or malignancy and concedes that no case series report outcomes in that group. The best recurrence series found 9% recurrence after non-invasive IPMN, with 1 of 197 non-invasive branch-duct lesions (0.5%) recurring as cancer, and suggested surveillance could be avoided in selected cases — while the series Fukuoka 2017 cites found the 10-year risk of a new IPMN after resection of non-invasive disease to be 62%, with invasive IPMN in 38%. Decide also whether a resected mucinous cystic neoplasm without cancer is followed, where ACG says no on an absence of events in a 90-patient series and the European guideline is silent.",
      "audit": "Post-resection schedule assigned by histology, remnant recurrence, and reoperation.",
-     "web": "pcyst/#question-PCYST-D10"
+     "web": "pcyst/#question-PCYST-D10",
+     "number": 12,
+     "total": 19
     },
     {
      "id": "PCYST-D11",
@@ -574,11 +594,13 @@
       }
      ],
      "divergence": "No guideline states an entry rule, and the only quantitative support is a stopping-cohort ratio from three cancers that falls with age because the comparator's incidence rises.",
-     "proposal": "No entry rule is proposed; the roadmap calls this a governance choice without comparative evidence. Its stance: any rule should rest on competing risk rather than standardised incidence ratios, and a patient who would not be operated on whatever the imaging showed should not be under surveillance.",
+     "proposal": "No entry rule is proposed. The roadmap calls this a governance choice without comparative evidence. Its stance: any rule should rest on competing risk rather than standardised incidence ratios, and a patient who would not be operated on whatever the imaging showed should not be under surveillance.",
      "proposal_locator": "Gate 6 · Reasonable options local approval note; Gate 6 · Standard 'Stop the surveillance conversation entirely…'; Practice choices with limited evidence · item 15; Decisions table · item 11 · why",
      "rationale": "All four guidelines agree surveillance stops when a patient is no longer a surgical candidate, and AGA 2015 comes closest to an entry rule by calling surveillance inappropriate where life expectancy is limited, but none states one. Standardised incidence ratios suggest a stable small cyst adds nothing to background risk in patients over 75 — from 3 cancers, with an interval of 0.23 to 3.39 — and all-cause mortality in that group is about sixteen times disease-specific mortality. The ratio also falls with age because the comparator population's incidence rises, so the competing-risk argument is the sound one and the standardised-incidence-ratio argument is not. Setting an entry rule is a governance decision with no comparative evidence either way.",
      "audit": "New surveillance enrolments by age and cyst size, with the reason for enrolment recorded.",
-     "web": "pcyst/#question-PCYST-D11"
+     "web": "pcyst/#question-PCYST-D11",
+     "number": 9,
+     "total": 19
     },
     {
      "id": "PCYST-D12",
@@ -588,14 +610,22 @@
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "pcyst/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
+     "divergence": "The program must decide this question locally.",
      "proposal": "Partly stated: the board design makes the coordinator owner of the registry, with every cyst entered at first presentation and closed only on resection, a recorded stop or death; each patient has a named recall owner, and the dashboard lists overdue patients by name monthly. No owner is named for the annual review against guideline versions.",
      "proposal_locator": "Operations · board meeting items 8–10 ('Output', 'Documentation', 'Registry'); Operations · dashboard item 2; Gate 8 · Avoid 'Do not run surveillance without a named owner…'",
      "rationale": "Every schedule here assumes the next scan happens, and the default failure mode of a surveillance programme is silence. Kyoto 2024, ACG 2018, the European 2018 guideline and NCCN all revise on different cycles, and this page is a first draft with no ratified roadmap behind it.",
      "audit": "Named owner, with the guideline edition and date recorded, an agreed update cycle, and a monthly overdue-by-name report.",
-     "web": "pcyst/#question-PCYST-D12"
+     "web": "pcyst/#question-PCYST-D12",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 16,
+     "total": 19
     },
     {
      "id": "PCYST-D13",
@@ -646,7 +676,9 @@
      "proposal_locator": "Gate 2 · Standard 'Resect, in a patient fit for pancreatectomy…' and note; Practice choices with limited evidence · item 3; Decisions table · item 13 · why and audit",
      "rationale": "The current 5 mm criterion is already guideline-based. Evidence examining 10 mm or other cutoffs should remain in the appraisal, without turning it into a separate local threshold vote. Standardizing measurement and resolving equivocal nodules are the actionable programme decisions.",
      "audit": "Resections by nodule height and enhancement, with final histology; proportion of EUS reports stating nodule height in millimetres.",
-     "web": "pcyst/#question-PCYST-D13"
+     "web": "pcyst/#question-PCYST-D13",
+     "number": 3,
+     "total": 19
     },
     {
      "id": "PCYST-D14",
@@ -699,7 +731,9 @@
      "proposal_locator": "Decisions table · item 14 · why; Practice choices with limited evidence · item 9; Gate 8 · Standard option 'Kyoto 2024 schedule' caveat",
      "rationale": "Guidelines differ in surveillance schedules, and retrospective validation does not establish an optimal interval. The roadmap should apply its chosen schedule consistently while retaining the limitations of the size-band evidence in the appraisal. Audit adherence, progression and harms; do not imply that failure to separate risk in one cohort invalidates the guideline interval.",
      "audit": "Surveillance studies per patient-year by size band, and progression events by size band.",
-     "web": "pcyst/#question-PCYST-D14"
+     "web": "pcyst/#question-PCYST-D14",
+     "number": 17,
+     "total": 19
     },
     {
      "id": "PCYST-D15",
@@ -750,7 +784,9 @@
      "proposal_locator": "Gate 4 · Standard option 'Cytology'; Gate 2 · Reasonable option 'EUS with aspiration first'; Gate 2 local approval note; Practice choices with limited evidence · item 10; Operations · board meeting item 7 'Pathology'",
      "rationale": "Kyoto 2024 makes suspicious or positive cytology a high-risk stigma and puts the absolute risk of high-grade dysplasia or invasive carcinoma at 91 to 100% and 100% for those two readings. The same document puts the overall sensitivity of cyst fluid cytology at 28.7% (4.8 to 61.5%), and 59 to 60% of specimens were less than optimal or unsatisfactory for cytology in the two large molecular series. The result is decisive one way and nearly uninformative the other, and it now sits inside the risk classification, so the programme needs a named cytopathology arrangement and an agreed vocabulary before it acts on the word 'suspicious'.",
      "audit": "Cytology category reported per aspirate, specimen adequacy, decision taken, and final histology where an operation followed.",
-     "web": "pcyst/#question-PCYST-D15"
+     "web": "pcyst/#question-PCYST-D15",
+     "number": 6,
+     "total": 19
     },
     {
      "id": "PCYST-D16",
@@ -793,11 +829,13 @@
       }
      ],
      "divergence": "The guidelines that set the resection thresholds give no operative risk, and the published comparators differ by setting and, per the roadmap, tend to understate risk, so only a local figure fits the consent conversation.",
-     "proposal": "Yes, in the roadmap's view: record 90-day mortality and major morbidity by operation, report them at least annually on the dashboard, and quote this programme's own figures at consent rather than another centre's benchmark. It also proposes auditing the share of resections justified by final histology against the published 45% benchmark.",
+     "proposal": "Track 90-day mortality and major morbidity by operation. Report these results at least annually and use the program’s own outcomes during consent. The group also proposes comparing the proportion of resections justified by final pathology with the published 45% benchmark.",
      "proposal_locator": "Gate 6 · Standard 'Quote the operation's own numbers…' caveat; Gate 6 · Avoid 'Do not count the proportion of cyst resections that turned out to be justified…'; Operations · dashboard item 6; Decisions table · item 16 · audit",
      "rationale": "Sendai 2006, Fukuoka 2012, Fukuoka 2017, Kyoto 2024 and the European 2018 guideline quantify surgical mortality and morbidity nowhere in their texts, so every threshold in the spine of this page is stated with the risk of not operating in numbers and the risk of operating not stated at all. The published comparators are 2.1% mortality with 30% morbidity for cyst resection (ACG), 2% with 30% in centres of excellence against 6.6% across US pancreatic surgery in SEER (AGA), 30-day mortality 2.4% with 17.1% major morbidity in 164 resections generated by a surveillance cohort, and 6% with 25% for total pancreatectomy. Without a local figure the consent conversation uses somebody else's.",
      "audit": "Resections for cystic neoplasm by operation, with 90-day mortality and major morbidity, reported at least annually.",
-     "web": "pcyst/#question-PCYST-D16"
+     "web": "pcyst/#question-PCYST-D16",
+     "number": 18,
+     "total": 19
     },
     {
      "id": "PCYST-D17",
@@ -840,11 +878,13 @@
       }
      ],
      "divergence": "No guideline costs its own schedule, and the only two published models give widely different costs per QALY for different cysts, guidelines and eras.",
-     "proposal": "No owner is named. The roadmap's stance is that the programme should know what its chosen schedule commits it to before choosing it, without under-imaging anyone, and its dashboard proposes counting surveillance studies a year by schedule and size band against cancers and high-grade dysplasia detected.",
+     "proposal": "The group still needs to assign responsibility. The roadmap's stance is that the programme should know what its chosen schedule commits it to before choosing it, without under-imaging anyone, and its dashboard proposes counting surveillance studies a year by schedule and size band against cancers and high-grade dysplasia detected.",
      "proposal_locator": "Decisions table · item 17 · why; Operations · dashboard item 13; Gate 8 · Standard 'Use MRI with MRCP…' note; Practice choices with limited evidence · item 24",
      "rationale": "Up to $3.6 million is spent per cancer detected in US cyst surveillance, with no appreciable change in cyst-related pancreatic adenocarcinoma mortality over two decades of rising expenditure, and the two published cost-effectiveness models give $171,143 and $20,096 per quality-adjusted life-year for different cysts, guidelines and eras. No guideline in the IAP line and neither the European guideline nor ACG attempts a cost analysis, and ACG and AGA both state that none exists. This is not a reason to under-image anyone; it is a reason to know what the schedule chosen at item 2 commits the service to before it is chosen.",
      "audit": "Surveillance studies performed per year, by schedule and size band, with cancers and high-grade dysplasia detected.",
-     "web": "pcyst/#question-PCYST-D17"
+     "web": "pcyst/#question-PCYST-D17",
+     "number": 19,
+     "total": 19
     },
     {
      "id": "PCYST-D18",
@@ -889,7 +929,9 @@
      "proposal_locator": "Gate 10 · Avoid 'Do not surveil a resected serous cystadenoma or a drained pseudocyst'; Gate 5 · Standard options 'Serous cystadenoma — do not resect for size', 'Solid pseudopapillary neoplasm — resect', 'Pseudocyst or walled-off collection…'; Gate 10 local approval note",
      "rationale": "ACG makes three strong recommendations for discharge: no follow-up after resection of a serous cystadenoma, pseudocyst or other benign cyst, none after a resected mucinous cystic neoplasm without cancer, and the European guideline releases a radiologically confident serous cystadenoma after one year to symptom-based follow-up only. The strong recommendation for mucinous cystic neoplasm rests on an absence of events in a 90-patient series and a 344-case review. Against that, ACG asks for yearly follow-up for at least 5 years after resection of a solid pseudopapillary neoplasm, on a 4.4% recurrence rate at a median of 50.5 months, which this page previously omitted. Leaving benign lesions on a surveillance list is the clearest avoidable waste in the pathway; discharging the wrong one is not recoverable.",
      "audit": "Patients formally discharged by entity and reason, and any later presentation of a discharged lesion reported as a named event.",
-     "web": "pcyst/#question-PCYST-D18"
+     "web": "pcyst/#question-PCYST-D18",
+     "number": 13,
+     "total": 19
     },
     {
      "id": "PCYST-D19",
@@ -938,11 +980,13 @@
       }
      ],
      "divergence": "None of the four guidelines endorses these adjuncts (the European guideline recommends against confocal endomicroscopy and Kyoto confines ablation to trials), and the supporting studies are small, retrospective or internally inconsistent.",
-     "proposal": "None is endorsed. If offered: microforceps biopsy only where expertise exists, with registry capture, for a cyst whose type stays unresolved after fluid analysis; confocal endomicroscopy only within a trial or approved protocol with trained operators. Any adjunct, ablation included, needs an indication, a consent form and a registry, with the page's evidence summary reviewed.",
+     "proposal": "The program has not endorsed any of these options. If offered, discuss microforceps biopsy only where expertise exists, with registry capture, for a cyst whose type stays unresolved after fluid analysis; confocal endomicroscopy only within a trial or approved protocol with trained operators. Any adjunct, ablation included, needs an indication, a consent form and a registry, with the page's evidence summary reviewed.",
      "proposal_locator": "Gate 3 · Reasonable options 'Through-the-needle microforceps biopsy' (EXPERTISE, REGISTRY) and 'Needle-based confocal laser endomicroscopy' (EXPERTISE, PROTOCOL), with local approval note; Decisions table · item 19 · why",
      "rationale": "Through-the-needle microforceps biopsy is in none of the four guidelines, its superiority claim over aspiration rests on two retrospective within-patient comparisons with an odds ratio spanning 1.12 to 67.12, and the meta-analysis's own results text states there was no significant difference in accuracy — contradicting its abstract. Needle-based confocal laser endomicroscopy is recommended against by the European guideline at GRADE 1C, and in the best training study trained readers reached only 57% sensitivity for mucinous cystic neoplasm and 65% for serous cystadenoma with interobserver agreement of kappa 0.32 and 0.44, which undercuts the economic case for it. Endoscopic ablation resolves cysts in 33 to 79% with adverse events in about 12%, has produced an adenocarcinoma after treatment, does not remove the need for surveillance, and Kyoto 2024 says it should only be performed in a clinical trial. If any of these is offered here it needs an indication, a consent form and a registry.",
      "audit": "Use of each adjunct by indication, adverse events, whether the result changed the plan, and final histology where an operation followed.",
-     "web": "pcyst/#question-PCYST-D19"
+     "web": "pcyst/#question-PCYST-D19",
+     "number": 14,
+     "total": 19
     }
    ],
    "ratify": []

@@ -60,7 +60,9 @@
      "counter": "Selection bias dominates.",
      "certainty": "Low.",
      "change": "Randomized or well-adjusted data.",
-     "web": "pnet/#question-pNET-R1"
+     "web": "pnet/#question-pNET-R1",
+     "number": 10,
+     "total": 16
     },
     {
      "id": "pNET-D1",
@@ -113,7 +115,9 @@
      "proposal_locator": "Gate 4 · Standard 'Observation is the default for an incidental, low-grade, non-functional tumour of 1 cm or less…'; Gate 4 · Avoid 'Do not treat 2 cm as a biological boundary.' · pref; Gate 4 · Standard 'State the actual evidence for the threshold when you offer observation…'; What we are not sure about #1 and #6",
      "rationale": "Guidelines permit individualized management in the 1–2 cm group. Available surveillance cohorts are selected and comparisons with surgery are not definitive; MEN1-specific evidence cannot establish a rule for sporadic tumours. A consistent assessment and shared-decision record is needed, without presenting surveillance or resection as obligatory for the whole group.",
      "audit": "Registry: size, grade, duct calibre, calcification, management chosen, growth, crossover to surgery with reason, resection pathology.",
-     "web": "pnet/#question-pNET-D1"
+     "web": "pnet/#question-pNET-D1",
+     "number": 6,
+     "total": 16
     },
     {
      "id": "pNET-D2",
@@ -158,7 +162,9 @@
      "proposal_locator": "What we are not sure about #7; Gate 4 · criteria; Gate 2 · Standard 'Record the main pancreatic duct calibre…' · caveat",
      "rationale": "ASPEN's authors state that surgery is always mandatory with a dilated main pancreatic duct and ENETS 2023 strongly recommends it; NCCN does not list duct dilatation as a resection trigger anywhere. The supporting evidence is association rather than outcome - a duct above 3 mm independently predicted the decision to operate (OR 3.4, p<0.001) - and the threshold used is the study's own. The full-text read sharpens the histological argument in both directions: duct dilatation identified the only two aggressive sub-centimetre tumours in ASPEN, and yet only 5 of the 19 tumours with an aggressive feature had a radiological duct over 3 mm at all.",
      "audit": "Audit: duct calibre at diagnosis against resection pathology and against growth under observation.",
-     "web": "pnet/#question-pNET-D2"
+     "web": "pnet/#question-pNET-D2",
+     "number": 7,
+     "total": 16
     },
     {
      "id": "pNET-D3",
@@ -193,11 +199,13 @@
       }
      ],
      "divergence": "The signal recurs in two overlapping resected datasets, but NCCN leaves its algorithm unchanged and the roadmap judges the evidence too thin to set a race-specific threshold.",
-     "proposal": "Use the same guideline-based clinical assessment for all patients; do not introduce a race-specific size threshold. Audit access to staging and follow-up, management selection and nodal findings by relevant demographic groups, with attention to confounding and missing data.",
+     "proposal": "Use the same guideline-based clinical assessment for all patients. Do not introduce a race-specific size threshold. Audit access to staging and follow-up, management selection and nodal findings by relevant demographic groups, with attention to confounding and missing data.",
      "proposal_locator": "What we are not sure about #8; Decisions table #3 · audit",
      "rationale": "The reported nodal signal arose in overlapping, resected-only datasets without sufficient measures of grade, access or treatment selection. It does not validate a race-specific threshold, and NCCN does not change its algorithm on this basis. Equity and outcome monitoring are appropriate; changing an individual’s surgical threshold on race alone is not supported.",
      "audit": "Audit: nodal positivity by size band and by race in the programme's own resected patients, reported annually.",
-     "web": "pnet/#question-pNET-D3"
+     "web": "pnet/#question-pNET-D3",
+     "number": 15,
+     "total": 16
     },
     {
      "id": "pNET-D4",
@@ -234,11 +242,13 @@
       }
      ],
      "divergence": "NCCN keeps exploration as an option while NANETS 2020 advises against routine exploration, and the strongest datum for operating is a non-randomised comparison whose counter-argument the roadmap calls unrefuted.",
-     "proposal": "No proposal stated in the roadmap; the programme decides. The page deliberately leaves non-localised sporadic gastrinoma unsettled, setting the two guideline positions side by side, and asks for a named local position and a named referral centre rather than case-by-case improvisation.",
+     "proposal": "The guidelines differ on how to manage sporadic gastrinoma when the tumor cannot be localized. The team needs to agree on a local approach and identify a referral center.",
      "proposal_locator": "What we are not sure about #16; Decisions table #4 · why",
      "rationale": "NCCN offers observation or exploration with duodenotomy; NANETS 2020 recommends against routine exploration and asks for referral to a centre with expertise. Both cannot be the local position, and a patient who arrives with Zollinger-Ellison syndrome and no target on imaging needs the answer to already exist.",
      "audit": "Registry: localisation route, operation or observation, biochemical cure at 6 months and 5 years, referral destination where used.",
-     "web": "pnet/#question-pNET-D4"
+     "web": "pnet/#question-pNET-D4",
+     "number": 4,
+     "total": 16
     },
     {
      "id": "pNET-D5",
@@ -273,7 +283,9 @@
      "proposal_locator": "Gate 5 · Reasonable 'Enucleation and central pancreatectomy are legitimate…'; What we are not sure about #12; Decisions table #5 · audit",
      "rationale": "The fistula excess after enucleation disappeared in pooled studies only in centres performing more than 20 in total and more than 4 a year. Central pancreatectomy carries a 35% pooled fistula rate and single-centre morbidity of 58% to 72%. These are volume-conditional operations and the threshold is a governance choice. [EXPERTISE]",
      "audit": "Audit: enucleations and central pancreatectomies per surgeon per year, fistula grade, new endocrine and exocrine insufficiency.",
-     "web": "pnet/#question-pNET-D5"
+     "web": "pnet/#question-pNET-D5",
+     "number": 11,
+     "total": 16
     },
     {
      "id": "pNET-D6",
@@ -318,7 +330,9 @@
      "proposal_locator": "Gate 8 · Reasonable 'Treat the Ki-67 55% split as a prompt…'; Gate 8 · Avoid 'Do not route a high-grade tumour to a pathway on the Ki-67 alone.'; What we are not sure about #19",
      "rationale": "The cutoff was derived by receiver-operating-characteristic analysis in 42 randomly selected patients within a 305-patient retrospective cohort of advanced gastrointestinal neuroendocrine carcinoma and then applied to the rest of that same cohort with no external validation. Read in full, the study shows that median survival was longer below the cutoff than above it (14 against 10 months, p<0.001) and that Ki-67 dropped out of both the full and the final multivariable models because of its association with primary site - so the marker is not independently prognostic in its own derivation study. NCCN itself flags the data as limited and Ki-67 as heterogeneous within a tumour and across serial biopsies, and the one surgical series to test the line found no survival difference either side of it.",
      "audit": "Registry: Ki-67 at each biopsy, receptor and FDG status, differentiation call, treatment given, survival.",
-     "web": "pnet/#question-pNET-D6"
+     "web": "pnet/#question-pNET-D6",
+     "number": 5,
+     "total": 16
     },
     {
      "id": "pNET-D7",
@@ -363,7 +377,9 @@
      "proposal_locator": "Gate 4 · Avoid 'Do not let an observation decision be made without naming who owns the next scan…'; Operations · board meeting · Output and Referring relationships; Gate 9 · Avoid 'Do not surveil an observed primary less carefully…'",
      "rationale": "Not an evidence question. The entire safety case for observation rests on detecting growth, and in ASPEN preference accounted for many upfront operations; crossover from surveillance was mostly prompted by progression, so preference must not be described as the cause of most surveillance failures. Unowned surveillance converts into an unplanned operation.",
      "audit": "Audit: surveillance adherence for observed primaries, and the stated indication for every crossover to surgery.",
-     "web": "pnet/#question-pNET-D7"
+     "web": "pnet/#question-pNET-D7",
+     "number": 12,
+     "total": 16
     },
     {
      "id": "pNET-D8",
@@ -392,7 +408,9 @@
      "proposal_locator": "Operations · board meeting · Genetics; Gate 7 · Standard 'Send for genetic evaluation…' · caveat",
      "rationale": "Germline variants are reported in 16% to 21% of unselected patients, and in MEN1 or VHL the threshold, the extent and the timing of the operation all change. NCCN's criteria are a list; the programme needs a trigger that fires automatically and a rule about waiting.",
      "audit": "Audit: referral completion against the rule, time from diagnosis to result, and operations performed before the result was available.",
-     "web": "pnet/#question-pNET-D8"
+     "web": "pnet/#question-pNET-D8",
+     "number": 2,
+     "total": 16
     },
     {
      "id": "pNET-D9",
@@ -427,13 +445,13 @@
       },
       {
        "source": "Partelli 2017 meta-analysis",
-       "key": null,
+       "key": "ehd-pnet_partelli2017",
        "says": "885 patients: primary resection with unresectable liver metastases associated with lower risk of death (OR 0.38); abstract only, confounded observational data.",
        "locator": "pNET-R1 · evidence"
       },
       {
        "source": "Podrascanin 2025",
-       "key": null,
+       "key": "ehd-pnet_podrascanin2025",
        "says": "118 asymptomatic patients with synchronous liver metastases: primary resection did not change survival; abstract only, univariate.",
        "locator": "pNET-R1 · evidence"
       }
@@ -443,7 +461,9 @@
      "proposal_locator": "Gate 2 · Standard 'If staging shows hepatic metastases, the hepatic disease is the NELM pathway…'; Gate 9 · Standard 'When hepatic metastases appear…'; pNET-R1 · proposed position",
      "rationale": "NANETS reached no consensus on resecting a pancreatic primary when liver metastases are present. Two irreversible facts from this page constrain the NELM page — whether a pancreatoduodenectomy has been done, because liver-directed therapy afterwards carries increased cholangitis and abscess risk, and whether the gallbladder is out — so the two pathways have to decide together rather than in sequence.",
      "audit": "Registry: hepatic recurrence with pancreatoduodenectomy and cholecystectomy status recorded; documented joint decision for every primary-resection decision made in metastatic disease.",
-     "web": "pnet/#question-pNET-D9"
+     "web": "pnet/#question-pNET-D9",
+     "number": 13,
+     "total": 16
     },
     {
      "id": "pNET-D10",
@@ -453,14 +473,22 @@
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "pnet/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
-     "proposal": "No owner is named yet. The roadmap asks for a named owner who records each guideline’s edition and date on an agreed cycle, obtains the full texts of the AACE MEN1 statement and the 2021 MEN1 pancreas consensus, traces each NANETS-quoted figure to its primary source, and confirms every NCCN figure against the current PDF before local approval.",
+     "divergence": "The program must decide this question locally.",
+     "proposal": "The group still needs to assign responsibility. The roadmap asks for a named owner who records each guideline’s edition and date on an agreed cycle, obtains the full texts of the AACE MEN1 statement and the 2021 MEN1 pancreas consensus, traces each NANETS-quoted figure to its primary source, and confirms every NCCN figure against the current PDF before local approval.",
      "proposal_locator": "Decisions table #10 · audit; What we are not sure about #22 and #23",
      "rationale": "The NCCN version behind this draft could not be established from the extracted text, and the MEN1 recommendations were revised twice in 2025. The ENETS nonfunctioning paper has now been read in full and its position on the 1-2 cm band corrected on this page, but the AACE MEN1 consensus statement and the 2021 international consensus statement on the pancreas in MEN1 remain abstract-only citations, and a list of figures quoted from the NANETS text with no primary paper in this page's depot is recorded in the limited-evidence section. Source reconciliation is incomplete and the page says so.",
      "audit": "Named owner plus edition and date for each guideline, with an agreed update cycle; full texts obtained for the AACE MEN1 statement and the 2021 MEN1 pancreas consensus; and each NANETS-quoted figure traced to its primary source before local approval.",
-     "web": "pnet/#question-pNET-D10"
+     "web": "pnet/#question-pNET-D10",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 16,
+     "total": 16
     },
     {
      "id": "pNET-D11",
@@ -513,11 +541,13 @@
       }
      ],
      "divergence": "NANETS and the MEN1 recommendations do not require tissue while ENETS 2023 asks for it under 2 cm, no outcome evidence separates them, and cytology under-grades while observation without tissue leaves grade unknown.",
-     "proposal": "Biopsy is not obligatory to observe a sub-centimetre lesion with a characteristic phenotype when surveillance is planned whatever the grade (Reasonable, grade D); obtain tissue when the diagnosis is in doubt, grade would change the plan, or a 1–2 cm observe-or-resect decision is live, treating needle grade as a floor. One programme answer is pending.",
+     "proposal": "Biopsy is not obligatory to observe a sub-centimetre lesion with a characteristic phenotype when surveillance is planned whatever the grade (Reasonable, grade D). Obtain tissue when the diagnosis is in doubt, grade would change the plan, or a 1–2 cm observe-or-resect decision is live, treating needle grade as a floor. One programme answer is pending.",
      "proposal_locator": "Gate 1 · Reasonable 'Biopsy is not obligatory…' · pref and caveat; Gate 1 · Standard 'Treat a grade obtained from a needle biopsy as a floor…'; What we are not sure about #14",
      "rationale": "NANETS says biopsy is not routinely necessary before deciding to observe a sub-centimetre lesion with a characteristic imaging phenotype. ENETS 2023, read in full, says a suspected nonfunctioning tumour under 2 cm with positive receptor imaging should be confirmed histologically or cytologically where possible (level 3, grade B). The 2025 MEN1 recommendations find no role for routine EUS-guided biopsy in that syndrome. There is no outcome evidence separating the three, and both options carry a real cost: EUS-FNA cytology called 71% of histological G2 tumours G1, while 215 of 406 ASPEN surveillance patients (53%) had no evaluable cytological grade. The programme needs one answer, and a stated reason.",
      "audit": "Registry: for every observed lesion, whether tissue was obtained, by what route, the cytological grade where available, and the resection grade in every patient who later crossed over.",
-     "web": "pnet/#question-pNET-D11"
+     "web": "pnet/#question-pNET-D11",
+     "number": 1,
+     "total": 16
     },
     {
      "id": "pNET-D12",
@@ -560,11 +590,13 @@
       }
      ],
      "divergence": "PANDORA and the MEN1 recommendations differ fivefold and neither threshold has a cited derivation, while ASPEN shows growth rarely drives the operation in practice.",
-     "proposal": "Define growth in advance, record a rate rather than a size, measure in millimetres on the same modality, contrast agent and phase with the sequence named, and state plainly that no threshold in use is derived (Reasonable, grade D). The board is to pick one threshold and write it down; the roadmap does not choose between them.",
+     "proposal": "Define growth in advance, record a rate rather than a size, measure in millimetres on the same modality, contrast agent and phase with the sequence named, and state plainly that no threshold in use is derived (Reasonable, grade D). The board is to pick one threshold and write it down. The roadmap does not choose between them.",
      "proposal_locator": "Gate 4 · Reasonable 'Define in advance what counts as growth, record a rate rather than a size…' · pref and note; What we are not sure about #11",
      "rationale": "PANDORA used more than 0.5 cm per year and the 2025 MEN1 recommendations use under 1 mm per year, a fivefold disagreement in which neither number has a cited derivation and 1 mm a year sits below the measurement reproducibility of serial imaging of a small pancreatic lesion. Growth was the stated indication for surgery in only 4 of 406 ASPEN surveillance patients, against patient and centre preference in 79 of 94 operations - so in practice the growth threshold is not what drives the operation. A threshold with a fixed modality, contrast agent, phase and measurement convention is the only version of this that can be audited.",
      "audit": "Audit: for every observed lesion, the measurement at each interval in millimetres with modality, phase and reader recorded, the computed rate, and the stated indication for every crossover.",
-     "web": "pnet/#question-pNET-D12"
+     "web": "pnet/#question-pNET-D12",
+     "number": 8,
+     "total": 16
     },
     {
      "id": "pNET-D13",
@@ -609,7 +641,9 @@
      "proposal_locator": "Gate 9 · Standard 'Follow the schedule: imaging at 12 weeks to 12 months…' · pref, caveat and note; Gate 4 · Standard 'Set the surveillance programme in writing…'",
      "rationale": "The three consensus sources disagree. NCCN starts at 12 weeks to 12 months and runs to 10 years; ENETS 2023 starts at 3 to 6 months with a receptor PET and tells patients to expect at least 20 years and possibly lifelong; the RAND/UCLA recommendations de-intensify the first three years to yearly imaging, extend past ten and exempt a grade 1, node-negative pancreatic tumour under 2 cm from follow-up altogether - an exemption produced at a 75% agreement threshold over a dataset with no grade, stage or margin data and a 48.5% cumulative recurrence rate at 10 years. This page borrows NCCN's intervals and applies them to observed patients too. The group should choose deliberately rather than by inheritance, and decide explicitly whether anyone is discharged.",
      "audit": "Registry: schedule assigned at discharge from surgical care, adherence against it, time from resection to recurrence, and the grade and nodal status of every patient who recurred after being assigned the least intensive schedule.",
-     "web": "pnet/#question-pNET-D13"
+     "web": "pnet/#question-pNET-D13",
+     "number": 9,
+     "total": 16
     },
     {
      "id": "pNET-D14",
@@ -656,7 +690,9 @@
      "proposal_locator": "Decisions table #14 · why; Gate 4 · Standard 'State the actual evidence for the threshold…'; What we are not sure about #24; Operations · dashboard · written patient statement",
      "rationale": "Not an evidence question, but the read makes it a governance one. The honest statement is that no study randomises the two strategies, that the only systematic comparison found no difference at low certainty, that the harms of resection are well measured and its benefit at this size is not, that half of observed tumours grow without that meaning anything yet, and that the one thing within the programme's control is the reliability of the next measurement. A patient who is told only that small tumours can be watched safely has not been given that, and anxiety independently predicted operating in ASPEN. A written statement, the same for every patient, is cheaper than the alternative.",
      "audit": "Audit: proportion of observation decisions with the written patient statement filed, and the stated indication for every crossover to surgery recorded against it.",
-     "web": "pnet/#question-pNET-D14"
+     "web": "pnet/#question-pNET-D14",
+     "number": 14,
+     "total": 16
     },
     {
      "id": "pNET-D15",
@@ -693,11 +729,13 @@
       }
      ],
      "divergence": "The standard and the NETPET cohorts support prognostic value, but all evidence comes from metastatic or unresectable disease and no source says what a discordant result should change in a localised primary.",
-     "proposal": "Gate 2 staging already lists FDG-PET for G2 or higher tumours and receptor PET where it would change the plan. Report the pair together (Reasonable, grade D) but never use the combined score to decide an operation on a localised primary; acting on a discordant result goes beyond published evidence and must be stated and recorded.",
+     "proposal": "Use FDG-PET for grade 2 or higher tumors and receptor PET when it could change management. Report the two studies together (Reasonable, grade D). Do not use the combined score to decide whether to operate on a localized primary. If discordant results change the plan, explain and document that this decision goes beyond the published evidence.",
      "proposal_locator": "Gate 2 · criteria; Gate 2 · Reasonable 'Where a G2 or higher tumour has had both a receptor PET and an FDG-PET…' · caveat; What we are not sure about #15; Decisions table #15 · why",
      "rationale": "The dual-tracer score is prognostic in metastatic or unresectable GEP-NEN, with only about a third pancreatic primaries and no validated threshold for treating a localized primary. Treatment was not adjusted for; SSTR-positive P1–P4 patients may receive PRRT. Define the selected clinical question, biopsy implications and intended management change before adding FDG imaging.",
      "audit": "Registry: receptor and FDG status at diagnosis for every localised tumour of G2 or higher, the decision taken, and the resection pathology against both.",
-     "web": "pnet/#question-pNET-D15"
+     "web": "pnet/#question-pNET-D15",
+     "number": 3,
+     "total": 16
     }
    ],
    "ratify": []

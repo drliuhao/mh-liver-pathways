@@ -11,7 +11,7 @@ Documents corner). Three sets per tumor, where the setting exists:
   highrisk  the pathway's high-risk reviews (content.json high_risk), with the source wording
             recorded for each B question (tools/consensus_source/high_risk_questions.json), and the shared
             approval requirements that every high-risk view also shows.
-Nothing here changes clinical content: every field is copied from those sources.
+The reader applies reviewed wording and source links after assembling the original records.
 """
 import json, re
 from pathlib import Path
@@ -245,6 +245,8 @@ for t in TUMORS:
     doc = dict(key=t['key'], code=t['code'], name=t['name'], generated=DATE, files=files(t), sets=sets, not_applicable=na, sources=S.s)
     out = ROOT / 'documents' / t['key']
     out.mkdir(parents=True, exist_ok=True)
+    from reader_language import prepare_reading
+    prepare_reading(doc)
     (out / 'questions.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
     manifest['tumors'][t['key']] = dict(code=t['code'], name=t['name'], roadmap=t['roadmap'], transplant=t['transplant'],
                                         files=files(t), counts={k: len(v['questions']) for k, v in sets.items()})

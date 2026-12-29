@@ -70,7 +70,9 @@
      "counter": "Evidence cannot distinguish surgery from systemic therapy alone.",
      "certainty": "Very low.",
      "change": "Any ampullary series of surgery after response.",
-     "web": "ampullary/#question-AMP-R1"
+     "web": "ampullary/#question-AMP-R1",
+     "number": 12,
+     "total": 16
     },
     {
      "id": "AMP-D1",
@@ -121,11 +123,13 @@
       }
      ],
      "divergence": "No guideline or study links a malignancy risk level to an operation; the only score is unvalidated and internally inconsistent, and the guidelines differ on the biopsy false-negative range (20–40% versus 20–30%).",
-     "proposal": "None, deliberately: the roadmap says a cut-off would be convention dressed as evidence. It asks that malignancy risk be scored and stated aloud at the board for every biopsy-proven adenoma, as a structured conversation rather than a calibrated probability; a high score favours pancreatoduodenectomy, which is not the default for a low-risk adenoma.",
+     "proposal": "Score the risk of malignancy for every biopsy-proven adenoma and discuss the score at tumor board. Use it to structure the discussion. It does not provide a calibrated probability or an evidence-based cutoff for surgery. A high score favors pancreatoduodenectomy. That operation is not the default for a low-risk adenoma.",
      "proposal_locator": "What we are not sure about · 'No numeric threshold is given here…'; Gate 1 · Standard 'Score the malignancy risk explicitly…'; Gate 4 · Standard group · option 'Pancreatoduodenectomy for a benign or premalignant lesion' (pref, avoid); Operations · board meeting 'The benign-end rule'",
      "rationale": "The published score stratifies malignancy risk at 10.3%, 44.1% and 88.2% but assigns no operation to any stratum, publishes three mutually inconsistent sets of those proportions, was derived and tested in the same 127 patients with no validation statistic of any kind, and was built entirely in patients already judged to need a pancreatoduodenectomy. In the same series the lowest-risk patients had the most major complications. There is no threshold in the literature to adopt, and the programme should decide whether it uses the score as a structured conversation or as a number.",
      "audit": "Score recorded at the board against final histology and against major complications, by operation chosen.",
-     "web": "ampullary/#question-AMP-D1"
+     "web": "ampullary/#question-AMP-D1",
+     "number": 1,
+     "total": 16
     },
     {
      "id": "AMP-D2",
@@ -176,7 +180,9 @@
      "proposal_locator": "Gate 4 · criteria and Standard group · option 'Transduodenal surgical ampullectomy' (pref, avoid) and flagnote; Gate 3 · Reasonable 'Surgical ampullectomy as the intermediate step…'",
      "rationale": "NCCN makes it conditional on local expertise and lists no indications; the indication criteria remain undetermined in the literature. The comparative data favour it over papillectomy on R0 (90.3% against 72.6%) and recurrence but come from 62 propensity-matched pairs in which the surgical arm is 98.4% of its eligible population and the endoscopic arm a 1-in-9 selection, follow-up was 37.5 against 15.5 months, and only the endoscopic patients were systematically re-scoped with scar biopsies. 36.6% of the surgical specimens held advanced cancer. The reliable difference is burden: 227.5 against 30 minutes and 14 against 3 days. [EXPERTISE]",
      "audit": "Indication, final histology, R status, recurrence and reintervention for every case.",
-     "web": "ampullary/#question-AMP-D2"
+     "web": "ampullary/#question-AMP-D2",
+     "number": 5,
+     "total": 16
     },
     {
      "id": "AMP-D3",
@@ -221,11 +227,13 @@
       }
      ],
      "divergence": "NCCN routes these patients to resection, while the only comparative cohort found similar overall survival but worse recurrence-free survival without surgery and cannot address T1a versus T1b.",
-     "proposal": "Lean to NCCN's pancreatoduodenectomy, especially with a positive deep margin, lymphovascular or perineural invasion, or poor differentiation; surveillance is a defensible but not equivalent option in a margin-negative specimen, chiefly when operative risk is substantial. No position is stated for when T1a and T1b cannot be distinguished.",
+     "proposal": "Favor pancreatoduodenectomy as described by NCCN, especially with a positive deep margin, lymphovascular or perineural invasion, or poor differentiation; surveillance is a defensible but not equivalent option in a margin-negative specimen, chiefly when operative risk is substantial. No position is stated for when T1a and T1b cannot be distinguished.",
      "proposal_locator": "Gate 3 · Standard group (order note; option 'Invasive adenocarcinoma in the specimen — pancreatoduodenectomy') and flagnote; Gate 2 · Reasonable 'Papillectomy with close surveillance…'",
      "rationale": "NCCN routes it to resection on low-quality evidence. The propensity-matched cohort used to argue for surveillance found equivalent overall survival but recurrence-free survival differences of 66.1% against 86.7% (P=0.052) and, in adenocarcinoma only, 61.4% against 82.6% (P=0.066) on 55 matched patients — two near misses in the same direction. That cohort never reports T stage, so it cannot inform the T1a-versus-T1b split on which nodal risk turns; nodal status is unknown in its papillectomy arm by definition; and the immortal time the surgical arm had to survive is unaddressed. Without a standing position this will be decided by whoever is in the room.",
      "audit": "Specimen findings including T substage and which margins were assessed, decision taken, recurrence, and nodal status at any later resection.",
-     "web": "ampullary/#question-AMP-D3"
+     "web": "ampullary/#question-AMP-D3",
+     "number": 6,
+     "total": 16
     },
     {
      "id": "AMP-D4",
@@ -274,11 +282,13 @@
       }
      ],
      "divergence": "NCCN's algorithm and registry data support treating by stage. One cohort, with no propensity, weighting or landmark adjustment for treatment selection, favours pancreatobiliary or mixed tumours; another favours intestinal tumours; and the best-adjusted cohort finds no subtype-specific benefit.",
-     "proposal": "Offer adjuvant chemotherapy to fit stage II–III patients within 12 weeks, about 6 months in total, as a reasonable choice rather than a proven benefit, giving both halves of ESPAC-3. Decide on stage, nodal burden, margin and fitness, with subtype as one input; the roadmap does not pick a side on subtype-preferential treatment.",
+     "proposal": "For fit patients with stage II–III disease, offer about six months of adjuvant chemotherapy starting within 12 weeks. Explain both analyses of ESPAC-3 and the uncertainty about benefit. Consider stage, nodal burden, margins, fitness and subtype. The team has not agreed to select the regimen by subtype alone.",
      "proposal_locator": "Gate 7 · Standard 'Offer adjuvant chemotherapy for stage II and III disease…'; Gate 6 · Avoid 'Do not let the subtype alone decide…'; What we are not sure about · 'Whether adjuvant therapy should be offered preferentially…'",
      "rationale": "ESPAC-3's primary analysis was negative (hazard ratio 0.86, 95% CI 0.66–1.11, P=0.25), it was never powered for its ampullary subgroup, and no hypothesis test for ampullary-only survival is reported anywhere in the paper. The two subtype-stratified cohorts do not carry equal weight: the positive one allocated adjuvant therapy at tumour board by stage, nodes and CA 19-9 with no adjustment of any kind and reports a whole-cohort result running the other way (hazard ratio 1.124, P=0.608), while the negative one propensity-matched on those same selection drivers and handled immortal time bias — though its intervals do not exclude a 25% to 35% relative risk reduction. A third cohort found benefit confined to the intestinal subtype. NCCN's algorithm is staged while its regimen lists are subtyped.",
      "audit": "Registry: subtype as reported, adjuvant regimen, completion, recurrence site, overall survival.",
-     "web": "ampullary/#question-AMP-D4"
+     "web": "ampullary/#question-AMP-D4",
+     "number": 10,
+     "total": 16
     },
     {
      "id": "AMP-D5",
@@ -323,7 +333,9 @@
      "proposal_locator": "Gate 6 · Standard 'Report the subtype…' and 'State the reproducibility of the subtype call…'; Gate 7 · Standard 'Choose the regimen by subtype…'; Operations · board meeting 'Subtype discussion'",
      "rationale": "Not an evidence question but a governance one. The guidelines organise their regimen lists around the subtype; the reproducibility data say five blinded observers agree in 23% of cases, 40% of tumours are mixed, pure intestinal morphology is present in only 6%, the survival difference appears only after the mixed cases are force-assigned, and even then the subtype fails multivariable analysis at P=0.39. PERIPAN's own conclusion is that the prognostic and predictive role of subtype remains unclear. The group should decide whether the regimen follows the subtype or the stage.",
      "audit": "Proportion of resections subtyped on the invasive component; proportion mixed or tubular-NOS; whether the subtype changed the recommendation.",
-     "web": "ampullary/#question-AMP-D5"
+     "web": "ampullary/#question-AMP-D5",
+     "number": 2,
+     "total": 16
     },
     {
      "id": "AMP-D6",
@@ -380,7 +392,9 @@
      "proposal_locator": "Gate 6 · Standard 'Test every ampullary carcinoma for mismatch-repair deficiency as a reflex…' (pref, avoid, note); Operations · board meeting 'Reflex tests'",
      "rationale": "PERIPAN recommends reflex testing on every case regardless of subtype, graded low evidence, on an assertion that the deficiency rate is comparable to colorectal cancer; the 2021 ESGE ampullary guideline recommended against routine molecular and immunohistochemical testing of ampullary biopsies, and NCCN recommends somatic profiling only for metastatic patients who are candidates for therapy. The published prevalence runs from 4.3% (1 of 23 early-onset cases) to 15% (18 of 119 tested cases), so one in six is the upper end of a range rather than an established figure. The result is both a treatment test and a germline trigger, which is the argument for reflex testing independent of the prevalence estimate. [PAYER]",
      "audit": "Testing completion rate on resected carcinoma, the local deficiency rate measured rather than assumed, and germline referrals generated.",
-     "web": "ampullary/#question-AMP-D6"
+     "web": "ampullary/#question-AMP-D6",
+     "number": 3,
+     "total": 16
     },
     {
      "id": "AMP-D7",
@@ -427,7 +441,9 @@
      "proposal_locator": "Gate 5 · Standard 'Harvest and count the nodes, and report the number involved…'; Operations · dashboard 'Pancreatoduodenectomy: … number of lymph nodes examined per specimen against the programme's stated minimum'",
      "rationale": "A National Cancer Database analysis of 8,127 resections places the inflection point at 20, but it is cited here from its abstract only and the derivation of the threshold could not be checked; PERIPAN defers to the pancreatic minimum, where proposals run from 11 to 17; the largest pathology series had a median of 11 with only 48% of specimens reaching 12. That series also showed the N0 and N1 survival curves converging once 12 or more nodes were examined, which is an argument that adequate sampling changes the meaning of the N category rather than only its precision. A number that is not written down is not audited.",
      "audit": "Nodes examined per specimen against the stated minimum, and the proportion of short counts triggering re-examination of the specimen.",
-     "web": "ampullary/#question-AMP-D7"
+     "web": "ampullary/#question-AMP-D7",
+     "number": 9,
+     "total": 16
     },
     {
      "id": "AMP-D8",
@@ -478,7 +494,9 @@
      "proposal_locator": "Gate 9 · Standard 'After endoscopic papillectomy or surgical ampullectomy…' (note); Gate 2 · Avoid 'Do not discharge a patient after a papillectomy.'; Operations · board meeting 'Output'",
      "rationale": "ESGE says at least 5 years and sets no endpoint, and its 3-, 6- and 12-month schedule has no stated derivation. Recurrence after a histological R0 was still 13% at 5 years in 798 patients, which is the honest reason to continue. The ten-year argument rests on one patient recurring at 9.75 years in a cohort whose mean follow-up was shorter than its own mean time to recurrence. There are no stopping-rule data and no competing-risk analysis in this population.",
      "audit": "Named owner; interval adherence at 3, 6 and 12 months and annually; recurrences detected after year 5.",
-     "web": "ampullary/#question-AMP-D8"
+     "web": "ampullary/#question-AMP-D8",
+     "number": 13,
+     "total": 16
     },
     {
      "id": "AMP-D9",
@@ -527,11 +545,13 @@
       }
      ],
      "divergence": "ACG, ASGE, BSG and ESGE differ at every Spigelman stage, most at III and IV, only ESGE and BSG add ampullary intervals, and neither the score nor those intervals have been validated.",
-     "proposal": "Set the polyposis interval on both the Spigelman stage and the ampullary appearance (ESGE/BSG 5, 3 and 1 years), taking the shorter, with a named polyposis lead holding recall. No guideline column is chosen for the Spigelman intervals; the roadmap asks that current editions be verified before adopting one.",
+     "proposal": "Set the polyposis interval on both the Spigelman stage and the ampullary appearance (ESGE/BSG 5, 3 and 1 years), taking the shorter, with a named polyposis lead holding recall. No guideline column is chosen for the Spigelman intervals. The roadmap asks that current editions be verified before adopting one.",
      "proposal_locator": "Gate 9 · Standard 'In polyposis, set the surveillance interval…'; Quick reference · 'Surveillance intervals' (foot); Operations · board meeting 'Polyposis lane'",
      "rationale": "ACG, ASGE, BSG and ESGE differ at every Spigelman stage, most sharply at stages III and IV, and only ESGE and BSG set an interval on the ampulla. About 50% of duodenal cancers in these patients are periampullary and the Spigelman stage does not predict them. Both halves are weak: the score has never been formally validated and two of its four components require histology that the same guidelines discourage obtaining, while the ampullary intervals of 5, 3 and 1 year appear in the guideline text as proposed intervals that seem safe, with no citation and no modelling. [EXPERTISE]",
      "audit": "Ampullary appearance documented at each surveillance endoscopy; interval set against interval achieved; non-attendance.",
-     "web": "ampullary/#question-AMP-D9"
+     "web": "ampullary/#question-AMP-D9",
+     "number": 4,
+     "total": 16
     },
     {
      "id": "AMP-D10",
@@ -572,7 +592,9 @@
      "proposal_locator": "What we are not sure about · 'The extracted NCCN systemic-therapy page overstates ESPAC-3…' and 'ESPAC-3 was never powered…'; References · nonpm 'NCCN Ampullary Adenocarcinoma'",
      "rationale": "This page was built from a machine-converted guideline extraction that carries no version string and that misstates ESPAC-3 on one page while stating it correctly on another. The full-text read of ESPAC-3 confirms the discrepancy from the trial side: there is no significant ampullary disease-free or overall survival result in that trial to report, because the subgroup was never tested. No version of this page should be published without that reconciled against the published guideline.",
      "audit": "Named owner, guideline edition and date recorded, agreed update cycle, and a signed-off note on the ESPAC-3 wording.",
-     "web": "ampullary/#question-AMP-D10"
+     "web": "ampullary/#question-AMP-D10",
+     "number": 16,
+     "total": 16
     },
     {
      "id": "AMP-D11",
@@ -605,7 +627,9 @@
      "proposal_locator": "Gate 2 · Reasonable 'Piecemeal resection with ablation of visible residual tissue…' (avoid); Operations · dashboard first item ('For every papillectomy…')",
      "rationale": "The largest European series reports both answers: R0 for adenoma after papillectomy was 80.2%, and 65.9% once the 14.4% of cases that had index-session ablation are counted as probable R2 resections. Which convention the programme adopts determines its own reported R0 rate, its surveillance intensity for those patients, and whether its figures can be compared with anyone else's.",
      "audit": "Ablation at the index session recorded separately from R status for every papillectomy, with recurrence by both conventions.",
-     "web": "ampullary/#question-AMP-D11"
+     "web": "ampullary/#question-AMP-D11",
+     "number": 7,
+     "total": 16
     },
     {
      "id": "AMP-D12",
@@ -652,7 +676,9 @@
      "proposal_locator": "What we are not sure about · 'An indeterminate resection margin…'; Gate 3 · Standard 'Agree the orientation and the margins…'; Operations · dashboard first item ('For every papillectomy…')",
      "rationale": "An Rx margin accounted for 206 of 798 specimens (25.8%) in the Japanese national cohort, carried a hazard ratio of 2.38 for recurrence against R0, and by 5 years had the same cumulative recurrence as a frankly positive margin (34% each). It is the commonest ambiguous result in this pathway and ESGE offers no recommendation for it. Treating it as positive for surveillance purposes is this page's convention, not evidence.",
      "audit": "Proportion of papillectomy specimens reported Rx, the stated local cause for each, and recurrence by R0, R1 and Rx.",
-     "web": "ampullary/#question-AMP-D12"
+     "web": "ampullary/#question-AMP-D12",
+     "number": 8,
+     "total": 16
     },
     {
      "id": "AMP-D13",
@@ -691,7 +717,9 @@
      "proposal_locator": "Operations · dashboard 'Recurrence after papillectomy by margin status including Rx…'; What we are not sure about · 'The recurrence rates quoted after papillectomy are not measuring the same thing…'",
      "rationale": "The two large cohorts in the literature differ on exactly this, which is why their recurrence rates (18.3% and 16.1%) are not comparable, and the choice determines whether the programme's own figure measures initial resection quality or genuine recurrence. One cohort's internal data show the consequence: more recurrence after en bloc than piecemeal resection, because piecemeal patients had their residual disease reclassified.",
      "audit": "Recurrence reported both ways, with time to event, out to at least 5 years and not truncated at 2.",
-     "web": "ampullary/#question-AMP-D13"
+     "web": "ampullary/#question-AMP-D13",
+     "number": 14,
+     "total": 16
     },
     {
      "id": "AMP-D14",
@@ -746,7 +774,9 @@
      "proposal_locator": "Gate 7 · Standard 'Choose the regimen by subtype…' (avoid, note); What we are not sure about · 'ESPAC-4 and PRODIGE-24 sit in this depot as borrowed evidence…'; Operations · dashboard 'Adjuvant therapy: … regimen and its documented evidence source…'",
      "rationale": "Both trials excluded nonductal tumours by protocol and neither reports a single ampullary patient. PRODIGE-24 produced grade 3 or 4 toxicity in 75.9% of a population restricted to performance status 0–1 and age under 80, with uncertainty about the magnitude of benefit in those aged 70 or over; nonsignificance does not establish no benefit; ESPAC-4 gained 2.5 months of median survival, reported early, with the benefit confined to R0 patients. Ampullary carcinoma has roughly double the resected median survival of pancreatic cancer and no randomised evidence that any adjuvant chemotherapy helps. Offering these regimens is a defensible choice about risk tolerance; it should be made once, in writing, rather than case by case.",
      "audit": "Regimen given, subtype and stage, documented statement of the evidence source at consent, toxicity, completion and recurrence.",
-     "web": "ampullary/#question-AMP-D14"
+     "web": "ampullary/#question-AMP-D14",
+     "number": 11,
+     "total": 16
     },
     {
      "id": "AMP-D15",
@@ -799,7 +829,9 @@
      "proposal_locator": "Operations · dashboard 'Final histology against preoperative biopsy for every resected ampullary lesion…'; Gate 1 · Standard 'Treat a biopsy that reads adenoma…' (note)",
      "rationale": "The published range is 20% to 40% and every supporting figure is shifted by selection — the 8.9% major-discrepancy rate was computed on the 36% of patients who had follow-up pathology, and the 32% occult-carcinoma rate came after 44.3% of papillectomies had been excluded for a malignant biopsy or suspicious appearance. A local rate is the only one that can be acted on, and the roughly one-in-three wrong-indication rate in the European series suggests that most programmes do not know theirs.",
      "audit": "Final histology against preoperative biopsy for every resected ampullary lesion, by number and site of biopsies, reported annually.",
-     "web": "ampullary/#question-AMP-D15"
+     "web": "ampullary/#question-AMP-D15",
+     "number": 15,
+     "total": 16
     }
    ],
    "ratify": []

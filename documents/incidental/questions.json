@@ -69,7 +69,9 @@
      "proposal_locator": "Clinical decisions 2, 4 and 5 (Standard discharge rules); Clinical decision 6 · Standard 'A new sub-centimetre lesion…'; Clinical decision 8 · Avoid 'Do not discharge a patient from this page without telling them, in writing…'; The board meeting · Triage",
      "rationale": "The ACR algorithm is explicit that lesions under 1 cm in low-risk patients and lesions with distinctly benign features in any patient need no workup, but it is a radiology consensus document and it does not say who owns the discharge. Without a local rule, either every finding generates a referral or none does.",
      "audit": "Proportion discharged at the index report; follow-up intervals recommended for lesions meeting benign-feature criteria.",
-     "web": "incidental/#question-INC-D1"
+     "web": "incidental/#question-INC-D1",
+     "number": 3,
+     "total": 16
     },
     {
      "id": "INC-D2",
@@ -106,11 +108,13 @@
       }
      ],
      "divergence": "The guidelines agree on who is at risk, but none defines what to do with the intermediate patient whose cirrhosis is suspected but not established.",
-     "proposal": "When cirrhosis is suspected but unproven, state that uncertainty explicitly and treat the pathway as undetermined rather than defaulting to the at-risk arm; obtain a hepatology opinion and decide the pathway once (Reasonable, grade D). Record the aetiology and how cirrhosis was or was not established.",
+     "proposal": "When cirrhosis is suspected but unproven, state that uncertainty explicitly and treat the pathway as undetermined rather than defaulting to the at-risk arm. Obtain a hepatology opinion and decide the pathway once (Reasonable, grade D). Record the aetiology and how cirrhosis was or was not established.",
      "proposal_locator": "Clinical decision 0 · Reasonable 'Where cirrhosis is suspected but not established…'; Clinical decision 0 · Standard 'Answer the at-risk question first…' (note); What we are not sure about #2",
      "rationale": "The whole algorithm forks here, and neither LI-RADS nor EASL 2025 defines the intermediate patient. EASL states only that pre-test probability in non-cirrhotic populations has not been precisely established.",
      "audit": "Cases in which the at-risk determination was changed after the index report, and the reason.",
-     "web": "incidental/#question-INC-D2"
+     "web": "incidental/#question-INC-D2",
+     "number": 2,
+     "total": 16
     },
     {
      "id": "INC-D3",
@@ -167,7 +171,9 @@
      "proposal_locator": "Clinical decision 3 · Standard 'A multiphase contrast study is the characterising test…' (caveat); Clinical decision 3 · Reasonable option group (agents); Clinical decision 4 · Reasonable 'Where the hepatocellular lesion cannot be separated from adenoma…'",
      "rationale": "EASL 2025 favours extracellular agents over gadoxetic acid for the HCC question (LoE 1, strong), while the ACR white paper recommends gadoxetate specifically for focal nodular hyperplasia versus adenoma. The two cannot be satisfied in one acquisition, and the 65% specificity figure against β-catenin-activated and unclassified adenoma weakens the second recommendation substantially since 2017.",
      "audit": "Agent used, question stated on the request, and whether a repeat study with the other agent was subsequently needed.",
-     "web": "incidental/#question-INC-D3"
+     "web": "incidental/#question-INC-D3",
+     "number": 5,
+     "total": 16
     },
     {
      "id": "INC-D4",
@@ -208,11 +214,13 @@
       }
      ],
      "divergence": "Sources agree PET has a narrow staging role in known extrahepatic cancer and no characterising role; none addresses ordering it from a radiology report alone.",
-     "proposal": "Do not use FDG PET to characterise a liver lesion; reserve it for a distribution question in a patient with a known extrahepatic primary and a lesion over 1 cm found on non-contrast or single-phase imaging. The roadmap does not say who may order it or whether a report alone suffices.",
+     "proposal": "Do not use FDG PET to characterise a liver lesion. Reserve it for a distribution question in a patient with a known extrahepatic primary and a lesion over 1 cm found on non-contrast or single-phase imaging. The roadmap does not say who may order it or whether a report alone suffices.",
      "proposal_locator": "Clinical decision 3 · Avoid 'Do not use FDG PET/CT routinely to characterize an incidental liver lesion; reserve it for selected oncology questions.'; Clinical decision 1 · Reasonable option 'FDG PET-CT'",
      "rationale": "The ACR Appropriateness Criteria rate it usually appropriate in one of eight variants only. It is not an answer for a sub-centimetre lesion, and per-lesion sensitivity for colorectal liver metastases, 81.4%, is no better than MRI at 80.3%.",
      "audit": "PET-CT ordered for liver characterisation, by lesion size and risk category.",
-     "web": "incidental/#question-INC-D4"
+     "web": "incidental/#question-INC-D4",
+     "number": 6,
+     "total": 16
     },
     {
      "id": "INC-D5",
@@ -269,7 +277,9 @@
      "proposal_locator": "Clinical decision 7 · Standard 'Do not biopsy a lesion you are going to resect anyway.' and 'Do not perform a transperitoneal or primary-tumour needle biopsy…'; Clinical decision 1 · Avoid 'Do not biopsy a liver lesion…'; What we are not sure about #5",
      "rationale": "This page presents one rule, but the evidence ranges from a 19% needle-track rate in 90 patients biopsied before referral — with a 61%-against-26% imbalance in synchronous disease and no valid adjustment — to a 2.7% (1.8-4.0) pooled seeding rate in hepatocellular carcinoma whose largest prospective contributing study found zero events, to a six-patient series in perihilar disease. Whether to keep one rule or three is a genuine decision.",
      "audit": "Biopsies performed on subsequently resected lesions; biopsies in patients with resectable colorectal liver metastases; needle-track recurrences.",
-     "web": "incidental/#question-INC-D5"
+     "web": "incidental/#question-INC-D5",
+     "number": 9,
+     "total": 16
     },
     {
      "id": "INC-D6",
@@ -320,11 +330,13 @@
       }
      ],
      "divergence": "No guideline supplies an interval: LI-RADS excludes these livers, EASL withdraws its no-follow-up rule without replacing it, and the vascular guidance relied on is superseded.",
-     "proposal": "No interval is stated. These nodules go to benign-liver-tumour multidisciplinary review and are managed under the vascular-liver guidance, with any interval set by that team and recorded as a local decision rather than copied from LI-RADS (grade D). The vascular guidance cited is provisional pending the 2026 EASL edition.",
+     "proposal": "Refer these nodules to the benign liver tumor team. The team should use vascular liver disease guidance, select the follow-up interval and document it as a local decision (grade D). LI-RADS follow-up intervals do not apply here. The cited vascular guidance remains provisional pending review of the 2026 EASL edition.",
      "proposal_locator": "Clinical decision 5 · Reasonable 'In a liver with a vascular disorder, treat regenerative…'; Clinical decision 0 · Reasonable 'In a liver with a vascular disorder…'; What we are not sure about #3 and #22",
      "rationale": "LI-RADS excludes these livers and EASL's benign-tumour guideline withdraws its no-follow-up rule for this setting without supplying an interval. There is no guideline answer and the page should not invent one silently.",
      "audit": "Interval set, adherence, and the proportion of these nodules that changed category or required tissue.",
-     "web": "incidental/#question-INC-D6"
+     "web": "incidental/#question-INC-D6",
+     "number": 11,
+     "total": 16
     },
     {
      "id": "INC-D7",
@@ -359,7 +371,9 @@
      "proposal_locator": "Clinical decision 2 · Reasonable 'After a pyogenic liver abscess with no obvious source…' (and note); The dashboard · cryptogenic abscess item",
      "rationale": "The national cohort found standardised incidence ratios of 34.58 for biliary tract cancer and 5.27 for colorectal cancer, but the highest ratios all fell within the first 90 days, which means most of the signal is prevalent disease found during the index admission rather than incident disease. That supports completing a search now; it does not define the search.",
      "audit": "Searches completed during the index admission; cancers found, and when.",
-     "web": "incidental/#question-INC-D7"
+     "web": "incidental/#question-INC-D7",
+     "number": 4,
+     "total": 16
     },
     {
      "id": "INC-D8",
@@ -380,7 +394,8 @@
        "source": "UTHealth/MH Master Workup and Staging CPG",
        "key": "np-incidental-masterworkup",
        "says": "Requires an assigned owner and due date for any conditional or incomplete disposition, and that such a case not be presented as approved.",
-       "locator": "Clinical decision 6 · Reasonable 'Where an interval is chosen, name the owner…'"
+       "locator": "Clinical decision 6 · Reasonable 'Where an interval is chosen, name the owner…'",
+       "kind": "Internal document. The related roadmap section is linked above. The original document requires institutional access."
       },
       {
        "source": "ACR abdominal CT white paper 2010",
@@ -394,7 +409,9 @@
      "proposal_locator": "Clinical decision 6 · Reasonable 'Where an interval is chosen, name the owner…'; The board meeting · Output; The dashboard · interval adherence",
      "rationale": "Not an evidence question. An interval with no owner is the pathway's commonest failure, and the local CPG already requires an owner and due date for any conditional disposition.",
      "audit": "Named owner recorded at the time the interval was set; interval adherence.",
-     "web": "incidental/#question-INC-D8"
+     "web": "incidental/#question-INC-D8",
+     "number": 13,
+     "total": 16
     },
     {
      "id": "INC-D9",
@@ -435,7 +452,8 @@
        "source": "UTHealth/MH Master Workup and Staging CPG",
        "key": "np-incidental-masterworkup",
        "says": "Requires the team to document whether repeat imaging is needed when quality or protocol is inadequate, without saying what inadequate means.",
-       "locator": "Clinical decision 3 · Avoid 'Do not repeat the same inadequate study…'; Decisions this programme still has to make #9"
+       "locator": "Clinical decision 3 · Avoid 'Do not repeat the same inadequate study…'; Decisions this programme still has to make #9",
+       "kind": "Internal document. The related roadmap section is linked above. The original document requires institutional access."
       }
      ],
      "divergence": "Sources set a phase minimum and warn about dose reduction, but none defines an adequate study for the purpose of discharging a lesion.",
@@ -443,7 +461,9 @@
      "proposal_locator": "Clinical decision 1 · Avoid 'Do not characterise a liver lesion on a scan…'; Clinical decision 3 · Avoid 'Do not repeat the same inadequate study…' and Standard 'A multiphase contrast study…'; What we are not sure about #10",
      "rationale": "Every benign-feature rule on this page assumes adequate phases and adequate dose. The ACR white paper warns that dose-reduced studies make small lesions hard to assess but does not define adequacy, and the local CPG requires the team to document inadequacy without saying what it is.",
      "audit": "Cases in which a discharge decision was reversed on a subsequent adequate study.",
-     "web": "incidental/#question-INC-D9"
+     "web": "incidental/#question-INC-D9",
+     "number": 1,
+     "total": 16
     },
     {
      "id": "INC-D10",
@@ -487,11 +507,13 @@
       }
      ],
      "divergence": "The sources revise on different, unstated schedules, and several are already behind the evidence the page uses.",
-     "proposal": "No owner or cycle is named. The roadmap records each source's edition and checked status as of 6 October 2026, and the audit asks for a named owner, edition and date for each source with an agreed review cycle.",
+     "proposal": "The group still needs to assign responsibility and set a review schedule. The roadmap records each source's edition and checked status as of 6 October 2026, and the audit asks for a named owner, edition and date for each source with an agreed review cycle.",
      "proposal_locator": "Reference library (non-PubMed sources); Decisions this programme still has to make #10 (audit)",
      "rationale": "The liver white paper is from 2017 with no revision published since and no update interval stated, CT/MRI LI-RADS has been at v2018 since August 2018 with only treatment-response and ultrasound-surveillance modules updated to v2024, CEUS LI-RADS remains at v2017, the ACR Appropriateness Criteria liver topic dates from 2020 and closed its evidence base before both the CEUS LI-RADS validation work and the 2022 individual-patient-data meta-analysis, and the EASL benign-tumour guideline of 2016 predates the molecular adenoma classification now in use. A page built on sources that are not being revised on a predictable schedule needs a named owner watching for the next one.",
      "audit": "Named owner plus edition and date for each source, with an agreed review cycle.",
-     "web": "incidental/#question-INC-D10"
+     "web": "incidental/#question-INC-D10",
+     "number": 15,
+     "total": 16
     },
     {
      "id": "INC-D11",
@@ -539,7 +561,9 @@
      "proposal_locator": "What we are not sure about #13-14; Quick reference · 'The four prevalence figures, and what each one counted'",
      "rationale": "The four figures in circulation are not comparable and none of them answers the question. Karhunen's 52% is a targeted-autopsy rate in 95 Finnish men, half of it lesions of 1.3 mm; Jones's 17% is a per-examination rate in cancer-surveillance CT; Schwartz's 12.7% is a report-mention rate conditioned on surviving to a second scan; Kaltenbach's 15.1% counts five benign findings and never counted a malignancy. The ACR's 'up to 30% over 40' has nineteen references and no pooled estimate behind it. The group has to decide whether the programme quotes a number at all, and if so which population it names alongside it.",
      "audit": "Reports and patient letters quoting a single prevalence figure without its denominator.",
-     "web": "incidental/#question-INC-D11"
+     "web": "incidental/#question-INC-D11",
+     "number": 14,
+     "total": 16
     },
     {
      "id": "INC-D12",
@@ -588,7 +612,9 @@
      "proposal_locator": "What we are not sure about #16; Clinical decision 3 · Standard 'In an at-risk liver, read the CEUS…'; Clinical decision 6 · Reasonable 'Where the lesion is LR-3 or LR-4…'",
      "rationale": "Intermodality agreement is kappa 0.33-0.39 between CT and MRI and 0.22 between MRI and CEUS, with CT tending to undercategorise, and category agreement between two readers on the same CEUS study is only kappa 0.30-0.39. If the category determines management then management depends in part on which scanner the patient entered and who read it. The LI-RADS authors state this and do not resolve it.",
      "audit": "Cases in which the category changed between modalities or between readers, and whether management changed with it.",
-     "web": "incidental/#question-INC-D12"
+     "web": "incidental/#question-INC-D12",
+     "number": 7,
+     "total": 16
     },
     {
      "id": "INC-D13",
@@ -645,7 +671,9 @@
      "proposal_locator": "Clinical decision 6 · Reasonable 'Where the lesion is LR-3 or LR-4…'; Clinical decision 3 · Standard 'Contrast-enhanced ultrasound characterises a solid lesion…' and 'In an at-risk liver, read the CEUS…' (note); What we are not sure about #19",
      "rationale": "The only prospective evidence is a sub-analysis of 75 observations in 68 patients who were 97.1% cirrhotic, with readers who could see the prior CT or MRI, a reference standard that was follow-up CT or MRI in 72% of cases, predictive values resting on 7, 7, 6 and 1 observations, and 74% of LR-3 observations still indeterminate afterwards. The WFUMB guideline separately makes its only level-1 strong recommendation for CEUS first-line in a non-cirrhotic liver without suspected malignancy — the opposite population — on a block citation with no pooled estimate. The two positions need reconciling locally, and the agent's manufacturer part-funded the first.",
      "audit": "CEUS performed after an indeterminate CT or MRI, by risk category, and whether it changed the disposition.",
-     "web": "incidental/#question-INC-D13"
+     "web": "incidental/#question-INC-D13",
+     "number": 8,
+     "total": 16
     },
     {
      "id": "INC-D14",
@@ -692,7 +720,9 @@
      "proposal_locator": "Clinical decision 7 · entry criteria and Standard 'Biopsy is the right move when imaging criteria cannot be applied…' (note); What we are not sure about #21; The board meeting · Output",
      "rationale": "No source this page uses reports comparable harm figures for the three routes. Percutaneous morbidity is quoted as 0.5% by the 2017 ACR paper and 2.0-4.8% by the same committee in 2010; AASLD gives severe bleeding at 1 in 2,500 to 1 in 10,000 for diffuse non-focal disease and notes the risk may be higher for a malignant lesion; the pooled liver adverse-event rate for endoscopic ultrasound-guided fine-needle biopsy is 14.0% (7.7-24.0) on 133 patients, with a death in the numerator that the paper's conclusion denies. Cirrhosis and a hypervascular tumour are named as risk factors in the same review that concedes it could not analyse either.",
      "audit": "Route recorded for every liver biopsy, with complications by route and by platelet count, coagulation and ascites status.",
-     "web": "incidental/#question-INC-D14"
+     "web": "incidental/#question-INC-D14",
+     "number": 10,
+     "total": 16
     },
     {
      "id": "INC-D15",
@@ -731,7 +761,9 @@
      "proposal_locator": "What we are not sure about #22 and #26; Clinical decision 0 · Reasonable 'In a liver with a vascular disorder…' (note)",
      "rationale": "Everything on this page about nodules in a vascular liver is sourced to the 2015 guideline, which was built on one 2012 conference agenda with a PubMed-only search and committee opinion where evidence was absent, and which has been superseded. The 2026 edition was not obtained for this revision, so the vascular arm of clinical decision 0 and the alternative column of clinical decision 5 are provisional.",
      "audit": "Named owner, edition and date on file; cases managed under the superseded edition after the new one became available.",
-     "web": "incidental/#question-INC-D15"
+     "web": "incidental/#question-INC-D15",
+     "number": 16,
+     "total": 16
     },
     {
      "id": "INC-D16",
@@ -776,7 +808,9 @@
      "proposal_locator": "Clinical decision 5 · Reasonable 'In a liver with a vascular disorder, treat regenerative…'; What we are not sure about #23; Decisions this programme still has to make #16",
      "rationale": "The 2026 multisociety consensus makes nodular regenerative hyperplasia a major histological criterion for the disorder and makes liver biopsy mandatory for the diagnosis, with adequacy set at 15 mm including one 10 mm fragment. But its criteria were derived in 88 European patients who all had portal hypertension while the definition permits diagnosis without it, a major criterion needs only 10% sensitivity, its diagnostic score was fitted to expert votes on 36 hypothetical scenarios and reproduced them by construction, and it offers no guidance at all on incidentally detected nodularity and no risk-benefit analysis for biopsying an asymptomatic patient. Whether the programme adopts an unvalidated score and a mandatory biopsy for an incidental finding is a decision, not a reading of the guideline.",
      "audit": "Patients with incidental nodularity or reported nodular regenerative hyperplasia, the workup performed, biopsies done and diagnoses reached.",
-     "web": "incidental/#question-INC-D16"
+     "web": "incidental/#question-INC-D16",
+     "number": 12,
+     "total": 16
     }
    ],
    "ratify": []

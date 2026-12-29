@@ -111,7 +111,9 @@
      "counter": "Benefit is not proven by randomization; lung metastasectomy itself was inconclusive in PulMiCC.",
      "certainty": "Low.",
      "change": "Randomized data on metastasectomy in combined liver and lung disease.",
-     "web": "crlm/#question-CRLM-R1"
+     "web": "crlm/#question-CRLM-R1",
+     "number": 5,
+     "total": 37
     },
     {
      "id": "CRLM-D1",
@@ -121,14 +123,22 @@
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "crlm/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
+     "divergence": "The program must decide this question locally.",
      "proposal": "The roadmap defines the roles but names no one: a neutral clinical chair synthesises one recommendation per case and names uncertainty instead of forcing consensus, programme leadership owns attendance, and this operating standard is shared with the HCC roadmap so one board runs one standard (grade D by construction).",
      "proposal_locator": "Operations · The board meeting ('Conference', 'Attendance' and closing note on shared HCC operating requirements)",
      "rationale": "The pathway produces one recommendation, one accountable owner, one due date and one reassessment plan; without a named owner and a neutral chair the synthesis step has nobody to perform it.",
      "audit": "Named individuals recorded in the programme charter, with the chair's name on every conference record.",
-     "web": "crlm/#question-CRLM-D1"
+     "web": "crlm/#question-CRLM-D1",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 13,
+     "total": 37
     },
     {
      "id": "CRLM-D2",
@@ -138,14 +148,22 @@
      "kind": "operational",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "crlm/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
+     "divergence": "The program must decide this question locally.",
      "proposal": "The Epic submission form should capture the clinical question, phase, disease extent, biology, prior treatment, transplant status, referring clinician and urgency; the clearance-discipline dashboard measure, the pathway's central claim, targets 95% or more of non-clearance decisions recording why each clearance route was unsuitable.",
      "proposal_locator": "Operations · The board meeting ('Submission'); The dashboard ('Clearance discipline')",
      "rationale": "Phase assignment and the explicit clearance question are the two things this pathway is built on, so they have to be captured at submission rather than reconstructed later.",
      "audit": "Completeness of the phase and clearance fields at triage; the clearance-discipline dashboard measure depends on them.",
-     "web": "crlm/#question-CRLM-D2"
+     "web": "crlm/#question-CRLM-D2",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 14,
+     "total": 37
     },
     {
      "id": "CRLM-D3",
@@ -202,7 +220,9 @@
      "proposal_locator": "Gate 3 · Standard option 'Hepatic arterial infusion plus systemic therapy…'; HAI evidence and pathway revision · 'Earlier HAI review with a clearance endpoint', 'Programme readiness'",
      "rationale": "HAI conversion evidence is single-arm and concentrated in experienced centres, and biliary toxicity and pump complications are not occasional-case risks; the modality is only defensible with a credentialed programme behind it.",
      "audit": "Credentialing records, case volume against the floor, and the 6-month grade 3 or worse toxicity and biliary toxicity review.",
-     "web": "crlm/#question-CRLM-D3"
+     "web": "crlm/#question-CRLM-D3",
+     "number": 15,
+     "total": 37
     },
     {
      "id": "CRLM-D4",
@@ -245,11 +265,13 @@
       }
      ],
      "divergence": "The OPTN guidance supplies an allocation route but no graft or recurrence rules, IHPBA confines living donation to benchmark centres preferably in trials, and the living-donor evidence is short single-arm data, so the graft strategy rests on institutional judgement.",
-     "proposal": "List first through the deceased-donor review-board route, where the randomised evidence and allocation pathway sit; treat living donation as a graft-supply answer at a benchmark programme with prospective entry, never a way around exception criteria; require a written protocol, transplant-oncology MDT, prospective registry and a recurrence plan agreed at selection; no ad hoc listing.",
+     "proposal": "List first through the deceased-donor review-board route, where the randomised evidence and allocation pathway sit. Treat living donation as a graft-supply answer at a benchmark programme with prospective entry, never a way around exception criteria. Require a written protocol, transplant-oncology MDT, prospective registry and a recurrence plan agreed at selection; no ad hoc listing.",
      "proposal_locator": "Gate 4 · Standard options (order) and 'Living-donor or RAPID graft strategy'; Gate 4 · Standard 'Keep the candidate inside protocol while waiting…'; Gate 4 · Avoid 'Ad hoc listing without auditable criteria…'",
      "rationale": "CRLM is not a standardised OPTN exception, so the institutional protocol is the operative constraint and the programme domain of the selection table requires it in writing.",
      "audit": "Protocol conformance and registry entry for every listed patient, reviewed quarterly.",
-     "web": "crlm/#question-CRLM-D4"
+     "web": "crlm/#question-CRLM-D4",
+     "number": 10,
+     "total": 37
     },
     {
      "id": "CRLM-D5",
@@ -292,11 +314,13 @@
       }
      ],
      "divergence": "No randomised evidence exists outside the TransMet population, ESMO's looser filter would admit patients IHPBA and the OPTN route exclude, and the prognostic scores that might justify extension are unvalidated single-centre work.",
-     "proposal": "The roadmap leaves the either/or open but constrains it: a favourable prognostic score must not justify listing outside the protocol, any pathway beyond the guidance criteria needs its own approved protocol and may not be presented as exception-eligible, the stricter criteria govern, and a mandatory registry records whether criteria were met or exceeded.",
+     "proposal": "A favorable prognostic score alone cannot justify listing outside the protocol. Apply the stricter eligibility criteria. Any expansion beyond the guidance requires a separate approved protocol and does not establish eligibility for exception points. Record whether each patient met or exceeded the criteria in the mandatory registry. The group has yet to choose between the proposed approaches.",
      "proposal_locator": "Gate 4 · Reasonable 'Use the Oslo score…' (avoid); Gate 4 · Avoid 'Ad hoc listing…'; Gate 4 · Deceased-donor option (flagnote); What we are not sure about · 'Transplantation should be offered beyond TransMet criteria'",
      "rationale": "There is no randomised evidence outside the TransMet population, and the roadmap lists this among the statements that are locally reasonable but not evidence based.",
      "audit": "Mandatory registry recording whether criteria were met or exceeded, recurrence site and post-recurrence survival.",
-     "web": "crlm/#question-CRLM-D5"
+     "web": "crlm/#question-CRLM-D5",
+     "number": 11,
+     "total": 37
     },
     {
      "id": "CRLM-D6",
@@ -347,7 +371,9 @@
      "proposal_locator": "Gate 4 · Avoid 'Listing an MSI-high or mismatch-repair deficient patient on this exception route…'; Gate 1 · option 'Nivolumab plus ipilimumab' (avoid)",
      "rationale": "The exception route requires microsatellite stability and IHPBA excludes these patients, while pre-transplant checkpoint exposure and post-transplant rejection risk must be addressed before the first dose.",
      "audit": "Written policy in place before listing; every exposed candidate has a documented graft-safety assessment.",
-     "web": "crlm/#question-CRLM-D6"
+     "web": "crlm/#question-CRLM-D6",
+     "number": 12,
+     "total": 37
     },
     {
      "id": "CRLM-D7",
@@ -390,11 +416,13 @@
       }
      ],
      "divergence": "Only LIGRO compares augmentation routes, on resectability rather than survival, and neither ESMO nor ASCO defines an adequate remnant, so the thresholds and the hierarchy are local policy.",
-     "proposal": "Least invasive first: portal vein embolisation or liver venous deprivation, then staged hepatectomy, with ALPPS in reserve for a fit patient whose remnant will not reach threshold in time, at a centre doing it regularly. The order reflects morbidity and the LIGRO rescue finding, not survival; thresholds, hierarchy, decider and embolisation-to-surgery interval need hepatobiliary and IR approval (grade D).",
+     "proposal": "Start with portal vein embolization or liver venous deprivation, then consider staged hepatectomy. Reserve ALPPS for a fit patient whose remnant will not reach threshold in time, at a centre doing it regularly. The order reflects morbidity and the LIGRO rescue finding, not survival; thresholds, hierarchy, decider and embolisation-to-surgery interval need hepatobiliary and IR approval (grade D).",
      "proposal_locator": "Gate 3 · Reasonable remnant-augmentation options (order and flagnote)",
      "rationale": "Modality-specific remnant thresholds are local policy without comparative outcome evidence, and the augmentation options differ in morbidity rather than in proven survival.",
      "audit": "Perioperative safety measure by procedure type, including augmentation and staged strategies, plus resection rate and dropout between stages.",
-     "web": "crlm/#question-CRLM-D7"
+     "web": "crlm/#question-CRLM-D7",
+     "number": 1,
+     "total": 37
     },
     {
      "id": "CRLM-D8",
@@ -437,11 +465,13 @@
       }
      ],
      "divergence": "The guidelines endorse ablation for small lesions without fixing a margin, while the series that supplies the 5 mm threshold is single-centre with a quarter of margins unmeasurable and no histological confirmation.",
-     "proposal": "Ablation counts as clearance only when every original site is treated and a circumferential margin is confirmed; offer it where a margin beyond 5 mm is achievable and avoid it where only under 5 mm is possible; re-read margins at 4–8 weeks; dashboard target: margin documented in 95% or more of ablations, with local progression tracked by margin band.",
+     "proposal": "Ablation counts as clearance only when every original site is treated and a circumferential margin is confirmed. Offer it where a margin beyond 5 mm is achievable and avoid it where only under 5 mm is possible; re-read margins at 4–8 weeks; dashboard target: margin documented in 95% or more of ablations, with local progression tracked by margin band.",
      "proposal_locator": "Gate 2 · Standard 'Thermal ablation alone or with resection…'; Gate 2 · Standard 'After clearance, run the longitudinal loop…'; The dashboard · 'Ablation quality'",
      "rationale": "Ablation counts as clearance only when a circumferential margin is confirmed, and local progression risk rises steeply below 5 mm.",
      "audit": "Margin documented in 95% or more of ablations, with local progression reported by achieved margin band at 12 and 24 months.",
-     "web": "crlm/#question-CRLM-D8"
+     "web": "crlm/#question-CRLM-D8",
+     "number": 2,
+     "total": 37
     },
     {
      "id": "CRLM-D9",
@@ -486,7 +516,9 @@
      "proposal_locator": "Gate 2 · Reasonable 'Cytoreductive surgery with systemic chemotherapy for peritoneal metastases…'; Gate 2 · Avoid 'Oxaliplatin-based HIPEC…'; Previously treated extrahepatic disease · CRLM-R1 proposed rules (OPEN)",
      "rationale": "Peritoneal disease is assessed by a peritoneal surface malignancy team rather than routed automatically through the liver pathway, and any peritoneal disease ends transplant intent.",
      "audit": "Referral route documented; cases with peritoneal disease tracked out of the liver pathway rather than treated as an extension of it.",
-     "web": "crlm/#question-CRLM-D9"
+     "web": "crlm/#question-CRLM-D9",
+     "number": 16,
+     "total": 37
     },
     {
      "id": "CRLM-D10",
@@ -535,17 +567,19 @@
       }
      ],
      "divergence": "OPTN/NLRB, IHPBA and ESMO describe different purposes and candidate groups. BRAF wild type, microsatellite stability and the stated chronology are requirements of the described NLRB CRLM request route; a local vote cannot waive them. Additional PET, age, histology and treatment-response restrictions, or a separately approved investigational route, require explicit local decisions.",
-     "proposal": "Apply the current NLRB requirements to each CRLM MELD-exception request. State separately which additional clinical criteria the programme adopts from TransMet, IHPBA or ESMO, with each source named. A candidate outside the NLRB route may be discussed only through the relevant clinical, allocation and institutional review; this is not automatic transplant eligibility or an exception-points entitlement.",
+     "proposal": "Apply the current NLRB requirements to each CRLM MELD-exception request. State separately which additional clinical criteria the programme adopts from TransMet, IHPBA or ESMO, with each source named. A candidate outside the NLRB route may be discussed only through the relevant clinical, allocation and institutional review. This is not automatic transplant eligibility or an exception-points entitlement.",
      "proposal_locator": "Gate 4 · Standard option 'Deceased-donor transplantation…' (flagnote); Quick reference · transplant decision points (foot); What we are not sure about · 'There is one set of criteria…'",
      "rationale": "Allocation eligibility and clinical selection answer different questions. A single table should identify the required criteria for the request being filed, additional local restrictions and any proposed research criteria. This removes the ambiguous instruction that the strictest criterion always governs without allowing a local consensus vote to change allocation requirements.",
      "audit": "A single written criteria table in the protocol, with the source of every assessment named and every conflict shown as resolved; conformance checked for each listed patient.",
-     "web": "crlm/#question-CRLM-D10"
+     "web": "crlm/#question-CRLM-D10",
+     "number": 4,
+     "total": 37
     },
     {
      "id": "CRLM-D11",
      "set": "roadmap",
-     "title": "CEA and progression criteria for MELD-exception requests",
-     "question": "CEA and progression criteria for MELD-exception requests",
+     "title": "Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?",
+     "question": "Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?",
      "kind": "Guidance criteria",
      "status": "Guidance criteria — no local threshold decision",
      "resolved": true,
@@ -574,7 +608,9 @@
      "proposal_locator": "Gate 4 · Standard 'Keep the candidate inside protocol while waiting…' (note); Quick reference · transplant decision points (foot)",
      "rationale": "Initial and extension requests have their own CEA requirements. NLRB progression criteria govern exception review; RECIST 1.1 describes the clinical treatment response.",
      "audit": "CEA, request type and radiographic progression documented against the applicable NLRB criteria before filing.",
-     "web": "crlm/#question-CRLM-D11"
+     "web": "crlm/#question-CRLM-D11",
+     "number": 36,
+     "total": 37
     },
     {
      "id": "CRLM-D12",
@@ -623,7 +659,8 @@
        "source": "MH CRLM alignment worksheet",
        "key": "np-crlm-mh-align",
        "says": "Asks whether the left-sided RAS wild-type default should be restated as anti-EGFR plus doublet on survival grounds, with bevacizumab an acceptable alternative.",
-       "locator": "Gate 1 · Standard molecular options (flagnote)"
+       "locator": "Gate 1 · Standard molecular options (flagnote)",
+       "kind": "Internal document. The related roadmap section is linked above. The original document requires institutional access."
       }
      ],
      "divergence": "ASCO's strong survival-based recommendation stands, but the one randomised trial that measured clearance found deeper response without more complete local treatment, so a conversion rationale is unsupported.",
@@ -631,7 +668,9 @@
      "proposal_locator": "Gate 1 · Standard molecular options · 'Doublet plus anti-EGFR' (pref, avoid, note) and flagnote",
      "rationale": "In CAIRO5’s relevant randomized comparison, panitumumab raised objective response from 53% to 80% without changing complete local treatment (58% in both arms). Other randomized studies, including Ye 2013 and ATOM, also assessed resection. Their populations and treatment comparisons differ; CAIRO5 alone does not establish absence of a conversion role.",
      "audit": "Conversion-intent regimen recorded against the stated indication, with the complete-local-treatment rate reported by regimen.",
-     "web": "crlm/#question-CRLM-D12"
+     "web": "crlm/#question-CRLM-D12",
+     "number": 6,
+     "total": 37
     },
     {
      "id": "CRLM-D13",
@@ -680,11 +719,13 @@
       }
      ],
      "divergence": "EPOCH met surrogate endpoints without a survival gain and ASCO advises against routine SIRT, while the DEBIRI survival signal comes from one small trial against an obsolete comparator.",
-     "proposal": "Keep second-line Y90 (Reasonable, grade B) and TACE or DEBIRI (grade D) as hepatic-control options for selected liver-dominant refractory disease, never offered for survival, with no set priority among them; record intent as control with a reassessment date, restage before repeating, check HAI eligibility before liver radiation; IR to ratify the regional-control label and not-first-line use.",
+     "proposal": "Keep second-line Y90 (Reasonable, grade B) and TACE or DEBIRI (grade D) as hepatic-control options for selected liver-dominant refractory disease, never offered for survival, with no set priority among them. Record intent as control with a reassessment date, restage before repeating, check HAI eligibility before liver radiation; IR to ratify the regional-control label and not-first-line use.",
      "proposal_locator": "Gate 5 · Standard 'Record the intent as control…'; Gate 5 · Reasonable options (order, flagnote)",
      "rationale": "EPOCH did not demonstrate OS benefit (14.0 versus 14.4 months), with grade ≥3 events in 68% and three possibly related deaths. The small DEBIRI trial reported OS 22 versus 15 months (P=.031), but its older comparator and reporting limitations restrict application. These results do not establish routine superiority to current systemic treatment; ASCO does not recommend SIRT routinely.",
      "audit": "Every transarterial case recorded with intent, reassessment date and hepatic reserve before and after; cumulative radiation record maintained and HAI eligibility checked before liver irradiation.",
-     "web": "crlm/#question-CRLM-D13"
+     "web": "crlm/#question-CRLM-D13",
+     "number": 8,
+     "total": 37
     },
     {
      "id": "CRLM-D14",
@@ -725,7 +766,9 @@
      "proposal_locator": "Gate 2 · Standard 'Perioperative chemotherapy for clearly resectable disease is optional, not mandatory…'; Gate 2 · Avoid 'Adding cetuximab…'",
      "rationale": "EORTC 40983 missed its primary endpoint, showed no survival difference at 8.5 years, did not raise the resection rate and raised postoperative complications; extending it to higher-burden disease and a risk score above 2 is a local judgement that should be visible as one.",
      "audit": "Indication recorded for every perioperative course, with 90-day complications and resection rate reported against the recorded indication.",
-     "web": "crlm/#question-CRLM-D14"
+     "web": "crlm/#question-CRLM-D14",
+     "number": 7,
+     "total": 37
     },
     {
      "id": "CRLM-D15",
@@ -756,11 +799,13 @@
       }
      ],
      "divergence": "Imaging and pathologic margins are different observations that disagree on how often clearance failed, and the roadmap gives no specific rule for a margin that cannot be read.",
-     "proposal": "The roadmap treats an ablated site as incompletely treated unless a circumferential margin is confirmed and re-reads ablation margins at 4–8 weeks; it does not say who reads the confirmatory study or how an unmeasurable margin is otherwise managed.",
+     "proposal": "The roadmap treats an ablated site as incompletely treated unless a circumferential margin is confirmed and re-reads ablation margins at 4–8 weeks. It does not say who reads the confirmatory study or how an unmeasurable margin is otherwise managed.",
      "proposal_locator": "Gate 2 · Standard 'After clearance, run the longitudinal loop…' (pref, note); Gate 2 · Standard 'Thermal ablation alone or with resection…'",
      "rationale": "In the series the 5 mm threshold comes from, the margin was unmeasurable in a quarter of tumours and never confirmed histologically, and in COLLISION the imaging and pathologic margin categories did not agree on how often clearance failed; an unreadable margin is a decision, not a gap in the record.",
      "audit": "Proportion of ablations with an unmeasurable margin, what was done next, and local progression in that group at 12 and 24 months.",
-     "web": "crlm/#question-CRLM-D15"
+     "web": "crlm/#question-CRLM-D15",
+     "number": 3,
+     "total": 37
     },
     {
      "id": "CRLM-D16",
@@ -811,7 +856,9 @@
      "proposal_locator": "Gate 2 · Standard 'After clearance, run the longitudinal loop…'; Gate 4 · Standard 'Keep the candidate inside protocol while waiting…'; The dashboard · 'Transplant pathway'",
      "rationale": "After transplantation three-quarters of TransMet patients and half of SECA-II patients recurred, mostly in the lung, and the survival gain came from treating those recurrences with curative intent; the ablation series shows the same pattern, with median survival falling from 51 to 22 months once a patient is no longer a candidate for re-treatment.",
      "audit": "Recurrence site, time to detection, treatment given and post-recurrence survival for every cleared and transplanted patient, reviewed quarterly.",
-     "web": "crlm/#question-CRLM-D16"
+     "web": "crlm/#question-CRLM-D16",
+     "number": 17,
+     "total": 37
     },
     {
      "id": "CRLM-D17",
@@ -828,12 +875,15 @@
       }
      ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
-     "proposal": "Reassess resectability with a surgeon present every 8 weeks during conversion-intent therapy (dashboard target 85% or more), and track the conversion rate and time from first response to operation; the roadmap notes its written unresectability record documents a judgement, not a measurement.",
+     "divergence": "The program must decide this question locally.",
+     "proposal": "Reassess resectability with a surgeon present every 8 weeks during conversion-intent therapy (dashboard target 85% or more), and track the conversion rate and time from first response to operation. The roadmap notes its written unresectability record documents a judgement, not a measurement.",
      "proposal_locator": "Gate 3 · Standard 'Give conversion therapy against a defined surgical endpoint…'; The dashboard · 'Reassessment cadence'; What we are not sure about · 'Surgical reassessment every 8 weeks…' and 'Permanent unresectability is a determination…'",
      "rationale": "Resectability judgements are the least reproducible step in this pathway — unanimous in only 66% of baseline and 42% of follow-up panel assessments in CAIRO5, and locally determined with no central review in the other conversion series — so conversion rates are uninterpretable without recording who decided.",
      "audit": "Named assessor and judgement at each reassessment; conversion rate and time from first response to operation reported from that record.",
-     "web": "crlm/#question-CRLM-D17"
+     "web": "crlm/#question-CRLM-D17",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 18,
+     "total": 37
     },
     {
      "id": "CRLM-D18",
@@ -843,14 +893,22 @@
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
-     "where": [],
+     "where": [
+      {
+       "label": "Program operations and quality measures",
+       "url": "crlm/#ops"
+      }
+     ],
      "positions": [],
-     "divergence": "No source positions; programme decision.",
+     "divergence": "The program must decide this question locally.",
      "proposal": "The roadmap describes itself as a draft pending multidisciplinary and institutional governance review, not active clinical policy; its operating requirements are grade D by construction and are to be audited for adherence rather than effectiveness, against the dashboard measures.",
      "proposal_locator": "Provenance; Operations · The board meeting (closing note); The dashboard",
      "rationale": "This is a draft for multidisciplinary and institutional governance review, not active clinical policy, and the operating measures are grade D by construction.",
      "audit": "The 20-case audit against the dashboard measures, with revisions recorded before approval.",
-     "web": "crlm/#question-CRLM-D18"
+     "web": "crlm/#question-CRLM-D18",
+     "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
+     "number": 19,
+     "total": 37
     },
     {
      "id": "CRLM-D19",
@@ -907,11 +965,13 @@
       }
      ],
      "divergence": "NCCN, the expert-programme paper and the bevacizumab data agree on restrictive safeguards, but adjuvant evidence is negative or dated and the HAI-to-transplant evidence is a seven-patient mixed-indication series, including three CRLM cases (two transplanted for cholangiopathy and one for tumour), so the parallel-pathway timing is unvalidated.",
-     "proposal": "Review HAI early, during first-line planning, reassess after systemic therapy and before hepatic radiation; record conversion, regional-control and adjuvant intent separately, adjuvant use only selectively; run transplant review in parallel without requiring HAI exhaustion; name the whole service team before activation; avoid bevacizumab with floxuridine and keep NCCN's VEGF restriction.",
+     "proposal": "Review HAI early, during first-line planning, reassess after systemic therapy and before hepatic radiation. Record conversion, regional-control and adjuvant intent separately, adjuvant use only selectively; run transplant review in parallel without requiring HAI exhaustion. Name the whole service team before activation. Avoid bevacizumab with floxuridine and keep NCCN's VEGF restriction.",
      "proposal_locator": "HAI evidence and pathway revision (15 October 2026) · all subsections; Gate 3 · HAI option and Reasonable 'Adjuvant hepatic arterial infusion…'; Gate 4 · Deceased-donor option (avoid)",
      "rationale": "Before activation, name the HPB pump surgeon and backup, medical oncology lead, nursing/pharmacy team, nuclear-medicine perfusion service and IR rescue service; define refill/maintenance coverage, laboratory monitoring and dose holds, biliary-toxicity escalation, and an outcomes registry. Minimum programme requirements: PMID 39962001; surgical toolkit: PMID 36346892. Avoid concurrent bevacizumab with FUDR (PMID 24154839); retain the NCCN CRLM restriction on concurrent VEGF inhibitors. Separate conversion, regional-control and selective adjuvant intent; transplant review proceeds in parallel.",
      "audit": "Record intent, referral timing, systemic plan, perfusion verification, dose intensity, biliary complications, reassessment and complete resection/ablation outcomes.",
-     "web": "crlm/#question-CRLM-D19"
+     "web": "crlm/#question-CRLM-D19",
+     "number": 9,
+     "total": 37
     }
    ],
    "ratify": []
@@ -965,7 +1025,9 @@
      "proposal": "Require a dated expert HPB assessment of the feasibility of treating all liver disease, the future liver remnant and anatomy at baseline and after treatment response.",
      "rationale": "Lesion number, bilobar distribution or a historical label alone is insufficient documentation.",
      "owners": "HPB surgery · transplant surgery · IR · radiology",
-     "web": "transplant/crlm/#meeting-unresectability"
+     "web": "transplant/crlm/#meeting-unresectability",
+     "number": 20,
+     "total": 37
     },
     {
      "id": "CRLM G1 (detail)",
@@ -1000,7 +1062,9 @@
      "proposal": "Map original and current sites, distinguish scar from suspected residual tumor, and assess whether all disease can be treated by resection or ablation. A residual scar or a negative PET alone should not determine transplant selection.",
      "rationale": "Response, residual viability and technical unresectability answer different questions. This remains case-level judgment, not a new numerical eligibility rule.",
      "owners": "HPB radiology · HPB/transplant surgery",
-     "web": "transplant/crlm/#meeting-treated-lesions"
+     "web": "transplant/crlm/#meeting-treated-lesions",
+     "number": 21,
+     "total": 37
     },
     {
      "id": "CRLM G2",
@@ -1035,7 +1099,9 @@
      "proposal": "Identify BRAF wild type and microsatellite stability as the described MELD-exception criteria. Discuss RAS, ctDNA and PET-derived markers separately as prognostic or investigational information.",
      "rationale": "Do not promote cohort-derived cutoffs into universal policy.",
      "owners": "Molecular pathology · oncology · transplant team",
-     "web": "transplant/crlm/#meeting-molecular-gates"
+     "web": "transplant/crlm/#meeting-molecular-gates",
+     "number": 22,
+     "total": 37
     },
     {
      "id": "CRLM G3",
@@ -1067,10 +1133,12 @@
        "locator": "Adam et al. · Lancet · 2024"
       }
      ],
-     "proposal": "Record both clinical treatment-response milestones and the complete NLRB chronology; do not use a shorter response interval as a substitute.",
+     "proposal": "Record the dates of clinical responses and the complete timeline required by the NLRB. A shorter clinical response interval cannot substitute for the required observation period.",
      "rationale": "Evidence supporting benefit and rules governing an exception have different purposes.",
      "owners": "Oncology · coordinator",
-     "web": "transplant/crlm/#meeting-control-clock"
+     "web": "transplant/crlm/#meeting-control-clock",
+     "number": 23,
+     "total": 37
     },
     {
      "id": "CRLM G4",
@@ -1105,13 +1173,15 @@
      "proposal": "Create a dated chronology and request a documented interpretation if the sequence differs. Do not retrospectively relabel dates or defer necessary care to satisfy wording.",
      "rationale": "This is a true allocation interpretation issue, not a website checkbox.",
      "owners": "Colorectal surgery · transplant physician · coordinator",
-     "web": "transplant/crlm/#meeting-primary-clocks"
+     "web": "transplant/crlm/#meeting-primary-clocks",
+     "number": 24,
+     "total": 37
     },
     {
      "id": "CRLM G4 / G6",
      "set": "standard",
-     "title": "CEA and progression criteria for MELD-exception requests",
-     "question": "CEA and progression criteria for MELD-exception requests",
+     "title": "Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?",
+     "question": "Which CEA and disease progression criteria apply to initial MELD exception requests and extensions?",
      "kind": "standard pathway",
      "status": "Guidance criteria — no local threshold decision",
      "resolved": true,
@@ -1162,7 +1232,9 @@
      "proposal": "Apply the request-specific CEA criterion: initial exclusion >80 µg/L; extensions <80 µg/L. Record the NLRB progression criterion (>10% diameter increase or new lesions) separately from the clinical RECIST 1.1 assessment.",
      "rationale": "Where guidance and consensus differ, record which criterion applies to the MELD-exception request and which informs treatment.",
      "owners": "Oncology · radiology · allocation leadership",
-     "web": "transplant/crlm/#meeting-cea-progression"
+     "web": "transplant/crlm/#meeting-cea-progression",
+     "number": 37,
+     "total": 37
     },
     {
      "id": "CRLM G5",
@@ -1194,10 +1266,12 @@
        "locator": "2021 · resectability / selection pp.3–5; response assessment pp.7–8 (PDF pages)"
       }
      ],
-     "proposal": "Use ctDNA as additional prognostic/research information only. Coordinate the PET interval safely; seek interpretation rather than silently omit a specified test.",
+     "proposal": "Use circulating tumor DNA (ctDNA) only for prognosis or research. Plan PET timing around safe care. If the requested interval is unclear, seek clarification before omitting a required test.",
      "rationale": "An investigational biomarker is not a validated replacement for the staging pathway.",
      "owners": "Nuclear medicine · oncology · coordinator",
-     "web": "transplant/crlm/#meeting-restaging"
+     "web": "transplant/crlm/#meeting-restaging",
+     "number": 25,
+     "total": 37
     },
     {
      "id": "CRLM G6",
@@ -1233,10 +1307,12 @@
        "locator": "2021 · resectability / selection pp.3–5; response assessment pp.7–8 (PDF pages)"
       }
      ],
-     "proposal": "Assign separate owners for imaging/CEA renewal, clinical candidacy and postoperative oncology; record new concerns at each transition.",
+     "proposal": "Name the people responsible for repeat imaging and CEA testing, reassessment of transplant candidacy and postoperative oncology care. Record new concerns at each handoff.",
      "rationale": "Keeping an exception current is not the same as keeping a patient suitable for transplantation.",
      "owners": "Coordinator · transplant team · colorectal oncology",
-     "web": "transplant/crlm/#meeting-ownership"
+     "web": "transplant/crlm/#meeting-ownership",
+     "number": 26,
+     "total": 37
     }
    ]
   },
@@ -1273,7 +1349,7 @@
        "locator": "CIRSE 2024, Indications and Contra-Indications; thresholds in Table 2"
       }
      ],
-     "proposal": "Require two expert HPB certifications of persistent unresectability, not a lesion-count shortcut.",
+     "proposal": "Two experienced hepatobiliary surgeons should independently confirm that the liver metastases remain unresectable. The number of lesions alone cannot establish unresectability.",
      "rules": [
       "Proposed requirements: two HPB surgeons, including one who is not the proposed transplant surgeon, agree that complete nontransplant clearance is infeasible. Include radiology, oncology and an ablation/HAI-capable clinician; disagreement is HOLD with independent external review.",
       "Review parenchymal-sparing, staged, combined resection/ablation and hypertrophy-assisted options. Use FLR benchmarks of about 20% in normal liver, 30% in chemotherapy-injured liver and 40% in cirrhosis to assess resection—not as automatic LT criteria. Assess function, inflow, outflow and biliary drainage as well as volume.",
@@ -1335,7 +1411,9 @@
        "locator": "Cardiovasc Intervent Radiol 2024;47:1025–1036; complete PDF patient selection/FLR assessment."
       }
      ],
-     "web": "transplant/crlm/#high-risk-crlm-b1"
+     "web": "transplant/crlm/#high-risk-crlm-b1",
+     "number": 27,
+     "total": 37
     },
     {
      "id": "CRLM-B2",
@@ -1363,7 +1441,7 @@
        "locator": "Published PDF p1 / journal pe1026, abstract Results"
       }
      ],
-     "proposal": "Do not activate LT solely for presumed microscopic disease in radiographic NED; separate residual cancer from treatment-related liver failure.",
+     "proposal": "If imaging shows no evidence of disease, suspected microscopic cancer alone does not justify transplantation. Assess residual cancer and treatment-related liver failure separately.",
      "rules": [
       "Residual unresectable disease: convincing viable/suspicious disease on appropriate cross-sectional imaging may proceed to B1 review even if PET is negative. PET negativity alone does not prove cure.",
       "Radiographic NED/occult-residual-risk: no convincing remaining disease on high-quality staging. Maintain the original lesion map, continue appropriate oncology care and reassess in about eight weeks; LT for presumed microscopic risk requires a separately approved NED study.",
@@ -1418,7 +1496,9 @@
        "locator": "Lancet 2024;404:1107–1118. PDF pp.2–4 eligibility/committee; pp.5–6 trial flow/Table 1; pp.8–9 recurrence, safety, retransplantation, Figure 3; p.10 QoL/limitations."
       }
      ],
-     "web": "transplant/crlm/#high-risk-crlm-b2"
+     "web": "transplant/crlm/#high-risk-crlm-b2",
+     "number": 28,
+     "total": 37
     },
     {
      "id": "CRLM-B3",
@@ -1452,7 +1532,7 @@
        "locator": "Published PDF p1 / journal p467, abstract Results"
       }
      ],
-     "proposal": "Do not open molecular expansions initially; permit KRAS-mutant disease when all other selected criteria are met. Previous extrahepatic disease follows CRLM-B5.",
+     "proposal": "Keep the current molecular eligibility criteria. A patient with a KRAS mutation may qualify if all other selection criteria are met. Use CRLM-B5 to assess any history of extrahepatic disease.",
      "rules": [
       "Initial proposed exclusions: BRAF-mutant disease, MSI-H/dMMR disease, R1 primary margins, pretreatment liver lesion >10 cm, or progression despite treatment. Previous extrahepatic disease is addressed separately in CRLM-B5. Preserve these as separate research questions; do not combine several relaxations.",
       "CEA criteria: the initial NLRB request excludes CEA >80 µg/L; extensions require CEA <80 µg/L. Record the value, assay date and request type, and repeat unexpected values.",
@@ -1531,7 +1611,9 @@
        "locator": "Official PDF NET pp.8–9; CRLM pp.9–10; introduction on purpose/status."
       }
      ],
-     "web": "transplant/crlm/#high-risk-crlm-b3"
+     "web": "transplant/crlm/#high-risk-crlm-b3",
+     "number": 29,
+     "total": 37
     },
     {
      "id": "CRLM-B4",
@@ -1555,7 +1637,7 @@
        "locator": "Published PDF p9 / journal p1115, Results"
       }
      ],
-     "proposal": "Accept that recurrence may coexist with meaningful survival benefit, but plan one graft and account for recurrence treatment and all additional graft use.",
+     "proposal": "Recurrence can occur despite a meaningful survival benefit. Plan for one graft and track treatment for recurrence and any additional grafts used.",
      "rules": [
       "Before considering transplantation: a patient-specific benefit comparison against accessible non-LT care, feasible recurrence-treatment options, and a realistic local wait/treatment plan. Reassess about every eight weeks while waiting; no unsupported maximum-wait exclusion is imposed.",
       "Plan one graft per recipient; no planned retransplantation for oncologic recurrence. Rescue of early nononcologic graft failure remains a separate standard transplant/allocation decision and is never promised or withheld by this rule.",
@@ -1617,7 +1699,9 @@
        "locator": "Official PDF NET pp.8–9; CRLM pp.9–10; introduction on purpose/status."
       }
      ],
-     "web": "transplant/crlm/#high-risk-crlm-b4"
+     "web": "transplant/crlm/#high-risk-crlm-b4",
+     "number": 30,
+     "total": 37
     },
     {
      "id": "CRLM-B5",
@@ -1638,7 +1722,7 @@
       }
      ],
      "positions": [],
-     "proposal": "Keep previously treated extrahepatic disease closed in the initial CRLM pathway. Propose one narrow study stratum for limited, completely treated lung-only metastases; every other site stays closed.",
+     "proposal": "The initial pathway excludes patients with previously treated extrahepatic disease. A separate proposed study would consider only patients with limited lung metastases that were completely treated. All other extrahepatic sites remain excluded.",
      "rules": [
       "Default: extrahepatic metastasis after primary resection (including nodes outside the primary resection field), extrahepatic metastasis removed with the primary, and local relapse are outside the initial pathway, even after resection, ablation, radiotherapy or complete response. Response to systemic therapy alone never counts as clearance.",
       "Proposed lung-only study stratum (not active; needs its own protocol, institutional and IRB approval, and a living-donor or individually reviewed allocation route): pulmonary metastases only, at most three lesions in total, each completely treated with curative intent (R0 resection preferred; stereotactic radiotherapy or ablation only with documented local control), no thoracic nodal involvement on pathology or PET-CT, and no recurrence outside the liver for ≥12 months after the last lung treatment.",
@@ -1766,7 +1850,9 @@
        "locator": "JAMA Surg 2022; Table 4 and Results (full text)."
       }
      ],
-     "web": "transplant/crlm/#high-risk-crlm-b5"
+     "web": "transplant/crlm/#high-risk-crlm-b5",
+     "number": 31,
+     "total": 37
     }
    ],
    "shared": [
@@ -1793,7 +1879,7 @@
        "locator": "Policy 14.2.A, PDF p285, living donor advocate requirements"
       }
      ],
-     "proposal": "Require 100% completion of the applicable clinical, allocation, donor and research determinations before activation.",
+     "proposal": "Before opening the protocol, document every applicable decision about clinical eligibility, allocation, donor safety and research approval. The target is 100% completion.",
      "rules": [
       "Complete six separate dated determinations: clinical suitability; standardized-exception eligibility; nonstandard NLRB review status; calculated-MELD access; LDLT donor clearance; and research authorization. Mark nonapplicable domains explicitly with a reason—do not manufacture six approvals for every patient.",
       "Any required missing, pending or adverse determination is a HOLD. An exception application is not approval, a donor is not recipient benefit, and clinical approval is not study activation.",
@@ -1843,7 +1929,9 @@
        "locator": "Introduction; utility/justice/respect-for-persons sections."
       }
      ],
-     "web": "transplant/crlm/#high-risk-alloc-b1"
+     "web": "transplant/crlm/#high-risk-alloc-b1",
+     "number": 32,
+     "total": 37
     },
     {
      "id": "ALLOC-B2",
@@ -1868,7 +1956,7 @@
        "locator": "2026 published report, abstract background"
       }
      ],
-     "proposal": "Require two independent recipient-benefit reviews and an explicit organ-use case; do not adopt a universal five-year survival cutoff.",
+     "proposal": "Obtain two independent assessments of the expected benefit to the recipient and explain why use of a graft is justified. The proposal sets no universal five-year survival threshold.",
      "rules": [
       "Proposed requirements: two reviewers not both responsible for recruitment must document expected incremental benefit over the actual contemporary alternative, with unresolved disagreement referred to the full committee.",
       "For DDLT, show local expected access/dropout and sensitivity scenarios at 6, 12 and 18 months, total graft use including retransplantation, and plausible alternative recipients. These are planning scenarios, not imposed waiting periods.",
@@ -1943,7 +2031,9 @@
        "locator": "J Hepatol. 2024;81:471–478. Table 3, p. 475."
       }
      ],
-     "web": "transplant/crlm/#high-risk-alloc-b2"
+     "web": "transplant/crlm/#high-risk-alloc-b2",
+     "number": 33,
+     "total": 37
     },
     {
      "id": "ALLOC-B3",
@@ -1968,7 +2058,7 @@
        "locator": "2026 full report, section 3.1"
       }
      ],
-     "proposal": "Do not relax donor criteria; fund independent follow-up and pause after a serious sentinel donor event.",
+     "proposal": "Retain existing donor criteria and fund independent donor follow-up. Pause the program if a serious sentinel event affects a donor.",
      "rules": [
       "Proposed readiness requirements: independent donor evaluation/advocacy, documented freedom to withdraw, recipient-benefit uncertainty consent, and funded medical, psychological, recovery and financial follow-up before investigational LDLT.",
       "Proposed local follow-up: baseline, six weeks, six months, one year, two years, then annually through five years. Meet current OPTN reporting duties separately; this five-year support plan is not claimed to be a national reporting requirement.",
@@ -2026,7 +2116,9 @@
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       }
      ],
-     "web": "transplant/crlm/#high-risk-alloc-b3"
+     "web": "transplant/crlm/#high-risk-alloc-b3",
+     "number": 34,
+     "total": 37
     },
     {
      "id": "ALLOC-B4",
@@ -2045,7 +2137,7 @@
        "locator": "Transplant trial design and intention-to-treat endpoints, pp. 634–635."
       }
      ],
-     "proposal": "Use a small staged pilot with all-screened accounting and explicit safety pauses; no automatic expansion on favorable recipient survival.",
+     "proposal": "Start with a small pilot in stages. Track everyone screened and define when safety concerns require a pause. Favorable recipient survival alone should not trigger expansion.",
      "rules": [
       "Proposed initial cap: ten transplants per separately approved biological stratum. Review after the first five have 90-day follow-up; no expansion decision until all first ten have at least 12-month follow-up. Reconcile vital status, graft events and known serious harms for every participant; require ≥90% completeness for other prespecified key outcomes.",
       "In an initial experimental cohort, one all-cause recipient death, graft loss or retransplantation within 90 days triggers a pause of further experimental enrollment/transplantation pending independent review. A later possibly treatment-related death/graft loss or a donor sentinel event also triggers review/pause. Rescue care is never withheld; reopening requires independent authorization.",
@@ -2113,7 +2205,9 @@
        "locator": "BJS 2025; 112: znaf054; main text, Table 1 and Figure 1; complete indexed letter."
       }
      ],
-     "web": "transplant/crlm/#high-risk-alloc-b4"
+     "web": "transplant/crlm/#high-risk-alloc-b4",
+     "number": 35,
+     "total": 37
     }
    ]
   }

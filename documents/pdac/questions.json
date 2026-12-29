@@ -143,7 +143,9 @@
      "counter": "Guidelines do not primarily recommend surgery for hepatic oligometastases; randomized results are pending.",
      "certainty": "Low for response-selected liver oligometastases; low for late isolated lung metastases; very low for distant nodes.",
      "change": "METAPANC or CSPAC-1 results.",
-     "web": "pdac/#question-PDAC-R1"
+     "web": "pdac/#question-PDAC-R1",
+     "number": 13,
+     "total": 16
     },
     {
      "id": "PDAC-D1",
@@ -198,11 +200,13 @@
       }
      ],
      "divergence": "NCCN permits and ESMO advises against neoadjuvant therapy in resectable disease; NORPACT-1 pointed to upfront surgery and PREOPANC to neoadjuvant treatment in a mixed population, the pooled resectable subgroup shows no benefit (HR 0.90), and no trial has tested the comparator with adjuvant mFOLFIRINOX. ASTRO 2026 provides a newer, setting-specific radiation recommendation; a conditional preoperative option does not make chemoradiation obligatory for all resectable patients. Upfront surgery remains the appropriate default for the existing selected group; technical guideline detail remains pending primary full-text review.",
-     "proposal": "The roadmap lists upfront resection then adjuvant mFOLFIRINOX first for fit patients without high-risk features, as what randomised evidence supports, while saying it does not resolve the question. If a neoadjuvant route is chosen - for named high-risk features, or where the board judges selecting out occult metastatic disease worth the resection-rate cost - tissue comes first and the regimen is FOLFIRINOX, or PREOPANC chemoradiotherapy if FOLFIRINOX is not tolerable; offer a randomised trial where one is recruiting (A021806 is active but not recruiting).",
+     "proposal": "The roadmap lists upfront resection then adjuvant mFOLFIRINOX first for fit patients without high-risk features, as what randomised evidence supports, while saying it does not resolve the question. If a neoadjuvant route is chosen - for named high-risk features, or where the board judges selecting out occult metastatic disease worth the resection-rate cost - tissue comes first and the regimen is FOLFIRINOX, or PREOPANC chemoradiotherapy if FOLFIRINOX is not tolerable. Offer a randomised trial where one is recruiting (A021806 is active but not recruiting).",
      "proposal_locator": "Gate 3 · Standard group (order note, flagnote and options); Reasonable 'Neoadjuvant chemotherapy for a resectable tumour that has high-risk features…'; Avoid 'Do not start neoadjuvant therapy without a tissue diagnosis.'",
      "rationale": "The trials disagree and the page does not resolve them, and the full-text read made the disagreement worse rather than better. No neoadjuvant trial gave its control arm modern adjuvant therapy except NORPACT-1, and there only 19 of 44 resected control patients (43%) received adjuvant mFOLFIRINOX; PREOPANC's control arm received adjuvant gemcitabine and only 51% of it received any chemotherapy; PREOPANC-2 has no upfront-surgery arm; S1505 and A021501 had no randomised control at all. Pooled across nine randomised trials the resectable subgroup shows no benefit (HR 0.90, 0.63–1.28) and the borderline resectable subgroup does (HR 0.60, 0.38–0.96), but the between-subgroup test is not significant (p=0.081) and the pooled estimate depends on post hoc removal of NORPACT-1. NORPACT-1's primary endpoint favoured upfront surgery at a two-sided alpha of 0.15, was non-significant per protocol, and had 21% of its neoadjuvant arm go straight to resection without the drug. ESMO recommends against neoadjuvant therapy in resectable disease at [II, E]. The pooled data also show no gain in adjuvant initiation (57.7% versus 55.6%, p=0.353), which removes the main mechanistic argument. A021806 has not reported. This has to be a local decision because there is no guideline answer to copy and no trial of the comparison that matters.",
      "audit": "Registry: resectability category, sequence chosen, resection rate, R0 rate, time from diagnosis to first treatment, and proportion of resected patients who never start adjuvant therapy.",
-     "web": "pdac/#question-PDAC-D1"
+     "web": "pdac/#question-PDAC-D1",
+     "number": 1,
+     "total": 16
     },
     {
      "id": "PDAC-D2",
@@ -241,7 +245,9 @@
      "proposal_locator": "Gate 4 · Reasonable group · option 'Arterial resection…' and Avoid 'Do not operate for a minimal response when the operation required is an arterial resection.'; Gate 5 · Reasonable 'A written minimum annual volume…'; What we are not sure about · 'Whether to offer arterial resection or arterial divestment…'",
      "rationale": "NCCN restricts it to centres with proven experience in pancreatectomy with vascular resection and reconstruction, in highly selected patients after extensive neoadjuvant therapy with objective response, and requires patients to be told that the long-term benefit is currently unknown. It names no threshold. This is a governance decision taken once, not a decision taken in the room.",
      "audit": "Audit: volume, 90-day mortality and R0 rate by vascular resection type; consent document on file.",
-     "web": "pdac/#question-PDAC-D2"
+     "web": "pdac/#question-PDAC-D2",
+     "number": 4,
+     "total": 16
     },
     {
      "id": "PDAC-D3",
@@ -282,11 +288,13 @@
       }
      ],
      "divergence": "NCCN supplies examples but delegates the threshold, ESMO supports CA 19-9 as the best-evidenced metric, and trial data show pathologic response moving without survival, so no source defines significance.",
-     "proposal": "No definition proposed; the roadmap makes it a local approval item. Interim rule: judge response on at least two of three metrics (radiologic, CA 19-9 or CEA, PET), add a third and discuss at the board when they conflict, still explore without shrinkage if there is no extrapancreatic progression, and require a significant response before arterial resection.",
+     "proposal": "The team still needs to define a significant response. For now, assess at least two of three measures, including imaging, CA 19-9 or CEA, and PET. If the results conflict, obtain the third measure and discuss the case at tumor board. Without progression outside the pancreas, consider exploration even if the tumor has not shrunk. Arterial resection requires a significant response.",
      "proposal_locator": "Gate 4 · Standard 'Restage … and judge response on two of three metrics' (pref, note); Gate 1 · Avoid 'Do not re-stage off a post-neoadjuvant scan alone…'; Gate 4 · Avoid 'Do not operate for a minimal response when the operation required is an arterial resection.'",
      "rationale": "NCCN hands the definition to the local treatment team and offers only examples — CA 19-9 normalisation, near-normalisation or at least a 50% decrease, and a complete or near-complete metabolic response on PET. Since the response category determines whether a vascular resection is offered, an unwritten definition is applied inconsistently.",
      "audit": "Audit: response category recorded for every neoadjuvant patient, resection attempted, R0 rate.",
-     "web": "pdac/#question-PDAC-D3"
+     "web": "pdac/#question-PDAC-D3",
+     "number": 5,
+     "total": 16
     },
     {
      "id": "PDAC-D4",
@@ -333,7 +341,9 @@
      "proposal_locator": "Gate 6 · Standard group · options (pref); Standard 'Restage before the first cycle…'; Standard 'Prioritise completing the course over starting it quickly.'",
      "rationale": "On mature 5-year data PRODIGE 24 gives median overall survival 53.5 versus 35.5 months and 5-year survival 43.2% versus 31.4%, at the cost of grade 3–4 adverse events in 75.9% versus 52.9%, in a trial restricted to age under 80, no symptomatic heart failure or coronary artery disease, WHO performance status 0–1, full surgical recovery and postoperative CA 19-9 of 180 U/mL or less. The effect attenuated from the 3-year report (DFS HR 0.58 to 0.66, OS 0.64 to 0.68), 5-year disease-free survival differs by only 7.1 points, only 33.6% of patients achieved a relative dose intensity of 0.80 or more, post-relapse survival was numerically worse in the mFOLFIRINOX arm (13.1 versus 15.0 months) with fewer of its relapsing patients receiving any chemotherapy (66.9% versus 83.0%), and in the 101 patients aged 70 or older the benefit did not reach significance (HR 0.86, 0.53–1.39). Nothing in it describes the patient who has not recovered from a pancreatoduodenectomy, which is a substantial fraction of the real population, and quality of life was never collected.",
      "audit": "Registry: adjuvant regimen, cycles completed, dose intensity, grade 3–4 toxicity, time from surgery to first cycle.",
-     "web": "pdac/#question-PDAC-D4"
+     "web": "pdac/#question-PDAC-D4",
+     "number": 7,
+     "total": 16
     },
     {
      "id": "PDAC-D5",
@@ -386,7 +396,9 @@
      "proposal_locator": "What we are not sure about · 'Adjuvant therapy after neoadjuvant therapy is improvised…'; Systemic treatment matrix (v16 extract) row 'Modified FOLFIRINOX · Adjuvant'; Gate 6 criteria",
      "rationale": "NCCN says only that the options depend on response and other clinical factors, and no trial defines any of it. PREOPANC-2's FOLFIRINOX arm gave no adjuvant treatment at all while its chemoradiotherapy arm gave four cycles of gemcitabine, so even the trials do not agree on the shape of the sequence.",
      "audit": "Registry: total perioperative cycles delivered, regimen before and after surgery, pathologic response, recurrence.",
-     "web": "pdac/#question-PDAC-D5"
+     "web": "pdac/#question-PDAC-D5",
+     "number": 8,
+     "total": 16
     },
     {
      "id": "PDAC-D6",
@@ -433,7 +445,9 @@
      "proposal_locator": "Gate 7 · Reasonable group (order note and options); Gate 7 · Avoid 'Do not offer radiotherapy as a survival-prolonging treatment in locally advanced disease.'",
      "rationale": "LAP07 (HR 1.03, P=.83, stopped at interim for futility with that analysis declared final, 18% major radiotherapy protocol deviations, survival measured from the first of two randomisations) and CONKO-007 (HR 0.937, P=.57, primary endpoint not met at 25% versus 18% R0) are both null for overall survival. CONKO-007's primary endpoint was changed mid-trial from overall survival to R0 rate with the new effect size calculated from its own unblinded interim data on 180 already-enrolled patients, its radiotherapy was never centrally reviewed for stated financial reasons, and its significant R0 advantage (69.4% versus 50.0%) is confined to patients who reached theatre, which was not randomised. What both trials do show is better local control (CONKO-007 locoregional recurrence HR 0.33, 0.206–0.530, P<.001; LAP07 32% versus 46%, P=.03). Neither tested radiotherapy after a FOLFIRINOX backbone followed by modern surgery and modern adjuvant therapy, so the local position has to be a judgement about objectives rather than a reading of evidence. The absence of a demonstrated survival gain does not negate the guideline-supported local-control objective. The adopted offer is based on the accessible official ASTRO summary; detailed regimen and dose requirements are not inferred.",
      "audit": "Registry: induction regimen, radiation given or not, proportion reaching exploration, R0 rate, local progression, overall survival from the start of induction.",
-     "web": "pdac/#question-PDAC-D6"
+     "web": "pdac/#question-PDAC-D6",
+     "number": 10,
+     "total": 16
     },
     {
      "id": "PDAC-D7",
@@ -478,7 +492,9 @@
      "proposal_locator": "Gate 8 · Standard group (order note; options 'FOLFIRINOX or mFOLFIRINOX' and 'NALIRIFOX'); Systemic treatment matrix (v16 extract) row 'FOLFIRINOX or NALIRIFOX · Metastatic first line'",
      "rationale": "The two triplets sit at the same median overall survival (11.1 months) against different comparators in different eras, there is no randomised comparison between them, and NCCN states NALIRIFOX does not appear to have clear advantages over FOLFIRINOX or mFOLFIRINOX. The second half matters as much: NCCN's eligibility definition for intensive therapy is ECOG 0–1 with good biliary drainage and adequate nutritional intake, and the latter two are not currently recorded in a way that can be audited. [PAYER]",
      "audit": "Registry: first-line regimen, performance status, drainage and nutritional status at start, dose intensity, reason for discontinuation.",
-     "web": "pdac/#question-PDAC-D7"
+     "web": "pdac/#question-PDAC-D7",
+     "number": 11,
+     "total": 16
     },
     {
      "id": "PDAC-D8",
@@ -503,7 +519,7 @@
       },
       {
        "source": "US FDA daraxonrasib approval (2026)",
-       "key": null,
+       "key": "reading-37",
        "says": "Per the roadmap's matrix, approved August 2026 after at least one prior systemic treatment or when multiagent therapy is unsuitable, not restricted to RAS mutation; the trial does not establish effect in treatment-naive frail patients.",
        "locator": "Systemic treatment matrix (v16 extract) row 'Daraxonrasib · Current US option'; References"
       },
@@ -521,11 +537,13 @@
       }
      ],
      "divergence": "RASolute 302 demonstrated benefit in both RAS G12 and the overall previously treated population; the US indication also includes patients unable to receive multiagent therapy, and the roadmap leaves daraxonrasib's place against other second-line options to availability, regulatory status and cost.",
-     "proposal": "Order profiling at the first visit, bank appropriate biopsy material and name the medical-oncology owner of the report. Daraxonrasib’s US indication includes adults with metastatic PDAC after at least one prior systemic treatment or when multiagent therapy is unsuitable; it is not restricted to RAS G12. Its sequence relative to other options remains a local clinical decision based on prior treatment, fitness, evidence and access, without narrowing the approved indication by mutation.",
+     "proposal": "Order profiling at the first visit, bank appropriate biopsy material and name the medical-oncology owner of the report. Daraxonrasib’s US indication includes adults with metastatic PDAC after at least one prior systemic treatment or when multiagent therapy is unsuitable. It is not restricted to RAS G12. Its sequence relative to other options remains a local clinical decision based on prior treatment, fitness, evidence and access, without narrowing the approved indication by mutation.",
      "proposal_locator": "Operations · board meeting 'Molecular' step; Gate 8 · Avoid 'Do not let the molecular report arrive after it can be used.'; Gate 8 · Reasonable group · option 'Daraxonrasib…' (pref, avoid) and flagnote",
      "rationale": "The commonest failure in metastatic PDAC is a genomic report that arrives after the patient is too unwell to act on it, which is an operational problem with a named-owner solution. The sequencing question is separate: RASolute 302 is a phase 3 result with dual primary endpoints met in the RAS G12 population (median overall survival 13.2 versus 6.6 months, HR 0.40; progression-free survival 7.3 versus 3.5 months, HR 0.45), and benefit was also demonstrated in the overall population; the non-G12 subgroup was small and exploratory (n=41; PFS HR 1.38, 0.60–3.17; OS HR 0.37, 0.15–0.93), 38 of 252 patients (15.1%) allocated to the comparator never received it against 7 of 248 (2.8%) on daraxonrasib, and the comparator was unconstrained investigator's choice with a 6.6-month median at the low end of published second-line outcomes. The approved indication is not mutation-restricted. The remaining local question is treatment sequencing and access; efficacy in treatment-naive patients unfit for multiagent therapy is less directly informed by this previously treated trial population. [PAYER]",
      "audit": "Registry: proportion with completed germline and genomic results before second line, time from biopsy to report, proportion of actionable results acted on, second-line agent.",
-     "web": "pdac/#question-PDAC-D8"
+     "web": "pdac/#question-PDAC-D8",
+     "number": 12,
+     "total": 16
     },
     {
      "id": "PDAC-D11",
@@ -560,7 +578,9 @@
      "proposal_locator": "Gate 6 · Reasonable 'Surveillance after resection…' (t, note); What we are not sure about · 'The surveillance schedule after resection is not stated…'; Operations · dashboard 'Source currency…'",
      "rationale": "The guideline footnote defining the surveillance interval did not survive the machine extraction supplied to this page, so no interval is quoted here. What is known is that regular surveillance CT showed no significant survival benefit in a SEER-Medicare analysis, CA 19-9 is category 2B, and serial ctDNA monitoring has no evidence of benefit — so the interval is a local choice about what surveillance is for. Separately, every numeric criterion on this page needs an owner for re-verification against the next guideline edition.",
      "audit": "Named owner plus edition and date, with an agreed update cycle; surveillance interval recorded and adherence audited once set.",
-     "web": "pdac/#question-PDAC-D11"
+     "web": "pdac/#question-PDAC-D11",
+     "number": 9,
+     "total": 16
     },
     {
      "id": "PDAC-D12",
@@ -607,7 +627,9 @@
      "proposal_locator": "Operations · board meeting 'Triage' and 'Resectability call' steps; Gate 1 · Avoid 'Do not close the case on one radiologist's word unresectable.'",
      "rationale": "In SWOG S1505, at experienced US trial centres with a mandatory pancreas-protocol scan within 28 days and formal surgical consultation within 21 days, central radiology review found 43 of 146 patients (29%) did not meet the resectability criteria — 51% with arterial interface, 35% with venous interface of 180 degrees or more, 65% with suspicion of distant disease — and all had already started protocol therapy. A site radiologist checklist moved the rate only from 33% to 26%. The category decides which assessment on this page a patient enters, so the group must decide whether a second independent read, a radiology lead sign-off or an external review is required, and for which categories.",
      "audit": "Registry: proportion of cases where the board's category differed from the referring report, by referring source; proportion of operations abandoned at exploration for disease more advanced than imaging suggested.",
-     "web": "pdac/#question-PDAC-D12"
+     "web": "pdac/#question-PDAC-D12",
+     "number": 2,
+     "total": 16
     },
     {
      "id": "PDAC-D13",
@@ -654,7 +676,9 @@
      "proposal_locator": "Gate 2 · Standard 'Where the patient is jaundiced and needs tissue…'; Standard 'Biliary drainage is not routinely recommended…'; Standard 'Choose the stent for the diagnostic state…'",
      "rationale": "The only randomised trial of preoperative drainage used plastic stents for 4 to 6 weeks, capped bilirubin at 250 micromol/L, excluded neoadjuvant chemotherapy by protocol, and required an operation within one week in its control arm, guaranteed by dedicated theatre capacity at all 13 hospitals. It showed that the drainage strategy caused more complications overall (74% versus 39%) while surgical complications did not differ (37% versus 47%, RR 0.79, 0.57–1.11), so it says nothing about bridging a patient through months of preoperative treatment. That situation is where drainage is now most often needed and where it most often derails treatment: NORPACT-1 stented 57% of its neoadjuvant arm against 16% of the surgery arm, and two of the 16 patients who never received neoadjuvant FOLFIRINOX were lost to persistent jaundice after stenting and two to biliary infection; PREOPANC had 10 patients whose treatment was delayed by persistent jaundice.",
      "audit": "Registry: stent type by diagnostic certainty, time from stent to first cycle, cholangitis and re-intervention rate, and treatment delays or non-receipt attributable to jaundice.",
-     "web": "pdac/#question-PDAC-D13"
+     "web": "pdac/#question-PDAC-D13",
+     "number": 3,
+     "total": 16
     },
     {
      "id": "PDAC-D14",
@@ -697,11 +721,13 @@
       }
      ],
      "divergence": "Conversion ranges from 4% after gemcitabine induction to roughly a quarter to a third after FOLFIRINOX-based induction, the only randomised mortality figure is 8%, and the survival benefit of surgery rests on non-randomised comparison.",
-     "proposal": "Offer conversion surgery only after an objective response and only where R0 is achievable, with a second opinion for responders; do not promise an operation at the start of induction; quote CONKO-007's 8% 30-day mortality, one death in twelve, in the consent conversation. Whether the programme offers it at all is left to the group.",
+     "proposal": "Offer conversion surgery only after an objective response and only where R0 is achievable, with a second opinion for responders. Do not promise an operation at the start of induction; quote CONKO-007's 8% 30-day mortality, one death in twelve, in the consent conversation. Whether the programme offers it at all is left to the group.",
      "proposal_locator": "Gate 7 · Standard 'Offer conversion surgery only where R0 is achievable, and only after an objective response.' (note); Avoid 'Do not promise an operation at the start of induction therapy.'; Standard 'Re-ask the resectability question…'",
      "rationale": "CONKO-007 is the only randomised trial that reports it: of 336 patients randomised after three months of induction without progression, 122 (36% to 37%) reached theatre, 73 of 336 (22%) achieved R0, and 30-day postoperative mortality was 8% in both arms (5 of 60 and 5 of 62). The survival advantage of surgery within that trial (HR 0.525, 0.408–0.676) is a non-randomised comparison of operated with non-operated patients. LAP07, from gemcitabine-based induction, reached resection in 18 of 442 patients (4%). The 159 of 495 patients (32.1%) who progressed during induction had a median survival of 9 months with no 5-year survivors. The group must decide whether it offers this at all, to whom, and with what number on the consent form.",
      "audit": "Registry: proportion reaching exploration and resection, R0 rate with millimetre clearance, 30- and 90-day mortality, and overall survival from the start of induction including patients who progressed before any surgical assessment.",
-     "web": "pdac/#question-PDAC-D14"
+     "web": "pdac/#question-PDAC-D14",
+     "number": 6,
+     "total": 16
     },
     {
      "id": "PDAC-D16",
@@ -720,12 +746,14 @@
        "locator": "Guideline PMID42580553; DOI10.1016/j.prro.2026.07.002"
       }
      ],
-     "divergence": "No source positions; programme decision.",
-     "proposal": "Name an owner for residual source verification and keep actual read extent visible. The continuation has resolved some earlier gaps, including the final RTOG 0848 report; use the preserved source dossiers to maintain the remaining list. Retrieve the ASTRO 2026 primary guideline and reconcile resectable, borderline, locally advanced, postoperative, recurrent and oligometastatic settings with the current roadmap. The official summary includes a conditional postoperative recommendation for node-negative disease after multiagent chemotherapy when preoperative RT was not given, plus selected recurrent and oligometastatic uses. The general post-induction radiation assessment/local-control offer is adopted from the official summary. Confirm recommendation strength, selection and technical conditions in the primary guideline before choosing new detailed regimens; do not infer dose or technique requirements from the summary alone.",
+     "divergence": "The program must decide this question locally.",
+     "proposal": "Name an owner for residual source verification and keep actual read extent visible. The continuation has resolved some earlier gaps, including the final RTOG 0848 report. Use the preserved source dossiers to maintain the remaining list. Retrieve the ASTRO 2026 primary guideline and reconcile resectable, borderline, locally advanced, postoperative, recurrent and oligometastatic settings with the current roadmap. The official summary includes a conditional postoperative recommendation for node-negative disease after multiagent chemotherapy when preoperative RT was not given, plus selected recurrent and oligometastatic uses. The general post-induction radiation assessment/local-control offer is adopted from the official summary. Confirm recommendation strength, selection and technical conditions in the primary guideline before choosing new detailed regimens. Do not infer dose or technique requirements from the summary alone.",
      "proposal_locator": "What we are not sure about · 'One reference remains cited from abstract only…'; Gate 3 · Reasonable 'PAXG…' (note); Operations · dashboard 'Source currency…'",
      "rationale": "Assign ownership of the residual source-review list, record the actual source version and read extent, and propagate verified corrections. RTOG 0848 is resolved to PMID42456089; do not continue to label it an unavailable primary report.",
      "audit": "Named owner per reference, with retrieval date and a note of any figure that changed on reading; the page's grades revisited where a D was assigned for provenance rather than for design.",
-     "web": "pdac/#question-PDAC-D16"
+     "web": "pdac/#question-PDAC-D16",
+     "number": 14,
+     "total": 16
     },
     {
      "id": "PDAC-B1",
@@ -758,7 +786,9 @@
       "Alessiani 1995 · historical",
       "OligoPanc 2026"
      ],
-     "web": "pdac/#question-PDAC-B1"
+     "web": "pdac/#question-PDAC-B1",
+     "number": 15,
+     "total": 16
     },
     {
      "id": "PDAC-B2",
@@ -782,7 +812,7 @@
        "locator": "METAPANC protocol PDF p4, treatment/randomization design"
       }
      ],
-     "proposal": "Do not lead an enrolling PDAC-LT pilot yet; require direct prospective transplant evidence before reconsidering.",
+     "proposal": "Do not lead an enrolling PDAC-LT pilot yet. Require direct prospective transplant evidence before reconsidering.",
      "rules": [
       "Reconsider only after a peer-reviewed prospective PDAC-specific LT feasibility/outcome report plus independent replication or a multicenter dataset, with complete screened/entered/transplanted denominators. Conference abstracts or recipient-only survival are insufficient.",
       "Proposed review milestone: median follow-up ≥24 months from a common eligibility/enrollment landmark, reporting donor harm, early death, graft loss, recurrence and continuing therapy. This is a threshold for reconsideration, not proof of benefit.",
@@ -801,7 +831,9 @@
       "SONAR protocol",
       "OligoPanc 2026"
      ],
-     "web": "pdac/#question-PDAC-B2"
+     "web": "pdac/#question-PDAC-B2",
+     "number": 16,
+     "total": 16
     }
    ],
    "ratify": []
@@ -1133,6 +1165,14 @@
     "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36353987/",
     "doi": "https://doi.org/10.1097/SLA.0000000000005753",
     "tmc": "https://libkey.io/libraries/480/10.1097/SLA.0000000000005753"
+   }
+  },
+  "reading-37": {
+   "short": "US FDA daraxonrasib approval (2026)",
+   "title": "US FDA daraxonrasib approval (2026)",
+   "kind": "Reference",
+   "links": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf"
    }
   }
  }
