@@ -1,3 +1,134 @@
+(() => {
+// Presentation order only. The published IDs remain stable for source links and prior responses.
+const sections = {
+ hcc:[
+  ['Resectability and liver reserve','5 6 7'],
+  ['Liver-directed treatment','3 9 8 10 4 12 16'],
+  ['Systemic therapy, combinations and response','14 13 21 R1 17'],
+  ['Transplant considerations','11 15'],
+  ['Program leadership, workflow and audit','1 2 18 19 20']],
+ pcca:[
+  ['Diagnosis and nodal staging','14 15 8 6'],
+  ['Drainage and resection','2 3 16'],
+  ['Adjuvant and advanced disease treatment','5 10 12 11 13 R1'],
+  ['Transplant program and clinical operations','1 4 7 9']],
+ icca:[
+  ['Diagnosis, staging and resectability','9 16 10 6 17'],
+  ['Local and systemic treatment','7 2 3 13 12 15 R1'],
+  ['Transplant assessment and follow-up','11 14'],
+  ['Program scope, testing and oversight','1 4 5 8']],
+ crlm:[
+  ['Resection, ablation and surgical planning','7 8 15 10 R1'],
+  ['Systemic and regional treatment','12 14 13 19'],
+  ['Transplant protocol and selection','4 5 6'],
+  ['Clinical services, referral and governance','1 2 3 9 16 17 18']],
+ nelm:[
+  ['Diagnosis and tumor biology','7'],
+  ['Surgery and liver-directed treatment','3 9 1 4 R1'],
+  ['Systemic treatment and surveillance','2 10 13'],
+  ['Transplant assessment','5 15 14'],
+  ['Program safety and oversight','6 8 11']],
+ hca:[
+  ['Imaging, subtyping and risk','1 2 14 7'],
+  ['Observation, resection and bleeding','3 4 5 6 9 16'],
+  ['Transplant assessment','8 10'],
+  ['Communication, audit and governance','13 15 17 11 12']],
+ chcca:[
+  ['Diagnosis, pathology and resection','3 12 4'],
+  ['Transplant selection','5 11 14 8 15'],
+  ['Systemic treatment, response and follow-up','6 7 R1 9'],
+  ['Program scope and approvals','1 2 10 13']],
+ pdac:[
+  ['Resectability and preoperative treatment','1 12 13 2 3 14'],
+  ['Postoperative treatment and surveillance','4 5 11'],
+  ['Advanced disease and treatment response','6 7 8 R1'],
+  ['Program oversight and evidence review','16 B1 B2']],
+ pnet:[
+  ['Diagnosis, genetics and staging','11 8 15 4 6'],
+  ['Observation, resection and follow-up','1 2 12 13 R1'],
+  ['Referral, communication and program quality','5 7 9 14 3 10']],
+ ampullary:[
+  ['Diagnosis, pathology and risk','1 5 6 9'],
+  ['Endoscopic treatment and surgery','2 3 11 12 7'],
+  ['Adjuvant treatment, advanced disease and follow-up','4 14 R1 8'],
+  ['Program quality and oversight','13 15 10']],
+ pcyst:[
+  ['Risk assessment, sampling and imaging','4 8 13 6 7 15'],
+  ['Management and surveillance','2 3 11 5 9 10 18 19'],
+  ['Guideline adoption and program quality','1 12 14 16 17']],
+ incidental:[
+  ['Initial assessment and discharge','9 2 1 7'],
+  ['Imaging and tissue diagnosis','3 4 12 13 5 14'],
+  ['Follow-up and risk communication','6 16 8 11'],
+  ['Guideline oversight','10 15']]
+}
+function groups(data){
+ const list=[],{roadmap,standard,highrisk}=data.sets;
+ const add=(name,section,rows)=>{if(rows?.length)list.push({name,section,rows})};
+ if(roadmap){
+  const open=roadmap.questions.filter(x=>!x.resolved), pool=new Map(open.map(q=>[q.id.split('-').pop(),q]));
+  for(const [name,seq] of sections[data.key]||[]){
+   const chosen=[];
+   for(const ref of seq.split(' ')){
+    const code=/^\d/.test(ref)?'D'+ref:ref;
+    if(pool.has(code)){chosen.push(pool.get(code));pool.delete(code)}
+   }
+   add(name,'roadmap',chosen);
+  }
+  add('Additional roadmap questions','roadmap',Array.from(pool.values()));
+ }
+ if(standard){
+  const open=standard.questions.filter(q=>!q.resolved);
+  add('Standard transplant pathway','standard',open.filter(q=>!q.id.includes(' B1.1')));
+  add('AFP response and transplant review','standard',open.filter(q=>q.id.includes(' B1.1')));
+ }
+ if(highrisk){
+  add('High-risk transplant protocols','highrisk',highrisk.questions.filter(q=>!q.resolved));
+  add('Shared protocol approvals','shared',highrisk.shared);
+ }
+ if(roadmap?.ratify?.length){
+  const specialties=new Set(roadmap.ratify.map(q=>q.specialty));
+  for(const role of specialties)add('Specialty sign-off · '+role,'ratify',roadmap.ratify.filter(q=>q.specialty===role))
+ }
+ for(const [k,s] of Object.entries(data.sets))add('Guidance and completed corrections','resolved',s.questions.filter(q=>q.resolved))
+ return list;
+}
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const idOf=q=>q.id.replace(/[^A-Za-z0-9.]+/g,'-');
+const recordAnchor=q=>(q.specialty?'ratify-':'question-')+idOf(q);
+function renderCard(data,q,review=false){
+ const risk=q.set==='highrisk'||q.id.startsWith('ALLOC-');
+ const ref=(label,key)=>{
+  const links=data.sources?.[key]?.links||{};
+  const href=[links.pubmed,links.doi,links.url,links.tmc,links.pmc].find(url=>typeof url==='string'&&/^https?:\/\//i.test(url));
+  return href?'<a target="_blank" rel="noopener noreferrer" href="'+esc(href)+'">'+esc(label)+'</a>':esc(label);
+ };
+ const loc=text=>text?'<small>'+esc(text)+'</small>':'';
+ const list=values=>Array.isArray(values)&&values.length?'<ul>'+values.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'';
+ const row=(title,detail)=>detail&&(!Array.isArray(detail)||detail.length)?'<div class="cq-fact"><b>'+esc(title)+'</b> '+(Array.isArray(detail)?list(detail):esc(detail))+'</div>':'';
+ const block=(name,content,count='')=>content?'<section class="cq-block"><h4>'+name+(count?'<span>'+count+'</span>':'')+'</h4>'+content+'</section>':'';
+ const positions=q.positions||[],studies=q.studies||[];
+ const evidence=positions.map(x=>'<section class="cq-source"><b>'+ref(x.source,x.key)+'</b>'+loc(x.kind)+'<p>'+esc(x.says)+'</p>'+loc(x.locator)+'</section>').join('');
+ const reports=studies.map(x=>'<section class="cq-source"><b>'+ref(x.source,x.key)+'</b>'+loc(x.read)+row('Population and selection',x.population)+row('Results',x.results)+row('Limitations',x.limits)+loc(x.locator)+'</section>').join('');
+ const basis=(q.rationale?'<div class="cq-fact">'+esc(q.rationale)+'</div>':'')+row('Uncertainty and counterarguments',q.counter)+row('Certainty',q.certainty)+row('What would change this position',q.change)+row('Basis for thresholds',q.threshold_basis)+row('Roadmap note',q.note)+row('Supporting sources',q.supporting);
+ const process=row('Tests and records',q.tests)+row('Allocation',q.allocation)+row('Responsible team',q.owners)+row('Audit',q.audit);
+ const where=(q.where||[]).filter(w=>/^[a-z0-9\/-]+\/#[-\w.]+$/i.test(w.url)).map(w=>'<a '+(review?'target="_blank" rel="noopener" href="/mh-liver-pathways/'+esc(w.url):'href="#'+esc(w.url.split('#')[1]))+'">'+esc(w.label)+'</a>').join(' · ');
+ const header=q.resolved?'Reference position':q.specialty?'Position for sign-off':risk?'Proposed position · High-risk review':'Draft position';
+ const blank=!evidence&&!reports;
+ const kind=q.specialty||q.kind;
+ const status=q.status||'Pending specialty review';
+ const difference=q.divergence&&!/^No source positions/i.test(q.divergence)?row('Where sources differ',q.divergence):'';
+ return '<article class="cq-card'+(risk?' cq-risk':'')+'" id="'+esc(recordAnchor(q))+'" data-question="'+esc(q.id)+'"><div class="cq-top"><span class="cq-id">'+esc(q.id)+'</span><span class="cq-kind">'+esc(kind)+'</span><span class="cq-status">'+esc(status)+'</span></div>'+
+ '<h3>'+esc(q.question)+'</h3>'+(q.context?'<p class="cq-context">'+esc(q.context)+'</p>':'')+
+ (where?'<p class="cq-where">Related decisions · '+where+'</p>':'')+
+ '<div class="cq-proposal"><b>'+header+'</b><p>'+esc(q.proposal||'No proposal recorded.')+'</p>'+list(q.rules)+loc(q.proposal_locator)+'</div>'+
+ difference+block('Rationale and uncertainty',basis)+block('Guideline and source positions',evidence,positions.length)+block('Studies, outcomes and limitations',reports,studies.length)+
+ (blank&&!q.resolved?'<p class="cq-none">'+(/governance|operational|implementation/.test(kind)?'Local program decision.':'No source comparison recorded for this item.')+'</p>':'')+
+ block('Requirements, responsibilities and audit',process)+
+ (!review&&!q.resolved?'<p class="cq-decision">Group decision pending</p>':'')+'</article>';
+}
+
+if(typeof module==='object' && module.exports)module.exports={groups,renderCard,idOf,recordAnchor};
 /* Standardized documents (29 October 2026, Analyst B): a Documents menu in the top-right corner of every tumor page,
    and the roadmaps' "Questions for consensus" section. Presentation only: nothing is stored, nothing changes a
    recommendation, and every word shown comes from documents/<tumor>/questions.json, which is built from the roadmap,
@@ -8,8 +139,9 @@
    The corner offers the set that belongs to the page in view, so every file has exactly one place to download it. */
 (() => {
   'use strict';
+  if(typeof document==='undefined')return;
   const root = new URL('../', document.currentScript.src);
-  const KEY = '20261109-pathology1';
+  const KEY = '20261229-consensus1';
   const path = location.pathname.slice(root.pathname.length).split('/').filter(Boolean);
   const ROADMAP = {hcc: 'hcc', hilar: 'pcca', icca: 'icca', crlm: 'crlm', nelm: 'nelm', adenoma: 'hca', chcca: 'chcca', pdac: 'pdac',
     pnet: 'pnet', ampullary: 'ampullary', pcyst: 'pcyst', incidental: 'incidental'};
@@ -17,7 +149,6 @@
   const transplant = path[0] === 'transplant';
   const key = transplant ? TRANSPLANT[path[1]] : ROADMAP[path[0]];
   if (!key) return;
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, {once: true}) : fn();
   const setInView = () => !transplant ? 'roadmap' : /^#high-risk/.test(location.hash) ? 'highrisk' : 'standard';
@@ -51,34 +182,58 @@
   }
 
   /* ---------- roadmap: Questions for consensus ---------- */
-  function rows(items, cols) {
-    return `<div class="cq-table"><table><thead><tr>${cols.map(c => `<th>${esc(c[0])}</th>`).join('')}</tr></thead><tbody>${items.map(x =>
-      `<tr>${cols.map(c => `<td>${c[1](x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // One full record at a time. The index is a list, not a second set of disclosures.
+  function bindReader(body,data){
+    const idx=transplant?'pw-questions':'questions', all=idx+'-all';
+    const grouped=groups(data).map(g=>({...g,rows:g.rows.filter(q=>g.section==='resolved'?(transplant?q.set!=='roadmap':q.set==='roadmap'):transplant?!['roadmap','ratify'].includes(g.section):['roadmap','ratify'].includes(g.section))})).filter(g=>g.rows.length);
+    const entries=grouped.flatMap(g=>g.rows.map(q=>({q,g,id:(transplant?'pw-':'')+recordAnchor(q)})));
+    if(!entries.length)return;
+    const section=body.closest('section');
+    const links=grouped.map(g=>'<section class="cq-unit'+(['highrisk','shared'].includes(g.section)?' cq-risk':'')+'"><h4>'+esc(g.name)+'</h4>'+g.rows.map(q=>'<a href="#'+esc(entries.find(e=>e.q===q).id)+'"><small>'+esc(q.id)+'</small>'+esc(q.title||q.question)+'</a>').join('')+'</section>').join('');
+    const note=transplant?'':(data.not_applicable||[]).map(n=>'<p class="cq-na"><b>Previously treated extrahepatic disease.</b> '+esc(n.text)+'</p>').join('');
+    body.hidden=false;
+    const toggle=section.querySelector('.pw-toggle');
+    if(toggle){toggle.setAttribute('aria-expanded','true');toggle.textContent='Hide'}
+    let last=0;
+    function paint(scroll){
+      const hash=location.hash.slice(1),at=entries.findIndex(e=>e.id===hash);
+      const isIndex=hash===all;
+      const i=at<0?0:at;
+      if(body.dataset.focused!==(isIndex?all:entries[i].id)){
+       body.dataset.focused=isIndex?all:entries[i].id;
+       if(isIndex){
+        body.innerHTML='<div class="cq-pager"><a href="#'+esc(entries[last].id)+'">Back to question '+(last+1)+'</a></div><nav class="cq-groups" aria-label="All questions">'+links+'</nav>'+note;
+       }else{
+        last=i;
+        const {q,g}=entries[i], other=transplant&&q.web&&/^[a-z0-9/-]+\/#[-\w.]+$/i.test(q.web)?'<a href="#'+esc(q.web.split('#')[1])+'">Discussion record</a>':'';
+        const neighbor=(n,label)=>entries[n]?'<a href="#'+esc(entries[n].id)+'">'+label+'</a>':'<span aria-disabled="true">'+label+'</span>';
+        const pager='<div class="cq-pager">'+neighbor(i-1,'Previous')+'<a href="#'+all+'">All questions</a>'+neighbor(i+1,'Next')+'</div>';
+        body.innerHTML='<div class="cq-steps">'+pager+'<div class="cq-loc"><b>'+(i+1)+' of '+entries.length+'</b> · '+esc(g.name)+' '+other+'</div></div>'+renderCard(data,q)+pager;
+        if(transplant)body.querySelector('.cq-card').id=entries[i].id;
+       }
+      }
+      if(scroll&&(isIndex||at>=0||hash===idx)){
+        body.hidden=false;
+        if(toggle){toggle.setAttribute('aria-expanded','true');toggle.textContent='Hide'}
+        requestAnimationFrame(()=>{if(section.isConnected)section.scrollIntoView({block:'start',behavior:'instant'})});
+      }
+    }
+    body.cqPaint=paint;
+    paint(true);
   }
-  function sourceLink(data, k, label) {
-    const s = data.sources[k]; const L = s && s.links || {};
-    const href = L.pubmed || L.doi || L.url || L.tmc;
-    return href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label);
+  let txData;
+  function attachTx(){
+    const box=document.getElementById('pw-questions-body');
+    if(box&&txData&&!box.cqPaint)bindReader(box,txData);
   }
-  function card(data, q, slug) {
-    const where = (q.where || []).map(w => `<a href="#${esc(w.url.split('#')[1])}">${esc(w.label)}</a>`).join(' · ');
-    const pos = (q.positions || []).length ? rows(q.positions, [['Source', x => `<b>${sourceLink(data, x.key, x.source)}</b>`], ['Position', x => esc(x.says)], ['Where stated', x => `<small>${esc(x.locator)}</small>`]]) : '';
-    const studies = (q.studies || []).length ? rows(q.studies, [['Source', x => `<b>${sourceLink(data, x.key, x.source)}</b>${x.read ? `<small>${esc(x.read)}</small>` : ''}`],
-      ['Population and selection', x => esc(x.population)], ['Results and limits', x => `${esc(x.results)}${x.limits ? `<small>Limits: ${esc(x.limits)}</small>` : ''}<small>${esc(x.locator)}</small>`]]) : '';
-    const n = (q.positions || []).length + (q.studies || []).length;
-    const more = [['Why', q.rationale], ['Against, or uncertain', q.counter], ['Certainty', q.certainty], ['What would change the answer', q.change],
-      ['Tests and records', q.tests], ['Allocation', q.allocation], ['Owners', q.owners], ['What gets audited', q.audit], ['Roadmap note', q.note]]
-      .filter(x => x[1]).map(([l, v]) => `<p><b>${esc(l)}.</b> ${esc(v)}</p>`).join('');
-    return `<article class="cq-card" id="question-${esc(q.id)}" data-question="${esc(q.id)}">
-      <div class="cq-top"><span class="cq-id">${esc(q.id)}</span>${q.kind ? `<span class="cq-kind">${esc(q.kind)}</span>` : ''}<span class="cq-status">${esc(q.status)}</span></div>
-      <h3>${esc(q.question)}</h3>${where ? `<p class="cq-where">Where it is decided: ${where}</p>` : ''}
-      ${n ? `<details class="cq-fold"><summary>Positions of guidelines, trials and papers <span>${n}</span></summary>${pos}${studies}</details>` :
-        '<p class="cq-none">No guideline, trial or paper takes a position on this question; it is a programme decision.</p>'}
-      ${q.divergence ? `<p class="cq-diverge"><b>Where sources differ.</b> ${esc(q.divergence)}</p>` : ''}
-      <div class="cq-proposal"><b>${q.resolved?'Applicable guidance':'Proposed selection · OPEN'}</b><p>${esc(q.proposal || 'No proposal yet; the group decides.')}</p>${(q.rules || []).length ? `<ul>${q.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}${q.proposal_locator ? `<small>Basis in the roadmap: ${esc(q.proposal_locator)}</small>` : ''}</div>
-      ${more ? `<details class="cq-fold"><summary>Rationale${q.audit ? ' and audit' : ''}</summary>${more}</details>` : ''}
-      ${q.resolved?'':'<p class="cq-decision">Group decision: <b>not yet recorded</b>.</p>'}</article>`;
+  if(transplant){
+   document.addEventListener('pathway-questions-ready',attachTx);
+   fetch(new URL('documents/'+key+'/questions.json?v='+KEY,root)).then(r=>r.ok?r.json():null).then(data=>{txData=data;attachTx()}).catch(()=>{});
   }
+  window.addEventListener('hashchange',()=>{
+   const body=document.querySelector(transplant?'#pw-questions-body':'#questions .cq-body');
+   if(body?.cqPaint)body.cqPaint(true);
+  });
   function questions(t) {
     const slug = path[0];
     const ops = document.getElementById('ops'), evidence = document.getElementById('evidence');
@@ -88,24 +243,9 @@
       const set = data && data.sets.roadmap;
       if (!set) return;
       const sec = make('section', 'consensus-questions'); sec.id = 'questions'; sec.dataset.hierarchyRole = 'background';
-      const ratify = set.ratify && set.ratify.length ? `<details class="cq-fold cq-ratify"><summary>Specialty ratification items <span>${set.ratify.length}</span></summary>${rows(set.ratify,
-        [['Item', x => `<b>${esc(x.id)}</b><small>${esc(x.specialty)}</small>`], ['To ratify', x => esc(x.question)], ["Roadmap's stated position", x => `${esc(x.proposal)}<small>${esc(x.proposal_locator)}</small>`]])}</details>` : '';
-      const na = (data.not_applicable || []).map(n => `<p class="cq-na"><b>Previously treated extrahepatic disease.</b> ${esc(n.text)}</p>`).join('');
-      sec.innerHTML = `<div class="sechead"><h3 class="ch-background-title">Questions for consensus</h3><p>Every decision this roadmap still needs the programme to make: what guidelines, trials and papers say, the proposed selection, and the group decision.<span data-doc-note> Versioned Word source files are under <b>Documents</b> (top right); the web questions include later review corrections.</span></p><button class="xpand" type="button" aria-expanded="false">Show</button></div>
-        <div class="cq-body" hidden><nav class="cq-index" aria-label="Questions for consensus">${set.questions.filter(q=>!q.resolved).map(q => `<a href="#question-${esc(q.id)}">${esc(q.id)}</a>`).join('')}</nav>
-        ${set.questions.filter(q=>!q.resolved).map(q => card(data, q, slug)).join('')}${set.questions.some(q=>q.resolved)?'<details class="cq-fold cq-resolved"><summary>Guidance criteria</summary>'+set.questions.filter(q=>q.resolved).map(q=>card(data,q,slug)).join('')+'</details>':''}${ratify}${na}</div>`;
+      sec.innerHTML='<div class="sechead"><h3 class="ch-background-title">Questions for consensus</h3></div><div class="cq-body"></div>';
       anchor.before(sec);
-      const body = sec.querySelector('.cq-body'), btn = sec.querySelector('.xpand');
-      const show = open => { body.hidden = !open; btn.textContent = open ? 'Hide' : 'Show'; btn.setAttribute('aria-expanded', String(open)); };
-      btn.addEventListener('click', () => show(body.hidden));
-      const reveal = () => {
-        let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-        if (id !== 'questions' && !id.startsWith('question-')) return;
-        show(true);
-        const target = document.getElementById(id);
-        if (target) { const parent=target.closest('details');if(parent)parent.open=true; target.querySelectorAll('details.cq-fold').forEach(d => { d.open = true; }); requestAnimationFrame(() => target.scrollIntoView({block: 'start'})); }
-      };
-      window.addEventListener('hashchange', reveal); reveal();
+      bindReader(sec.querySelector('.cq-body'),data);
       const nav = document.querySelector('header.top nav.sec');
       if (nav && !nav.querySelector('a[href="#questions"]')) {
         const a = make('a', 'cq-nav', 'Questions for consensus'); a.href = '#questions';
@@ -119,4 +259,6 @@
     if (!t) return;
     ready(() => { corner(t); if (!transplant) questions(t); });
   }).catch(() => {});
+})();
+
 })();

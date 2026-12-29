@@ -106,7 +106,7 @@ def roadmap_set(t, S):
     src = json.loads((ROOT / f'tools/consensus_source/roadmap_{slug}.json').read_text())
     refs, nonpm = roadmap_refs(slug)
     out = []
-    # Extrahepatic-disease question for this roadmap first: it is the newest open position.
+    # Maintain legacy record order for stable IDs and files. Group by clinical topic in the reader.
     for q in EHD['questions']:
         if q['setting'] == 'roadmap' and EHD_TUMOR.get(q['tumor']) == t['key']:
             out.append(ehd_question(q, S, 'roadmap', f'{slug}/#question-{q["id"]}'))

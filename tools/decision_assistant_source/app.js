@@ -371,7 +371,8 @@ function streamlineResult(out,result,context){
 function renderRiskReference(){
  const records=HighRisk.reviews(DATA.high_risk,active.slug);
  const record=records.find(r=>r.anchor===riskReference);
- const content=record?HighRisk.card(DATA.high_risk,active.slug,record):riskReference==='readiness'?DATA.high_risk.readiness.map(r=>HighRisk.card(DATA.high_risk,active.slug,r,true)).join(''):'';
+ const approval=DATA.high_risk.readiness.find(r=>r.anchor===riskReference);
+ const content=approval?HighRisk.card(DATA.high_risk,active.slug,approval,true):record?HighRisk.card(DATA.high_risk,active.slug,record):riskReference==='readiness'?DATA.high_risk.readiness.map(r=>HighRisk.card(DATA.high_risk,active.slug,r,true)).join(''):'';
  return `<section class="risk-reference"><div class="risk-reference-note"><b>Reference view</b><p>Opening this reference does not match it to the selected findings. In the decision pathway, specific reviews appear with the relevant next-step choices.</p><button data-step="${e(active.steps[stepIndex].id)}">Return to the decision →</button></div>${content||HighRisk.overview(DATA.high_risk,active.slug)}</section>`;
 }
 

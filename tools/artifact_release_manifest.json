@@ -830,7 +830,7 @@
     "hcc/data/critique.json": "f2172bd11de5f8daf52ce948117d319c83c53b21b980708ebf6a6e848dd383d2",
     "hcc/data/lrt_matrix.json": "c9278424c37fdf48489e2cfe3664a74d9090ff9f3dc3321cdce33c372c83c032",
     "hcc/data/lrt_refs.json": "0fa406ce4a1f546c8b3988115dabf59ebc6835da3ab11b5838d510d8a2bb78ab",
-    "hcc/index.html": "ddae64f19a3a92c30459cb1fc9ffef40ee703ea23198c7dcb4acc31dc57f322d",
+    "hcc/index.html": "d06b06c4789a134b733b583b378a90dd9b1ffc20350134a3709587e5e6ce1612",
     "hilar/data/critique.json": "ddb38514eebfad4c65f48b899486ecc880eff9f6c5c97232b66288da6a0406cd",
     "hilar/data/pathway.json": "1c8355b52aabd25e449f1a9a96e0105f3337230028c635cd68ef9c364fa79b30",
     "icca/data/critique.json": "eb4eaeb16aa74b490e0fb80d59ba602078c239c07795cdb58cb91b99988e78e3",
@@ -863,9 +863,9 @@
     "lrt/comparisons.json": "3bb70d97e434992c9a36972f612927bfc9b2832a42510011f48e578f4be8877f",
     "assets/lrt-comparisons.js": "7ddde4b2eca6e294ffd4406c2e94735b22a378682d14cb5ca6ccef817cd6c80c",
     "tools/build_lrt_comparisons.py": "5a8ad25405d3daf77c9e932daf3d5dec526360a16aaef85ac40921ac39cf0f97",
-    "crlm/index.html": "92cbf976485e02780a26186fc5317329075a83799394c05a222519b2dca44b35",
-    "icca/index.html": "d70c9d0fa728f0fd212910815b740833f0929b86558a14978cf9ed01cba75e8d",
-    "nelm/index.html": "bda5acbaab2e3eae0d57d217b6b0b0c167f0fcae24a4d49ad7c6edef1b59e664",
+    "crlm/index.html": "96ddb0c1d366eacda8b0fdfbbe27a5e7c38b13c77db23fe70708b734b7d42cc4",
+    "icca/index.html": "95c4af4572fa34fc461135c22c8bb0522bf111c08cc0a31f2c618341ae2bb554",
+    "nelm/index.html": "6acea0c1209a7319d6f9df0d0cae1cd8074086e9a807855d1c689e5050197360",
     "tools/lrt_pairwise_layout.py": "ae5a3ea9a77f24aa740efefc62a7c823de1f01c6fdcbfa024bcc1aadfa8e9f2a",
     "tools/lrt_screen_summary.py": "25abc3308b7d4b5209fa60af980d2329c4fcc7151a68fe786e5397e28983c697",
     "tools/hcc_waitlist_comparisons.json": "b904eb05b04adcacacc0b5fd105b970e971753213862252f833ba17864e9e5ac",
@@ -1133,5 +1133,10 @@
     "sha256": "20917d43a9822b45ee203786e17915f638ad298419376e64c3fb08c1c5d80c2c",
     "guidelines": 13
   },
-  "prior_verification_limits": "Review covers design, population, key outcomes, relevant tables/figures and clinical limitations in 34 downloaded papers. It is not an every-statement or every-supplement audit. Nine modified Word sections rendered separately and in the full documents. All 40 comparative PPT cards rendered; all 12 clinically changed cards inspected visually. Twenty modified decks passed package/layout/import checks. All pre-comparative slide, chart, table, media and workbook parts remain byte-identical to the V18 base. Prior comparative cards were replaced in place, not duplicated. Unchanged documents and slides were not re-reviewed in full."
+  "prior_verification_limits": "Review covers design, population, key outcomes, relevant tables/figures and clinical limitations in 34 downloaded papers. It is not an every-statement or every-supplement audit. Nine modified Word sections rendered separately and in the full documents. All 40 comparative PPT cards rendered; all 12 clinically changed cards inspected visually. Twenty modified decks passed package/layout/import checks. All pre-comparative slide, chart, table, media and workbook parts remain byte-identical to the V18 base. Prior comparative cards were replaced in place, not duplicated. Unchanged documents and slides were not re-reviewed in full.",
+  "consensus_presentation": {
+    "version": "20261229-consensus1",
+    "clinical_changes": false,
+    "note": "Only the navigation script version changed in protected HTML. Clinical source data, Word and slide hashes remain unchanged."
+  }
 }

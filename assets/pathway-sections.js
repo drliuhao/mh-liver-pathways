@@ -29,10 +29,15 @@
       <td>${esc(x.why)}${x.refs.length ? `<div class="pw-refs">${x.refs.map(chip).join('')}</div>` : ''}${x.related ? `<p class="pw-related">Open question: <a href="${esc(x.related.href)}">${esc(x.related.label)}</a></p>` : ''}<small>${esc(x.locator)}</small></td></tr>`).join('')}</tbody></table></div>`;
   }
   function questions(d) {
-    const std = d.questions.standard.filter(q=>!q.resolved).map((q, n) => `<li><a href="${esc(q.href)}">${n + 1}. ${esc(q.question)}</a></li>`).join('');
+    const clinical=d.questions.standard.filter(q=>!q.resolved&&!q.id.startsWith('afp-b1-1'));
+    const afp=d.questions.standard.filter(q=>!q.resolved&&q.id.startsWith('afp-b1-1'));
+    const std = clinical.map((q, n) => `<li><a href="${esc(q.href)}">${n + 1}. ${esc(q.question)}</a></li>`).join('');
     const hr = d.questions.highrisk.map(q => `<li><a href="${esc(q.href)}"><b>${esc(q.id)}</b>${esc(q.title)}</a><small>${esc(q.status)}</small></li>`).join('');
-    return `<p class="pw-sub">Standard pathway · each opens in the meeting record</p>${std ? `<ol class="pw-list">${std}</ol>` : '<p class="pw-none">None.</p>'}
-      <p class="pw-sub">High-risk pathway · each opens in the high-risk view</p>${hr ? `<ul class="pw-list">${hr}</ul>` : '<p class="pw-none">None.</p>'}`;
+    const approvals=(d.approvals||[]).map(q=>`<li><a href="#high-risk-${esc(q.id.toLowerCase())}"><b>${esc(q.id)}</b>${esc(q.title)}</a></li>`).join('');
+    return `<p class="pw-sub">Standard transplant pathway</p><ol class="pw-list">${std}</ol>
+      ${afp.length?'<p class="pw-sub">AFP response and transplant review</p><ul class="pw-list">'+afp.map(q=>'<li><a href="'+esc(q.href)+'">'+esc(q.question)+'</a></li>').join('')+'</ul>':''}
+      <p class="pw-sub pw-consensus-risk">High-risk transplant protocols</p><ul class="pw-list pw-consensus-risk">${hr}</ul>
+      ${approvals?'<p class="pw-sub pw-consensus-risk">Shared protocol approvals</p><ul class="pw-list pw-consensus-risk">'+approvals+'</ul>':''}`;
   }
   function team(d) {
     const owners = `<p class="pw-sub">Who owns each decision</p><div class="pw-tablewrap"><table class="pw-table"><thead><tr><th style="width:30%">Decision</th><th style="width:32%">Owner</th><th>When</th></tr></thead><tbody>${d.owners.map(o =>
@@ -64,7 +69,7 @@
     const box = document.createElement('div'); box.id = 'pathway-closing'; box.className = 'pw-closing';
     box.innerHTML =
       section('pw-limited', 'Practice choices with limited evidence', 'These practice choices in the pathway rest mainly on clinical reasoning, expert opinion or non-comparative data. Discuss the uncertainty and track outcomes prospectively.', limited(d)) +
-      section('pw-questions', 'Questions for consensus', 'Every decision this pathway still needs the programme to make. Each opens where it is set out once, with source positions, the proposed approach and the decision record<span data-doc-note>; the same questions are in the Word files under <b>Documents</b> (top right)</span>.', questions(d)) +
+      section('pw-questions', 'Questions for consensus', 'Review the proposed position and its supporting evidence<span data-doc-note>; the same questions are in the Word files under <b>Documents</b> (top right)</span>.', questions(d)) +
       section('pw-team', 'Team responsibilities and quality monitoring', 'Decision owners, the team and the quality measures written in the protocols. They need local approval and rest on operational consensus, not comparative treatment trials.', team(d)) +
       section('pw-evidence', 'Evidence library', `Every source behind the pathway — policy, review guidance, clinical recommendations and studies — each with a one-line summary, a link into the TMC library resolver and what it can and cannot show (${d.sources.length} sources).`, evidence(d));
     box.querySelectorAll('.pw-toggle').forEach(btn => btn.addEventListener('click', () => {
@@ -91,7 +96,7 @@
     const main = document.querySelector('#app main.wrap');
     const current = document.getElementById('pathway-closing');
     if (!main || !VIEWS.has(document.body.dataset.pathwayView || 'pathway')) { if (current) current.remove(); return; }
-    if (!(current && main.contains(current))) { if (current) current.remove(); main.append(build(data)); }
+    if (!(current && main.contains(current))) { if (current) current.remove(); main.append(build(data)); document.dispatchEvent(new Event('pathway-questions-ready')); }
     if (pending) { const id = pending; pending = null; open(id); }
   };
   /* Open one closing section and bring it into view: the tab and right-column link "Evidence library" and #evidence. */
@@ -109,9 +114,10 @@
   }
   fetch(new URL('transplant/assets/pathway-sections.json?v=20261228-hcc-rupture1', root)).then(r => r.ok ? r.json() : null).then(j => {
     data = j && j.pathways[slug];
+    if(data)data.approvals=[{"id": "ALLOC-B1", "title": "Separate clinical, allocation, donor and study approval"}, {"id": "ALLOC-B2", "title": "Assess expected recipient benefit and organ use"}, {"id": "ALLOC-B3", "title": "Protect the living donor"}, {"id": "ALLOC-B4", "title": "Monitor all patients considered for the study"}];
     if (!data) return;
     const app = document.getElementById('app');
-    const start = () => { if (location.hash === '#evidence') pending = pending || 'pw-evidence'; place(); if (app) new MutationObserver(place).observe(app, {childList: true}); new MutationObserver(place).observe(document.body, {attributes: true, attributeFilter: ['data-pathway-view']}); };
+    const start = () => { if(location.hash==='#pw-questions') pending='pw-questions'; if (location.hash === '#evidence') pending = pending || 'pw-evidence'; place(); if (app) new MutationObserver(place).observe(app, {childList: true}); new MutationObserver(place).observe(document.body, {attributes: true, attributeFilter: ['data-pathway-view']}); };
     document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start, {once: true}) : start();
   }).catch(() => {});
 })();
