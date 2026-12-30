@@ -131,6 +131,7 @@ function renderCard(data,q,review=false){
  })[q.id]||(/No transplant for/.test(q.status||'')?'No transplant for presumed microscopic disease':'Proposal awaiting approval');
  const status=q.specialty?'Awaiting sign-off':q.resolved?q.status||'Reviewed':/PDAC/.test(q.status||'')?'No pancreatic cancer transplant pathway':risk?riskBadge:/^(OPEN|Discussion required|Proposed)/i.test(q.status||'')?'Awaiting agreement':q.status||'Awaiting review';
  const difference=q.divergence&&!/^No source positions/i.test(q.divergence)?row('Where sources differ',q.divergence):'';
+ if(!review)return layeredCard(q,{ref,loc,list,where,kind,status,risk,header,difference,basis,process,reading,blank});
  return '<article class="cq-card'+(risk?' cq-risk':'')+'" id="'+esc(recordAnchor(q))+'" data-question="'+esc(q.id)+'"><div class="cq-top"><span class="cq-id">'+esc(displayId(q))+'</span><span class="cq-kind">'+esc(kind)+'</span><span class="cq-status">'+esc(status)+'</span></div>'+
  '<h3>'+esc(q.question)+'</h3>'+(q.context?'<p class="cq-context">'+esc(q.context)+'</p>':'')+
  (where?'<p class="cq-where">Related decisions · '+where+'</p>':'')+
@@ -142,7 +143,79 @@ function renderCard(data,q,review=false){
  (!review&&!q.resolved?'<p class="cq-decision">Group decision pending</p>':'')+'</article>';
 }
 
-if(typeof module==='object' && module.exports)module.exports={groups,renderCard,idOf,recordAnchor};
+// Tables keep the population, endpoint and limitations together. At phone widths
+// CSS repeats the column headings within the corresponding source row.
+function sourceTable(headings,items){
+ if(!items.length)return '';
+ return '<div class="cq-table"><table><thead><tr>'+headings.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+
+ items.map(cells=>'<tr>'+cells.map((v,i)=>'<td data-field="'+esc(headings[i])+'">'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function fold(label,content,count,cls=''){
+ if(!content)return '';
+ return '<details class="cq-fold '+cls+'"><summary>'+esc(label)+(count?'<span>'+count+'</span>':'')+'</summary>'+content+'</details>';
+}
+function layeredCard(q,v){
+ const {ref,loc,list,where,kind,status,risk,header,difference,basis,process,reading,blank}=v;
+ const pos=q.positions||[], studies=q.studies||[], tx=!!q.set&&q.set!=='roadmap',specialty=!!q.specialty;
+ const target=(tx?'pw-':'')+recordAnchor(q);
+ const positions=sourceTable(['Source','Position','Where stated'],pos.map(x=>[
+  '<b>'+ref(x.source,x.key)+(x.additional||[]).map(a=>' · '+ref(a.source,a.key)).join('')+'</b>'+loc(x.kind),
+  esc(x.says),loc(x.locator)]));
+ const reports=sourceTable(['Study','Population and selection','Results and limitations'],studies.map(x=>[
+  '<b>'+ref(x.source,x.key)+'</b>'+loc(x.read),esc(x.population),esc(x.results)+(x.limits?loc('Limitations · '+x.limits):'')+loc(x.locator)]));
+ const other=reading?'<div class="cq-fact"><b>Related evidence</b><ul>'+reading+'</ul></div>':'';
+ const evidence=fold('Guidelines, trials and other evidence',positions+reports+other,pos.length+studies.length+(q.further_reading||[]).length,'cq-evidence');
+ const note=q.local_basis?'<p class="cq-none">'+esc(q.local_basis)+'</p>':blank&&!q.resolved?'<p class="cq-none">'+(/governance|operational|implementation/.test(kind)?'Local program decision.':'This proposal requires a local decision.')+'</p>':'';
+ const reasoning=fold(process?'Rationale and responsibilities':'Rationale and uncertainty',basis+process,null,'cq-reasons');
+ const proposal='<div class="cq-proposal"><b>'+header+'</b><p>'+esc(q.proposal||'The team has yet to propose a position.')+'</p>'+list(q.rules)+loc(q.proposal_locator)+'</div>';
+ const related=where?'<p class="cq-where">Related decisions · '+where+'</p>':'';
+ const context=q.context?'<p class="cq-context">'+esc(q.context)+'</p>':'';
+ const pending=q.resolved?'':'<p class="cq-decision">Group decision pending</p>';
+ const attrs=' id="'+esc(target)+'" data-question="'+esc(q.id)+'"';
+ const num='<span class="cq-id">'+esc(displayId(q))+'</span>';
+ if(specialty){
+  return '<tr class="cq-signoff"'+attrs+'><td data-field="Item">'+num+loc(q.specialty)+loc(status)+'</td><td data-field="Question"><b>'+esc(q.question)+'</b>'+context+related+'</td>'+
+   '<td data-field="Position for sign-off">'+proposal+difference+note+evidence+reasoning+'</td></tr>';
+ }
+ const card='<article class="cq-card'+(risk?' cq-risk':'')+'"'+(tx?'':attrs)+'>'+
+  '<div class="cq-top">'+(tx?'':num)+'<span class="cq-kind">'+esc(kind)+'</span>'+(tx&&risk?'':'<span class="cq-status">'+esc(status)+'</span>')+'</div>'+
+  (tx&&(!risk||!q.title||q.title===q.question)?'':'<h3>'+esc(q.question)+'</h3>')+context+related+evidence+note+difference+proposal+reasoning+pending+'</article>';
+ if(!tx)return card;
+ const href=/^[a-z0-9/-]+\/#[-\w.]+$/i.test(q.web||'')?'#'+q.web.split('#')[1]:'';
+ const name=esc(risk&&q.title?q.title:q.question);
+ const label='<b>'+num+'</b> <span>'+name+'</span>';
+ const link=href?'<a href="'+esc(href)+'">'+label+'</a>':label;
+ return '<li'+attrs+'>'+link+(risk?loc(status):'')+
+  '<details class="cq-position"><summary>Position and evidence</summary>'+card+'</details></li>';
+}
+function layeredCollection(data,transplant){
+ const all=groups(data);
+ const filter=section=>all.filter(g=>g.section===section);
+ const rows=section=>filter(section).flatMap(g=>g.rows);
+ const jump=(arr,prefix='')=>arr.map(q=>'<a href="#'+prefix+esc(recordAnchor(q))+'" title="'+esc(q.question)+'" aria-label="'+esc(displayId(q)+' · '+q.question)+'">'+esc(displayId(q))+'</a>').join('');
+ const card=q=>renderCard(data,q);
+ const fixed=rows('resolved').filter(q=>transplant?q.set!=='roadmap':q.set==='roadmap');
+ const extra=fold('Guidance and completed corrections',fixed.length?(transplant?'<ul class="pw-list">'+fixed.map(card).join('')+'</ul>':fixed.map(card).join('')):'',fixed.length,'cq-resolved');
+ const link=(page,anchor,text)=>'<a class="cq-related" href="'+esc((transplant?'../../':'../')+page+'#'+anchor)+'">'+esc(text)+'</a>';
+ if(transplant){
+  const back=data.sets.roadmap?link(data.sets.roadmap.page,'questions','Roadmap questions'):'';
+  return '<div id="pw-questions-all">'+back+all.filter(g=>['standard','highrisk','shared'].includes(g.section)).map(g=>{
+    const cls=g.section==='standard'?'':' pw-consensus-risk';
+    return '<h4 class="pw-sub'+cls+'">'+esc(g.name)+'</h4><ul class="pw-list'+cls+'">'+g.rows.map(card).join('')+'</ul>';
+   }).join('')+extra+'</div>';
+ }
+ const main=rows('roadmap'),signoffs=rows('ratify');
+ const range=items=>items.length?' '+displayId(items[0])+(items.length>1?'–'+displayId(items[items.length-1]):''):'';
+ const other=data.sets.standard?link(data.sets.standard.page,'pw-questions','Transplant questions'+range([...rows('standard'),...rows('highrisk'),...rows('shared')])):'';
+ const specialty=signoffs.length?'<a href="#cq-signoffs">Specialty sign-off'+range(signoffs)+'</a>':'';
+ const index='<nav class="cq-index" id="questions-all" aria-label="Questions for consensus">'+jump(main)+other+specialty+'</nav>';
+ const table=signoffs.length?'<details class="cq-fold cq-ratify" id="cq-signoffs"><summary>Specialty sign-off <span>'+signoffs.length+'</span></summary>'+
+   '<div class="cq-table"><table><thead><tr><th scope="col">Item</th><th scope="col">Question</th><th scope="col">Position for sign-off</th></tr></thead><tbody>'+signoffs.map(card).join('')+'</tbody></table></div></details>':'';
+ const note=(data.not_applicable||[]).map(n=>'<p class="cq-na"><b>Previously treated extrahepatic disease.</b> '+esc(n.text)+'</p>').join('');
+ return index+filter('roadmap').map(g=>'<h4 class="cq-group-heading">'+esc(g.name)+'</h4>'+g.rows.map(card).join('')).join('')+extra+table+note;
+}
+
+if(typeof module==='object' && module.exports)module.exports={groups,renderCard,idOf,recordAnchor,layeredCollection};
 /* Standardized documents (29 October 2026, Analyst B): a Documents menu in the top-right corner of every tumor page,
    and the roadmaps' "Questions for consensus" section. Presentation only: nothing is stored, nothing changes a
    recommendation, and every word shown comes from documents/<tumor>/questions.json, which is built from the roadmap,
@@ -207,50 +280,53 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
   /* ---------- roadmap: Questions for consensus ---------- */
   // One full record at a time. The index is a list, not a second set of disclosures.
   function bindReader(body,data){
-    const idx=transplant?'pw-questions':'questions', all=idx+'-all';
-    const every=groups(data);
-    const grouped=every.map(g=>({...g,rows:g.rows.filter(q=>g.section==='resolved'?(transplant?q.set!=='roadmap':q.set==='roadmap'):transplant?!['roadmap','ratify'].includes(g.section):['roadmap','ratify'].includes(g.section))})).filter(g=>g.rows.length);
-    const entries=grouped.flatMap(g=>g.rows.map(q=>({q,g,id:(transplant?'pw-':'')+recordAnchor(q)})));
-    if(!entries.length)return;
-    const section=body.closest('section');
-    const allEntries=every.flatMap(g=>g.rows);
-    const urlFor=q=>{
-      const here=entries.find(e=>e.q===q);
-      if(here)return '#'+here.id;
-      const dest=transplant?data.sets.roadmap.page:data.sets.standard.page;
-      return new URL(dest+'#'+(transplant?'':'pw-')+recordAnchor(q),root).href;
+    const idx=transplant?'pw-questions':'questions';
+    const section=body.closest('section'),toggle=section.querySelector(transplant?'.pw-toggle':'.xpand');
+    const open=on=>{
+      body.hidden=!on;
+      if(toggle){toggle.textContent=on?'Hide':'Show';toggle.setAttribute('aria-expanded',String(on))}
     };
-    const links=every.map(g=>'<section class="cq-unit'+(['highrisk','shared'].includes(g.section)?' cq-risk':'')+'"><h4>'+esc(g.name)+'</h4>'+g.rows.map(q=>'<a href="'+esc(urlFor(q))+'"><small>'+esc(displayId(q))+'</small>'+esc(q.title||q.question)+'</a>').join('')+'</section>').join('');
-    const note=transplant?'':(data.not_applicable||[]).map(n=>'<p class="cq-na"><b>Previously treated extrahepatic disease.</b> '+esc(n.text)+'</p>').join('');
-    body.hidden=false;
-    const toggle=section.querySelector('.pw-toggle');
-    if(toggle){toggle.setAttribute('aria-expanded','true');toggle.textContent='Hide'}
-    let last=0;
-    function paint(scroll){
-      const hash=location.hash.slice(1),at=entries.findIndex(e=>e.id===hash);
-      const isIndex=hash===all;
-      const i=at<0?0:at;
-      if(body.dataset.focused!==(isIndex?all:entries[i].id)){
-       body.dataset.focused=isIndex?all:entries[i].id;
-       if(isIndex){
-        body.innerHTML='<div class="cq-pager"><a href="#'+esc(entries[last].id)+'">Back to question '+entries[last].q.number+'</a></div><nav class="cq-groups" aria-label="All questions">'+links+'</nav>'+note;
-       }else{
-        last=i;
-        const {q,g}=entries[i], other=transplant&&q.web&&/^[a-z0-9/-]+\/#[-\w.]+$/i.test(q.web)?'<a href="#'+esc(q.web.split('#')[1])+'">Discussion record</a>':'';
-        const neighbor=(n,label)=>allEntries[n]?'<a href="'+esc(urlFor(allEntries[n]))+'">'+label+'</a>':'<span aria-disabled="true">'+label+'</span>';
-        const pager='<div class="cq-pager">'+neighbor(q.number-2,'Previous')+'<a href="#'+all+'">All questions</a>'+neighbor(q.number,'Next')+'</div>';
-        body.innerHTML='<div class="cq-steps">'+pager+'<div class="cq-loc"><b>'+q.number+' of '+q.total+'</b> · '+esc(g.name)+' '+other+'</div></div>'+renderCard(data,q)+pager;
-        if(transplant)body.querySelector('.cq-card').id=entries[i].id;
-       }
+    if(!transplant)toggle.addEventListener('click',()=>open(body.hidden));
+    body.innerHTML=layeredCollection(data,transplant);
+    // Clinical panels and web fonts finish laying out after the first anchor scroll.
+    // Stop following the target as soon as the reader interacts with the page.
+    let stop=()=>{};
+    function align(target,hash){
+      const ctl=new AbortController(), options={passive:true,signal:ctl.signal};
+      let frame=0,watch;
+      const cancel=()=>{ctl.abort();watch?.disconnect();cancelAnimationFrame(frame)};
+      stop=cancel;
+      const adjust=()=>{
+        if(ctl.signal.aborted||frame)return;
+        frame=requestAnimationFrame(()=>{
+          frame=0;
+          if(!target.isConnected||hash!==location.hash){cancel();return}
+          const gap=parseFloat(getComputedStyle(target).scrollMarginTop)||0;
+          if(Math.abs(target.getBoundingClientRect().top-gap)>2)target.scrollIntoView({block:'start',behavior:'instant'});
+        });
+      };
+      for(const event of ['pointerdown','wheel','touchstart','keydown','pagehide','hashchange'])window.addEventListener(event,cancel,options);
+      if('ResizeObserver' in window){watch=new ResizeObserver(adjust);watch.observe(document.body)}
+      if(document.readyState!=='complete')window.addEventListener('load',adjust,options);
+      document.fonts?.ready.then(adjust);
+      adjust();setTimeout(cancel,2200);
+    }
+    function paint(){
+      stop();
+      const hash=location.hash;let id;try{id=decodeURIComponent(hash.slice(1))}catch{return}
+      const isIndex=id===idx||id===idx+'-all';
+      const target=isIndex?section:document.getElementById(id);
+      if(!isIndex&&(!target||!body.contains(target)))return;
+      open(true);
+      if(!isIndex){
+        for(let p=target;p&&p!==body;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+        if(transplant){const item=target.querySelector('.cq-position');if(item)item.open=true}
+        else if(target.matches('article.cq-card'))target.querySelectorAll('details.cq-fold').forEach(d=>{d.open=true});
       }
-      if(scroll&&(isIndex||at>=0||hash===idx)){
-        body.hidden=false;
-        if(toggle){toggle.setAttribute('aria-expanded','true');toggle.textContent='Hide'}
-        requestAnimationFrame(()=>{if(section.isConnected)section.scrollIntoView({block:'start',behavior:'instant'})});
-      }
+      align(target,hash);
     }
     body.cqPaint=paint;
-    paint(true);
+    paint();
   }
   let txData;
   function attachTx(){
@@ -266,7 +342,6 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
    if(body?.cqPaint)body.cqPaint(true);
   });
   function questions(t) {
-    const slug = path[0];
     const ops = document.getElementById('ops'), evidence = document.getElementById('evidence');
     const anchor = ops || evidence;
     if (!anchor || document.getElementById('questions')) return;
@@ -274,7 +349,7 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
       const set = data && data.sets.roadmap;
       if (!set) return;
       const sec = make('section', 'consensus-questions'); sec.id = 'questions'; sec.dataset.hierarchyRole = 'background';
-      sec.innerHTML='<div class="sechead"><h3 class="ch-background-title">Questions for consensus</h3></div><div class="cq-body"></div>';
+      sec.innerHTML='<div class="sechead"><h3 class="ch-background-title">Questions for consensus</h3><button class="xpand" type="button" aria-expanded="false" aria-controls="roadmap-question-list">Show</button></div><div class="cq-body" id="roadmap-question-list" hidden></div>';
       anchor.before(sec);
       bindReader(sec.querySelector('.cq-body'),data);
       const nav = document.querySelector('header.top nav.sec');

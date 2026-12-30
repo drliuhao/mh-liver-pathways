@@ -41,53 +41,79 @@
 .cq-decision{color:var(--muted,#526874)}
 @media(max-width:700px){.cq-card{padding:14px 12px}.cq-status{margin-left:0}.cq-table table{font-size:12.5px}}
 
-/* Consensus is organized by subject. Codes remain stable, including historic deep links. */
-.cq-groups{display:grid;gap:10px;margin:18px 0 24px}
-.cq-groups details{background:#fff;border:1px solid #ccdde2;border-radius:9px;overflow:hidden}
-.cq-groups summary{cursor:pointer;font-weight:650;font-size:1rem;padding:12px 15px;color:#184a56;background:#eef6f6}
-.cq-groups summary small{margin-left:10px;font-weight:500;color:#485f68}
-.cq-groups a{display:flex;align-items:baseline;gap:12px;text-decoration:none!important;border-top:1px solid #e2ebed;padding:10px 15px;font-size:1rem;color:#174b58!important;line-height:1.4}
-.cq-groups a:hover{background:#f3f8fa}.cq-groups a small{min-width:82px;font-size:.875rem;color:#456573}
-.cq-group-heading{font-size:1.15rem;margin:24px 0 12px;color:#204a57}
-.cq-card{color:#193644;overflow-wrap:anywhere;border-radius:9px;border-left-color:#267478}
-.cq-card .cq-top,.cq-card .cq-where,.cq-card small,.cq-card .cq-decision,.cq-card .cq-none{font-size:.89rem;line-height:1.45}
-.cq-card h3{font-size:1.15rem;font-weight:665;line-height:1.38;letter-spacing:-.01em}
-.cq-card p,.cq-card li,.cq-card .cq-fact,.cq-card .cq-fold>summary{font-size:1rem;line-height:1.5}
-.cq-card .cq-proposal{border-left-color:#23756c;background:#eef7f5;padding:12px 15px;border-radius:0 7px 7px 0}
-.cq-card .cq-proposal>b{color:#155c55;font-size:.85rem}
-.cq-card .cq-where a,.cq-source a{color:#075d70!important;text-decoration:underline;text-underline-offset:3px}
-.cq-card .cq-where a{display:inline}.cq-card .cq-fold>summary{color:#125c63;padding:7px 0}
-.cq-card .cq-fold>summary span{font-size:.88rem}.cq-source{padding:12px 0}
-.cq-source+.cq-source{border-top:1px solid #d9e6ea}.cq-source small{display:block;color:#48646d;margin:4px 0}
-.cq-fact{margin:9px 0;white-space:pre-line}.cq-fact>b{display:block;color:#294f5b;font-size:.91rem}
-.cq-card.cq-risk,.cq-risk .cq-proposal{border-left-color:#ca600f}
-.cq-risk .cq-proposal,.cq-risk .cq-kind{background:#fff1e4}
-.cq-card.cq-risk h3,.cq-risk .cq-kind,.cq-risk .cq-proposal>b,.pw-consensus-risk,.pw-consensus-risk a,.pw-consensus-risk b{color:#974008!important}
-.cq-back{display:inline-block;font-size:.92rem;color:#175866!important;margin:0 0 14px}
-.cq-card .cq-context{margin:8px 0}.cq-card ul{padding-left:21px}
-@media(max-width:600px){.cq-groups a{display:block}.cq-groups a small{display:block;margin-bottom:3px}.cq-card h3{font-size:1.08rem}.cq-card .cq-status{margin-left:0}}
-.cq-block{border-top:1px solid #d8e4e7;margin-top:19px;padding-top:15px}
-.cq-card .cq-block h4,.cq-unit h4{font-size:1.02rem;line-height:1.38;letter-spacing:normal;text-transform:none;color:#17585e;margin:0;font-weight:700}
-.cq-card .cq-block h4 span{margin-left:7px;font-size:.87rem;color:#496275;font-weight:500}
-.cq-unit{border:1px solid #ccdde2;border-radius:8px;background:#fff;overflow:hidden}
-.cq-unit h4{background:#eef6f6;padding:10px 14px}
-.cq-unit.cq-risk h4{background:#fff1e4;color:#974008}
-.cq-unit a.cq-current{font-weight:bold}
-.cq-pager{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0 9px}
-.cq-pager>a,.cq-pager>span{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;min-height:38px;border-radius:7px;font-weight:650;font-size:.94rem;line-height:1.2}
-.cq-pager>a{background:#eef7f6;color:#095f62!important;text-decoration:none!important;border:1px solid #bdd9d6}
-.cq-pager>a:hover,.cq-pager>a:focus-visible{background:#d5eeeb}
-.cq-pager>span{color:#6a7883}
-.cq-loc{font-size:.93rem;margin:4px 0 11px;color:#395a65;line-height:1.5}
-.cq-loc a{display:inline-block;color:#10636b!important;margin-left:.4rem;text-decoration:underline}
-.cq-card .cq-block .cq-source p{margin:5px 0}
-#questions,#pw-questions{scroll-margin-top:var(--cq-offset,160px)}
-.cq-card .cq-block .cq-source{display:block}
-@media(max-width:600px){.cq-pager>a,.cq-pager>span{font-size:.86rem;padding:6px;min-height:40px}.cq-pager{gap:3px}.cq-card .cq-block h4{font-size:1rem}}
-/* Keep the focused question above the fold when following a question link. */
-#questions,#pw-questions{scroll-margin-top:16px}
-#pw-questions:has(.cq-steps) .pw-head :is(p,button),#pw-questions:has(.cq-groups) .pw-head :is(p,button){display:none}
-#questions .cq-body,#pw-questions-body{max-width:980px;margin-inline:auto}
-#questions .cq-card h3,#pw-questions .cq-card h3{max-width:none;font-family:inherit}
-.cq-block .cq-fact:first-of-type>b:first-child{margin-top:0}
-.cq-steps .cq-pager{padding-top:9px}
+/* Compact consensus cards and source tables. Clinical draft text and IDs come from the current question set. */
+#questions,#pw-questions,.cq-index,.cq-ratify,.cq-signoff,.pw-list [data-question],.cq-card{scroll-margin-top:calc(var(--portal-height,60px) + 24px)}
+#questions .cq-index a,#pw-questions .cq-related{font-size:13px;line-height:1.35;padding:6px 10px;display:inline-flex;align-items:center;min-height:32px}
+#questions .cq-index a:hover,#questions .cq-index a:focus-visible,#pw-questions .cq-related:hover{background:#edf4f8}
+#questions .cq-index a:has(+.cq-related){margin-right:6px}
+#questions .cq-group-heading,#pw-questions .pw-sub{font-size:15px;font-weight:670;line-height:1.36;letter-spacing:.005em;text-transform:none;color:#355365;margin:20px 0 9px}
+#questions .cq-card,#pw-questions .cq-card{overflow-wrap:anywhere;text-align:left}
+#questions .cq-card h3,#pw-questions .cq-card h3{font:680 17px/1.36 var(--sans,'Source Sans 3',system-ui,sans-serif);letter-spacing:normal;margin:8px 0;color:var(--ink,#172b3c)}
+.cq-card .cq-top{font-size:12.5px}
+.cq-card .cq-context,.cq-fact{font-size:14px;line-height:1.5;margin:9px 0;white-space:pre-line}
+.cq-fact>b{margin-right:.4em;color:#314b5d}
+.cq-card .cq-proposal p,.cq-card .cq-proposal li,.cq-card .cq-fold>summary,.cq-card .cq-where{font-size:14px;line-height:1.48}
+.cq-card .cq-proposal small,.cq-table td small{font-size:12.5px;line-height:1.4;display:block;color:#526271}
+.cq-table table{table-layout:fixed;line-height:1.5}
+.cq-table th,.cq-table td{overflow-wrap:anywhere;white-space:pre-line}
+.cq-table th{font-size:12px;background:#f3f6f9}
+.cq-table th:first-child{width:23%}
+.cq-table th:nth-child(2){width:40%}
+.cq-card .cq-fold>summary,.cq-position>summary,.cq-ratify summary,.cq-resolved>summary{font-weight:650;cursor:pointer;color:#1b5574;line-height:1.5;padding:5px 0}
+.cq-table td a,.cq-where a,#pw-questions .cq-card a{color:#164f76!important;text-decoration:underline;text-underline-offset:2px}
+.cq-ratify .cq-signoff>td:first-child{width:18%}
+.cq-signoff .cq-proposal{padding:0;background:none;border:0;margin:0}
+.cq-signoff .cq-proposal>b{display:none}
+.cq-signoff .cq-table>table,.cq-signoff .cq-table>table>tbody,.cq-signoff .cq-table>table>tbody>tr,.cq-signoff .cq-table td{display:block}
+.cq-signoff .cq-table>table>thead{display:none}
+.cq-signoff .cq-table td{border:0;padding:3px 0}
+.cq-signoff .cq-table tr+tr{border-top:1px solid #dce4e9;padding-top:6px}
+#pw-questions .pw-list>li{padding:12px 14px;font-size:14px}
+#pw-questions .cq-position>summary{font-size:13px;padding:5px 0 0}
+#pw-questions .cq-position[open]>summary{margin-bottom:10px}
+#pw-questions .cq-card{margin-bottom:6px}
+#pw-questions .cq-card li{border:0;padding:0;list-style:disc}
+#pw-questions .cq-related{border:1px solid #cfdae4;border-radius:5px;font-weight:600}
+#pw-questions .pw-consensus-risk:is(h4),#pw-questions .pw-consensus-risk>li>:is(a,b,small),#pw-questions .pw-consensus-risk>li>b span,#pw-questions .cq-risk :is(h3,.cq-id,.cq-status,.cq-kind,.cq-proposal>b){color:#964007!important}
+#pw-questions .cq-risk,#pw-questions .cq-risk .cq-proposal{border-left-color:#c95d0e}
+#pw-questions .cq-risk .cq-proposal,#pw-questions .cq-risk .cq-kind{background:#fff3e7}
+#pw-questions .pw-consensus-risk{border-color:#ecc39f}
+#questions .cq-index a:focus-visible,.cq-fold>summary:focus-visible,.cq-position>summary:focus-visible{outline:2px solid #215b9c;outline-offset:2px}
+@media(max-width:740px){
+ .cq-table table,.cq-table tbody,.cq-table tr,.cq-table td{display:block;width:auto}
+ .cq-table thead{display:none}
+ .cq-table td,.cq-ratify .cq-signoff>td:first-child{width:auto;padding:4px 0;border:none}
+ .cq-table td:not(:empty)::before{content:attr(data-field);display:block;font-size:12px;font-weight:670;color:#486175}
+ .cq-table tr{border-top:1px solid #d1dde5;padding:7px 0}
+ .cq-index a,.cq-fold>summary,.cq-position>summary{min-height:38px}
+ .cq-card .cq-status{margin-left:0}
+ #pw-questions .pw-list>li{padding:11px}
+ #pw-questions .cq-card{padding:12px}
+}
+/* The general treatment tables need a wide page. Each consensus table can reflow. */
+:is(#questions,#pw-questions) .cq-table table{min-width:0!important;width:100%;max-width:100%}
+:is(#questions,#pw-questions) .cq-fact>b{display:block;margin:0 0 3px}
+:is(#questions,#pw-questions) .cq-card .cq-table td{font-size:14px;line-height:1.5}
+:is(#questions,#pw-questions) .cq-card .cq-table td b{color:#243e53}
+:is(#questions,#pw-questions) .cq-table td:empty{padding-block:0}
+#pw-questions .cq-card .cq-top:empty{display:none}
+#pw-questions .pw-list>li>a{text-decoration:underline;text-decoration-color:#b8c6ce;text-underline-offset:3px}
+#pw-questions .cq-position .cq-card>.cq-top{margin-bottom:8px}
+#questions .cq-card .cq-proposal p,#pw-questions .cq-card .cq-proposal p{margin-block:5px}
+#questions .cq-signoff .cq-table td:not(:empty)::before{content:attr(data-field);display:block;font-size:12px;font-weight:670;color:#486175}
+@media(max-width:740px){
+ :is(#questions,#pw-questions) .cq-table :is(table,tbody,tr,td){box-sizing:border-box;width:100%!important;min-width:0!important;max-width:100%!important}
+ :is(#questions,#pw-questions) .cq-table td{white-space:normal;text-align:left}
+ :is(#questions,#pw-questions) .cq-card :is(p,li,.cq-fact){font-size:15px}
+ :is(#questions,#pw-questions) .cq-card .cq-proposal small{font-size:13px}
+ #questions .cq-index a{min-height:36px;justify-content:center;font-size:14px}
+ #pw-questions .cq-position>summary{padding:9px 0}
+ #pw-questions .cq-position[open]>summary{margin-bottom:3px}
+}
+#pw-questions .pw-list>li[data-question]>a{display:grid;grid-template-columns:max-content 1fr;gap:3px;align-items:baseline;text-decoration:none;line-height:1.48}
+#pw-questions .pw-list>li[data-question]>a>span{text-decoration:underline;text-decoration-color:#b8c6ce;text-underline-offset:3px}
+#pw-questions .pw-consensus-risk>li[data-question]>a :is(b,.cq-id){color:#964007}
+@media(max-width:740px){
+ #pw-questions .pw-list>li[data-question]>a{padding:7px 0;min-height:40px;font-size:15px}
+ #pw-questions .pw-list>li[data-question]{padding-block:7px}
+}
