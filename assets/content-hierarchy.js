@@ -101,8 +101,8 @@
    nav.dataset.hierarchyRole='page-navigation';
    const links=[...nav.querySelectorAll(':scope>a')],clinical=links.find(a=>a.getAttribute('href')==='#tree');
    if(clinical){clinical.textContent='Clinical decisions';
-    const menu=make('details','ch-page-resources'),summary=make('summary','','References & documents'),items=make('div','ch-page-resources-list');menu.append(summary,items);
-    for(const link of links){if(link===clinical)continue;const href=link.getAttribute('href');if(href==='#stage'||href==='../'){link.remove();continue;}items.append(link);}
+    const menu=make('details','ch-page-resources'),summary=make('summary','','Treatment and evidence'),items=make('div','ch-page-resources-list');menu.append(summary,items);
+    for(const link of links){if(link===clinical)continue;const href=link.getAttribute('href');if(href==='#stage'||href==='../'||(href==='../lrt/'&&document.querySelector('.portal-sections .portal-aux'))){link.remove();continue;}items.append(link);}
     nav.append(menu);
     menu.addEventListener('click',ev=>{if(ev.target.closest('a'))menu.open=false;});
     document.addEventListener('click',ev=>{if(!menu.contains(ev.target))menu.open=false;});

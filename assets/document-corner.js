@@ -184,31 +184,138 @@ function layeredCard(q,v){
  const href=/^[a-z0-9/-]+\/#[-\w.]+$/i.test(q.web||'')?'#'+q.web.split('#')[1]:'';
  const name=esc(risk&&q.title?q.title:q.question);
  const label='<b>'+num+'</b> <span>'+name+'</span>';
- const link=href?'<a href="'+esc(href)+'">'+label+'</a>':label;
- return '<li'+attrs+'>'+link+(risk?loc(status):'')+
-  '<details class="cq-position"><summary>Position and evidence</summary>'+card+'</details></li>';
+ const record=href?'<a class="qn-record" href="'+esc(href)+'">'+(risk?'View the protocol review':'View the discussion record')+' →</a>':'';
+ return '<li'+attrs+'><div class="qn-title">'+label+'</div>'+(risk?loc(status):'')+
+  '<details class="cq-position"><summary>Position and evidence</summary>'+card+record+'</details></li>';
+}
+// One directory per disease. Each record keeps its original ID and document.
+function directory(data,tx){
+ const list=groups(data), records=[], panes=new Map();
+ for(const g of list){
+  const scope=g.section==='ratify'?'Specialty sign-off':g.section==='resolved'?'Reviewed':g.section==='roadmap'?'Roadmap':'Transplant';
+  const name=g.name.replace('Specialty sign-off · ','');
+  const rows=g.rows.map(q=>{
+   const other=!!q.set&&q.set!=='roadmap';
+   const page=other?data.sets.standard.page:data.sets.roadmap.page;
+   const href=(tx===other?'':(tx?'../../':'../')+page)+'#'+(other?'pw-':'')+recordAnchor(q);
+   const key=displayId(q),label=q.question||q.title,summary=[key,label,q.title,name,scope,q.id,q.specialty].join(' ').toLowerCase();
+   const entry={q,href,key,label,scope,name,summary,high:g.section==='highrisk'||g.section==='shared'};
+   records.push(entry);return entry;
+  });
+  if(!panes.has(scope))panes.set(scope,[]);
+  panes.get(scope).push({name,rows});
+ }
+ return {panes,records};
+}
+function finder(data,tx){
+ const {panes,records}=directory(data,tx);
+ const topics=[...panes.entries()].map(([scope,gs])=>{
+   const links=gs.map(({rows,name})=>{
+     const first=rows[0],last=rows[rows.length-1],range=first.key+(rows.length>1?'–'+last.key:'');
+     return '<a class="qn-topic'+(first.high?' qn-risk':'')+'" href="'+esc(first.href)+'"><span>'+esc(name)+'</span><small>'+esc(range)+'</small></a>';
+   }).join('');
+   return '<div class="qn-col"><div class="qn-scope">'+esc(scope)+'<span>'+gs.reduce((n,g)=>n+g.rows.length,0)+'</span></div>'+links+'</div>';
+ }).join('');
+ return '<nav class="qn" id="'+(tx?'pw-':'')+'questions-all" aria-label="Find a consensus question"><div class="qn-find"><label><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Search by topic or Q number" aria-label="Search all '+records.length+' questions" autocomplete="off"></label><button type="button" aria-expanded="false" aria-controls="qn-list">List all '+records.length+'</button></div><div class="qn-topics" data-size="'+panes.size+'">'+topics+'</div><div id="qn-list" hidden><div role="status"></div><div class="qn-results"></div></div></nav>';
+}
+function connectFinder(body,data,tx){
+ const finder=body.querySelector('.qn'),field=finder.querySelector('input'),button=finder.querySelector('button'),list=finder.querySelector('#qn-list'),topics=finder.querySelector('.qn-topics');
+ const {records}=directory(data,tx),home=tx?'#pw-questions':'#questions';
+ // Send clinical discussion links to the matching consensus question. Meeting
+ // bookmarks and detailed high-risk reviews still open their original records.
+ if(tx){
+   const byRecord=new Map(records.filter(r=>r.q.web?.includes('/#meeting-')).map(r=>[r.q.web.split('#')[1],r]));
+   const refresh=()=>{
+     for(const a of document.querySelectorAll('a.issue-link[href^="#meeting-"]')){
+       const r=byRecord.get(a.hash.slice(1));if(!r)continue;
+       a.href=r.href;const number=a.querySelector('span'),purpose=a.querySelector('.issue-arrow');
+       if(number)number.textContent=r.key;
+       if(purpose)purpose.textContent='Position and evidence →';
+     }
+     const selected=byRecord.get(location.hash.slice(1))||records.find(r=>r.high&&r.q.web?.split('#')[1]===location.hash.slice(1));
+     if(!selected)return;
+     const id=location.hash.slice(1).replace(/^meeting-/,'');
+     const block=document.getElementById(id);
+     if(block?.matches('.issue-record,.hr-protocol')&&!block.querySelector('.qn-context')){
+       const a=document.createElement('a');a.className='qn-context';a.href=selected.href;
+       a.textContent='← '+selected.key+' · '+selected.name;
+       block.prepend(a);
+     }
+   };
+   const mount=document.getElementById('app');
+   if(mount&&!mount.qnActive){mount.qnActive=true;new MutationObserver(refresh).observe(mount,{childList:true,subtree:true});window.addEventListener('hashchange',refresh)}
+   refresh();
+ }
+ const results=list.querySelector('.qn-results');
+ function display(show){
+   topics.hidden=show;list.hidden=!show;button.textContent=show?'By topic':'List all '+records.length;
+   button.setAttribute('aria-expanded',String(show));
+   if(!show){field.value='';return}
+   const needle=field.value.trim().toLowerCase(),num=needle.match(/^q?\s*(\d+)$/);
+   const matched=records.filter(r=>num?r.q.number===+num[1]:needle.split(/\s+/).every(w=>r.summary.includes(w)));
+   list.querySelector('[role=status]').textContent=matched.length?matched.length+(matched.length===1?' question':' questions'):'No matches. Try another word or question number.';
+   results.innerHTML=matched.map(r=>'<a class="qn-result'+(r.high?' qn-risk':'')+'" href="'+esc(r.href)+'"><strong>'+r.key+'</strong><span>'+esc(r.label)+'<small>'+esc(r.scope+' · '+r.name)+'</small></span></a>').join('');
+   results.scrollTop=0;
+ }
+ button.onclick=()=>display(list.hidden);
+ field.oninput=()=>display(!!field.value.trim());
+ field.onkeydown=e=>{
+   if(e.key==='Escape'){display(false);return}
+   if(e.key==='Enter'||e.key==='ArrowDown'){e.preventDefault();const a=results.querySelector('a');if(!list.hidden&&a){if(e.key==='Enter')a.click();else a.focus()}}
+ };
+ const track=document.createElement('nav');
+ track.className='qn-track';track.hidden=true;track.setAttribute('aria-label','Question navigation');
+ finder.after(track);
+ let index=-1;
+ function update(i){
+  if(i===index)return;
+  index=i;
+  const r=records[i];track.hidden=!r;
+  if(!r)return;
+  const link=(n,dir)=>{const next=records[n];return next?'<a aria-label="'+esc(dir+' · '+next.key+' · '+next.label)+'" title="'+esc(next.label)+'" href="'+esc(next.href)+'">'+(n<i?'← ':'')+next.key+(n>i?' →':'')+'</a>':''};
+  track.innerHTML='<a href="'+home+'" class="qn-home">↑ Topics</a><span>'+esc(r.key+' · '+r.name)+'</span>'+link(i-1,'Previous')+link(i+1,'Next');
+ }
+ const targets=records.map((r,i)=>({i,el:r.href.startsWith('#')&&document.getElementById(r.href.slice(1))})).filter(o=>o.el);
+ let pending=false;
+ const measure=()=>{
+  pending=false;
+  if(!body.isConnected||body.hidden||!body.offsetHeight)return;
+  const top=parseFloat(getComputedStyle(track).top)||0;
+  const start=finder.getBoundingClientRect().bottom,limit=body.getBoundingClientRect().bottom;
+  if(start>top+2||limit<top+55){update(-1);return}
+  let chosen;
+  for(const o of targets){
+   const box=o.el.getBoundingClientRect();
+   if(box.height>0){if(!chosen||box.top<=top+84)chosen=o;if(box.top>top+84)break}
+  }
+  update(chosen?.i??-1);
+ };
+ const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(measure)}};
+ const ctl=new AbortController();
+ for(const event of ['scroll','resize','hashchange'])window.addEventListener(event,schedule,{passive:true,signal:ctl.signal});
+ const obs=new ResizeObserver(()=>{if(!body.isConnected){ctl.abort();obs.disconnect();return}schedule()});obs.observe(body);
+ body.addEventListener('click',e=>{
+  const a=e.target.closest('.qn a,.qn-track a');if(!a)return;
+  if(a.matches('.qn-home'))display(false);
+  if(a.pathname===location.pathname&&a.hash===location.hash){e.preventDefault();body.cqPaint?.()}
+ });
+ schedule();
 }
 function layeredCollection(data,transplant){
  const all=groups(data);
  const filter=section=>all.filter(g=>g.section===section);
  const rows=section=>filter(section).flatMap(g=>g.rows);
- const jump=(arr,prefix='')=>arr.map(q=>'<a href="#'+prefix+esc(recordAnchor(q))+'" title="'+esc(q.question)+'" aria-label="'+esc(displayId(q)+' · '+q.question)+'">'+esc(displayId(q))+'</a>').join('');
+ const index=finder(data,transplant);
  const card=q=>renderCard(data,q);
  const fixed=rows('resolved').filter(q=>transplant?q.set!=='roadmap':q.set==='roadmap');
  const extra=fold('Guidance and completed corrections',fixed.length?(transplant?'<ul class="pw-list">'+fixed.map(card).join('')+'</ul>':fixed.map(card).join('')):'',fixed.length,'cq-resolved');
- const link=(page,anchor,text)=>'<a class="cq-related" href="'+esc((transplant?'../../':'../')+page+'#'+anchor)+'">'+esc(text)+'</a>';
  if(transplant){
-  const back=data.sets.roadmap?link(data.sets.roadmap.page,'questions','Roadmap questions'):'';
-  return '<div id="pw-questions-all">'+back+all.filter(g=>['standard','highrisk','shared'].includes(g.section)).map(g=>{
+  return index+all.filter(g=>['standard','highrisk','shared'].includes(g.section)).map(g=>{
     const cls=g.section==='standard'?'':' pw-consensus-risk';
     return '<h4 class="pw-sub'+cls+'">'+esc(g.name)+'</h4><ul class="pw-list'+cls+'">'+g.rows.map(card).join('')+'</ul>';
-   }).join('')+extra+'</div>';
+   }) .join('')+extra;
  }
- const main=rows('roadmap'),signoffs=rows('ratify');
- const range=items=>items.length?' '+displayId(items[0])+(items.length>1?'–'+displayId(items[items.length-1]):''):'';
- const other=data.sets.standard?link(data.sets.standard.page,'pw-questions','Transplant questions'+range([...rows('standard'),...rows('highrisk'),...rows('shared')])):'';
- const specialty=signoffs.length?'<a href="#cq-signoffs">Specialty sign-off'+range(signoffs)+'</a>':'';
- const index='<nav class="cq-index" id="questions-all" aria-label="Questions for consensus">'+jump(main)+other+specialty+'</nav>';
+ const signoffs=rows('ratify');
  const table=signoffs.length?'<details class="cq-fold cq-ratify" id="cq-signoffs"><summary>Specialty sign-off <span>'+signoffs.length+'</span></summary>'+
    '<div class="cq-table"><table><thead><tr><th scope="col">Item</th><th scope="col">Question</th><th scope="col">Position for sign-off</th></tr></thead><tbody>'+signoffs.map(card).join('')+'</tbody></table></div></details>':'';
  const note=(data.not_applicable||[]).map(n=>'<p class="cq-na"><b>Previously treated extrahepatic disease.</b> '+esc(n.text)+'</p>').join('');
@@ -228,7 +335,7 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
   'use strict';
   if(typeof document==='undefined')return;
   const root = new URL('../', document.currentScript.src);
-  const KEY = '20261229-plain2';
+  const KEY = '20261230-nav1';
   function revealBasis(){
     if(!['#ops','#evidence'].includes(location.hash))return;
     const sec=document.getElementById(location.hash.slice(1)),btn=sec?.querySelector('button[data-fold]');
@@ -288,6 +395,7 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
     };
     if(!transplant)toggle.addEventListener('click',()=>open(body.hidden));
     body.innerHTML=layeredCollection(data,transplant);
+    connectFinder(body,data,transplant);
     // Clinical panels and web fonts finish laying out after the first anchor scroll.
     // Stop following the target as soon as the reader interacts with the page.
     let stop=()=>{};
@@ -353,7 +461,7 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
       anchor.before(sec);
       bindReader(sec.querySelector('.cq-body'),data);
       const nav = document.querySelector('header.top nav.sec');
-      if (nav && !nav.querySelector('a[href="#questions"]')) {
+      if (nav && !document.querySelector('.portal-sections') && !nav.querySelector('a[href="#questions"]')) {
         const a = make('a', 'cq-nav', 'Questions for consensus'); a.href = '#questions';
         const menu = nav.querySelector('details'); menu ? menu.before(a) : nav.append(a);
       }

@@ -830,7 +830,7 @@
     "hcc/data/critique.json": "75f1e3f6a59e2e8f89b5ed0c4bf13ff4a8346634eeb1f2b6784c780f93d31fe2",
     "hcc/data/lrt_matrix.json": "c9278424c37fdf48489e2cfe3664a74d9090ff9f3dc3321cdce33c372c83c032",
     "hcc/data/lrt_refs.json": "0fa406ce4a1f546c8b3988115dabf59ebc6835da3ab11b5838d510d8a2bb78ab",
-    "hcc/index.html": "b17785284f40486b34b63ef643b5874c506946b841be7c4832481a4e0c69e340",
+    "hcc/index.html": "507fa625ff2afe23a1cf046e0755d47bb0dd18e7f78b9a00d76be50da050d317",
     "hilar/data/critique.json": "671a524363581cfdb39a4741c3b0f40e6274994fe07181f7f599ac71d3e2d54d",
     "hilar/data/pathway.json": "b065fd404a4136b86bf7c6824f1172258bab99727be16304d017f3f34706d848",
     "icca/data/critique.json": "81c72c2ac84e4b6316d0d1d2e792453fd5d35c27b81882a12207db08e12ef05f",
@@ -863,9 +863,9 @@
     "lrt/comparisons.json": "e4be7a4da831436c50e5d10009ddba11981de2f5ce57927364743415d0182dd7",
     "assets/lrt-comparisons.js": "7ddde4b2eca6e294ffd4406c2e94735b22a378682d14cb5ca6ccef817cd6c80c",
     "tools/build_lrt_comparisons.py": "5a8ad25405d3daf77c9e932daf3d5dec526360a16aaef85ac40921ac39cf0f97",
-    "crlm/index.html": "50e356cfcb6c1ac399629188f3c207f2fd717f4520faefb45d7b0f45645fd45e",
-    "icca/index.html": "e0600c0eaf08507c604fedcbe693c0020822f1aa72387ff6a091445e6e26db90",
-    "nelm/index.html": "b06b8c6d20405f28f089284fbae97ccc1b630e96f6b0fb7389838f0a7b60a35f",
+    "crlm/index.html": "22ae21d73baf45df47ac75e64ec7814577861ec65b2d771173435ef2d8a8764a",
+    "icca/index.html": "d128ee0204e246095e45a4e0435a11e73ea606c1d38d4e9513164a3d5087af9e",
+    "nelm/index.html": "630d7423d60e543d6e1ce497f1753a680ffb3545096e21f6a5f250b8455b96f6",
     "tools/lrt_pairwise_layout.py": "ae5a3ea9a77f24aa740efefc62a7c823de1f01c6fdcbfa024bcc1aadfa8e9f2a",
     "tools/lrt_screen_summary.py": "25abc3308b7d4b5209fa60af980d2329c4fcc7151a68fe786e5397e28983c697",
     "tools/hcc_waitlist_comparisons.json": "b904eb05b04adcacacc0b5fd105b970e971753213862252f833ba17864e9e5ac",
@@ -1363,6 +1363,17 @@
   },
   "consensus_layout_update": {
     "release": "HPB_Consensus_Layout_2026-12-29",
+    "verified_cache_key_only": [
+      "hcc/index.html",
+      "crlm/index.html",
+      "icca/index.html",
+      "nelm/index.html"
+    ],
+    "clinical_text_changes": false,
+    "artifacts": "Unchanged from HPB_Decision_Wording_2026-12-29/Artifacts"
+  },
+  "navigation_update": {
+    "release": "HPB_Navigation_2026-12-30",
     "verified_cache_key_only": [
       "hcc/index.html",
       "crlm/index.html",

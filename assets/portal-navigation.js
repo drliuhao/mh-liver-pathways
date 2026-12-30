@@ -22,14 +22,14 @@
   const flowCSS=document.createElement('link');flowCSS.rel='stylesheet';flowCSS.href=new URL('assets/clinical-flow.css?v=20261228-hcc-rupture1',root);document.head.append(flowCSS);
   const layerCSS=document.createElement('link');layerCSS.rel='stylesheet';layerCSS.href=new URL('assets/decision-layers.css?v=20261228-hcc-rupture1',root);document.head.append(layerCSS);
   const compactCSS=document.createElement('link');compactCSS.rel='stylesheet';compactCSS.href=new URL('assets/compact-trail.css?v=20261228-hcc-rupture1',root);document.head.append(compactCSS);
-  for(const file of ['contextual-copy.js','contextual-info.js','clinical-flow.js','clinical-reference.js','decision-workspace-data.js','decision-workspace.js','compact-trail-labels.js','compact-trail.js','allocation-reference.js','clinical-tools.js','allocation-overview.js','content-hierarchy-data.js','content-hierarchy.js','compact-evidence-data.js','compact-treatment.js','pathway-criteria-data.js','transplant-workspace.js','clinical-scores.js','tools-column.js','document-corner.js','pathway-sections.js']){const script=document.createElement('script');script.async=false;script.src=new URL('assets/'+file+'?v=20261229-layers1',root);document.head.append(script);}
+  for(const file of ['contextual-copy.js','contextual-info.js','clinical-flow.js','clinical-reference.js','decision-workspace-data.js','decision-workspace.js','compact-trail-labels.js','compact-trail.js','allocation-reference.js','clinical-tools.js','allocation-overview.js','content-hierarchy-data.js','content-hierarchy.js','compact-evidence-data.js','compact-treatment.js','pathway-criteria-data.js','transplant-workspace.js','clinical-scores.js','tools-column.js','document-corner.js','pathway-sections.js']){const script=document.createElement('script');script.async=false;script.src=new URL('assets/'+file+'?v=20261230-nav1',root);document.head.append(script);}
   const allocationCSS=document.createElement('link');allocationCSS.rel='stylesheet';allocationCSS.href=new URL('assets/allocation-overview.css?v=20261228-hcc-rupture1',root);document.head.append(allocationCSS);
   const toolsCSS=document.createElement('link');toolsCSS.rel='stylesheet';toolsCSS.href=new URL('assets/clinical-tools.css?v=20261228-hcc-rupture1',root);document.head.append(toolsCSS);
   const workspaceCSS=document.createElement('link');workspaceCSS.rel='stylesheet';workspaceCSS.href=new URL('assets/decision-workspace.css?v=20261228-hcc-rupture1',root);document.head.append(workspaceCSS);
   const hierarchyCSS=document.createElement('link');hierarchyCSS.rel='stylesheet';hierarchyCSS.href=new URL('assets/content-hierarchy.css?v=20261228-hcc-rupture1',root);document.head.append(hierarchyCSS);
   const compactTreatmentCSS=document.createElement('link');compactTreatmentCSS.rel='stylesheet';compactTreatmentCSS.href=new URL('assets/compact-treatment.css?v=20261228-hcc-rupture1',root);document.head.append(compactTreatmentCSS);
   const toolsColumnCSS=document.createElement('link');toolsColumnCSS.rel='stylesheet';toolsColumnCSS.href=new URL('assets/tools-column.css?v=20261228-hcc-rupture1',root);document.head.append(toolsColumnCSS);
-  const docCSS=document.createElement('link');docCSS.rel='stylesheet';docCSS.href=new URL('assets/document-corner.css?v=20261229-layers1',root);document.head.append(docCSS);
+  const docCSS=document.createElement('link');docCSS.rel='stylesheet';docCSS.href=new URL('assets/document-corner.css?v=20261230-nav1',root);document.head.append(docCSS);
   const transplantCSS=document.createElement('link');transplantCSS.rel='stylesheet';transplantCSS.href=new URL('assets/transplant-workspace.css?v=20261201-criteria1',root);document.head.append(transplantCSS);
   const path=location.pathname.slice(root.pathname.length).split('/').filter(Boolean);
   const transplant=path[0]==='transplant';
@@ -45,6 +45,43 @@
   menu('Roadmaps', [['#hpb-roadmaps','All roadmaps',false],['hcc/','HCC',key==='hcc'&&!transplant,'Liver'],['hilar/','Perihilar CCA',key==='hilar'],['icca/','Intrahepatic CCA',key==='icca'&&!transplant],['crlm/','Colorectal liver metastases',key==='crlm'&&!transplant],['nelm/','Neuroendocrine liver metastases',key==='nelm'&&!transplant],['chcca/','Combined HCC–CCA',key==='chcca'],['adenoma/','Hepatic adenoma',key==='adenoma'],['incidental/','Incidental liver mass',key==='incidental'],['pdac/','Pancreatic adenocarcinoma',key==='pdac','Pancreas and ampulla'],['pnet/','Pancreatic neuroendocrine tumor',key==='pnet'],['pcyst/','Pancreatic cysts',key==='pcyst'],['ampullary/','Ampullary tumors',key==='ampullary'],['lrt/','Liver-directed therapy matrix',key==='lrt','Treatment matrices'],['systemic/','Systemic therapy matrix',key==='systemic']]);
   menu('Transplant pathways', [['transplant/','All pathways',transplant&&!key],...Object.entries({hcc:'HCC',pcca:'Perihilar CCA',icca:'Intrahepatic CCA',crlm:'Colorectal liver metastases',nelm:'Neuroendocrine liver metastases',hehe:'HEHE',hca:'Hepatic adenoma'}).map(([slug,name])=>['transplant/'+slug+'/',name,transplant&&!highRisk&&key===slug]),['transplant/waiting/','Transplant waitlisted',key==='waiting'],['transplant/high-risk/','High-risk protocol index',highRisk]]);
   if(match){add(transplant?match+'/':'transplant/'+match+'/',transplant?'Roadmap →':key==='chcca'?'iCCA pathway →':'Pathway →');nav.lastElementChild.className='portal-pair';}
+  // Keep the disease in view when changing tasks. The full directory remains at Home.
+  const codes={hcc:'HCC',pcca:'pCCA',hilar:'pCCA',icca:'iCCA',crlm:'CRLM',nelm:'NELM',chcca:'cHCC–CCA',hca:'HCA',adenoma:'HCA',incidental:'Liver mass',pdac:'PDAC',pnet:'pNET',pcyst:'Cysts',ampullary:'Ampullary',hehe:'HEHE'};
+  if(codes[key]&&!highRisk&&path.length===(transplant?2:1)){
+    const options=[...nav.querySelectorAll('.portal-menu a')];
+    const row=(a)=>a.pathname.slice(root.pathname.length).split('/').filter(Boolean).pop();
+    const disease=options.filter(a=>codes[row(a)]),extra=options.filter(a=>!codes[row(a)]&&row(a));
+    const targets=new Map();
+    for(const a of disease){
+      const tag=codes[row(a)];
+      if(!targets.has(tag)||a.pathname.includes('/transplant/')===transplant)targets.set(tag,a);
+    }
+    nav.querySelectorAll('details,.portal-pair').forEach(d=>d.remove());
+    nav.classList.add('portal-sections');
+    nav.dataset.code=key;nav.dataset.area=transplant?'transplant':'roadmap';
+    menu(codes[key],[...targets].map(([tag,a])=>[a.href,a.textContent,tag===codes[key]]));
+    nav.lastChild.classList.add('portal-tumors');
+    nav.lastChild.querySelector('summary').setAttribute('aria-label',codes[key]+' · Change disease');
+    const main=document.createElement('div');main.className='portal-tasks';
+    const task=(url,label,area)=>{add(url,label);const a=nav.lastChild;a.dataset.area=area;main.append(a)};
+    if(!transplant||match)task((transplant?match:key)+'/', 'Roadmap','roadmap');
+    if(transplant||match)task('transplant/'+(transplant?key:match)+'/',key==='chcca'?'iCCA transplant':'Transplant','transplant');
+    task(transplant?'#pw-questions':'#questions','Questions','questions');
+    main.lastChild.href=transplant?'#pw-questions':'#questions';
+    nav.append(main);
+    menu('Resources',extra.map(a=>[a.href,a.textContent,false]));
+    nav.lastChild.classList.add('portal-aux');
+    const mark=()=>{
+      const selected=/^#(?:pw-)?(?:questions?$|questions?-|ratify-|cq-signoffs)/.test(location.hash)?'questions':nav.dataset.area;
+      for(const a of main.children){if(a.dataset.area===selected)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+    };
+    mark();window.addEventListener('hashchange',mark);
+    main.addEventListener('click',e=>{
+     if(e.target.dataset.area==='questions'&&location.hash===e.target.hash){
+       e.preventDefault();document.querySelector('#pw-questions-body,#questions .cq-body')?.cqPaint?.();
+     }
+    });
+  }
   document.addEventListener('click',ev=>{if(!nav.contains(ev.target))nav.querySelectorAll('details[open]').forEach(d=>d.open=false);});
   nav.addEventListener('keydown',ev=>{if(ev.key==='Escape'){const d=ev.target.closest('details');if(d){d.open=false;d.querySelector('summary').focus();}}});
   document.body.prepend(nav);
