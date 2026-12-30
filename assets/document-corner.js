@@ -155,7 +155,7 @@ if(typeof module==='object' && module.exports)module.exports={groups,renderCard,
   'use strict';
   if(typeof document==='undefined')return;
   const root = new URL('../', document.currentScript.src);
-  const KEY = '20261229-sequence1';
+  const KEY = '20261229-plain2';
   function revealBasis(){
     if(!['#ops','#evidence'].includes(location.hash))return;
     const sec=document.getElementById(location.hash.slice(1)),btn=sec?.querySelector('button[data-fold]');

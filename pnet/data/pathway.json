@@ -1203,7 +1203,7 @@
    "Triage — a coordinator and a clinical reviewer check whether the pathology report carries a number for Ki-67 rather than a range, whether differentiation is stated, whether the imaging is a pancreas-protocol study, and whether the question is actually a decision question. A case whose Ki-67 is reported as a range goes back to pathology before it reaches the agenda. Owners: coordinator and chair.",
    "Agenda — stable at least 24 hours ahead, with observation decisions and reassessment-interval decisions given agenda time in their own right rather than being settled in corridors. Owner: coordinator.",
    "Urgent referral route — a same-week slot with chair approval. In this disease the urgent route is for two things: a poorly differentiated carcinoma, where NCCN asks for chemotherapy without delay, and an uncontrolled functional syndrome. A 1.2 cm nonfunctional tumour is never urgent. Owner: chair.",
-   "Attendance — hepatopancreatobiliary surgery, medical oncology, endocrinology, diagnostic radiology, nuclear medicine, advanced endoscopy, pathology, clinical genetics and coordination. Nuclear medicine and pathology are required rather than optional on this pathway, because grade and receptor status are what the decision points turn on. Owners: specialty leads.",
+   "Attendance — hepatopancreatobiliary surgery, medical oncology, endocrinology, diagnostic radiology, nuclear medicine, advanced endoscopy, pathology, clinical genetics and coordination. Nuclear medicine and pathology are required rather than optional on this pathway, because grade and receptor status guide treatment. Owners: specialty leads.",
    "Pathology — pre-alerted for every case where differentiation is uncertain, every case where the Ki-67 will decide observation versus resection, and every high-grade neoplasm needing the Rb, p53, p16, ATRX and DAXX panel. Owner: pathology.",
    "Genetics — a standing referral rule rather than a case-by-case judgement: every gastrinoma, every multifocal tumour, every patient under 40, and every tumour in a patient with any other MEN1-associated lesion. The genetic result is expected before an elective operation is booked. Owner: clinical genetics.",
    "Output — one recommendation, one owner, one due date, one reassessment date, one documented alternative considered. For an observation decision the output must additionally name the imaging modality, the contrast agent, the interval and the specific finding that would trigger resection. Owner: chair.",
@@ -1238,13 +1238,13 @@
    {
     "n": 2,
     "q": "Is a dilated main pancreatic duct an absolute indication to resect a small nonfunctional tumour?",
-    "why": "ASPEN's authors state that surgery is always mandatory with a dilated main pancreatic duct and ENETS 2023 strongly recommends it; NCCN does not list duct dilatation as a resection trigger anywhere. The supporting evidence is association rather than outcome - a duct above 3 mm independently predicted the decision to operate (OR 3.4, p<0.001) - and the threshold used is the study's own. The full-text read sharpens the histological argument in both directions: duct dilatation identified the only two aggressive sub-centimetre tumours in ASPEN, and yet only 5 of the 19 tumours with an aggressive feature had a radiological duct over 3 mm at all.",
+    "why": "The ASPEN authors recommend surgery for all patients with a dilated main pancreatic duct. ENETS 2023 strongly recommends surgery in this setting. NCCN does not list duct dilation as an indication for resection. The supporting evidence is association rather than outcome - a duct above 3 mm independently predicted the decision to operate (OR 3.4, p<0.001) - and the threshold used is the study's own. The full-text read sharpens the histological argument in both directions: duct dilatation identified the only two aggressive sub-centimetre tumours in ASPEN, and yet only 5 of the 19 tumours with an aggressive feature had a radiological duct over 3 mm at all.",
     "audit": "Audit: duct calibre at diagnosis against resection pathology and against growth under observation."
    },
    {
     "n": 3,
     "q": "How will the programme audit equitable access and outcomes for small pNETs without using an unvalidated race-specific resection threshold?",
-    "why": "The reported nodal signal arose in overlapping, resected-only datasets without sufficient measures of grade, access or treatment selection. It does not validate a race-specific threshold, and NCCN does not change its algorithm on this basis. Equity and outcome monitoring are appropriate; changing an individual’s surgical threshold on race alone is not supported.",
+    "why": "The reported nodal signal arose in overlapping, resected-only datasets without sufficient measures of grade, access or treatment selection. The observed association does not establish a race-specific threshold for surgery. NCCN does not change the treatment algorithm on the basis of race. Equity and outcome monitoring are appropriate; changing an individual’s surgical threshold on race alone is not supported.",
     "audit": "Audit: nodal positivity by size band and by race in the programme's own resected patients, reported annually."
    },
    {
@@ -1268,7 +1268,7 @@
    {
     "n": 7,
     "q": "Who owns an observed tumour's next scan, and what happens when it is missed?",
-    "why": "Not an evidence question. The entire safety case for observation rests on detecting growth, and in ASPEN preference accounted for many upfront operations; crossover from surveillance was mostly prompted by progression, so preference must not be described as the cause of most surveillance failures. Unowned surveillance converts into an unplanned operation.",
+    "why": "Safe surveillance requires a team that follows patients and detects tumor growth. In ASPEN, patient preference explained many initial operations. Most patients who switched from surveillance to surgery did so because the disease progressed.",
     "audit": "Audit: surveillance adherence for observed primaries, and the stated indication for every crossover to surgery."
    },
    {

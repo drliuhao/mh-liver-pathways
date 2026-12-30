@@ -299,7 +299,7 @@
       }
      ],
      "divergence": "The guideline-supported default is to offer six months of adjuvant capecitabine to suitable resected patients. The prior Reasonable-only classification is not retained as the default. Uncertainty in site-specific trial effects belongs in shared decision-making and evidence appraisal.",
-     "proposal": "Offer six months of adjuvant capecitabine after resection when the patient is fit for treatment, with an individualized discussion of benefit, toxicity and preferences. Treatment is not mandatory. Any proposed case-by-case-only local policy requires explicit approval. Record clinical reasons for non-treatment separately from a programme-wide departure.",
+     "proposal": "Offer six months of adjuvant capecitabine after resection when the patient is fit for treatment, with an individualized discussion of benefit, toxicity and preferences. Patients can decline treatment. The team would need to approve any change to offering treatment only in selected cases. Record clinical reasons for non-treatment separately from a programme-wide departure.",
      "proposal_locator": "Adjuvant treatment, Standard capecitabine offer",
      "rationale": "The indication is supported by major guidelines despite uncertainty in the anatomic-subtype estimates. Internal study appraisal, guideline recommendation strength and an individual patient’s decision are separate judgments.",
      "audit": "Registry: uptake, completion, recurrence.",
@@ -462,7 +462,7 @@
      "divergence": "The program must decide this question locally.",
      "proposal": "The group still needs to assign responsibility. The roadmap reports source reconciliation complete for this version, asks for an owner to check later NCCN editions and current OPTN allocation requirements on an agreed cycle, and meanwhile requires the current OPTN policy text to be confirmed before any listing decision.",
      "proposal_locator": "Decisions · item 9; Gate 4 · Avoid 'Apply OPTN allocation criteria exactly as written…' (note); Quick reference · 'Transplant protocol — eligibility and exclusions' (foot)",
-     "rationale": "Source reconciliation is complete in this version. Assign an owner to verify subsequent editions and current allocation requirements, ratify the documented institutional positions, and maintain the update cycle.",
+     "rationale": "Source reconciliation is complete in this version. Assign an owner to verify subsequent editions and current allocation requirements, approve the center’s written recommendations, and maintain the update cycle.",
      "audit": "Named owner plus edition and date, with an agreed update cycle.",
      "web": "hilar/#question-pCCA-D9",
      "local_basis": "The team must agree on this local policy. The linked roadmap section gives the clinical or operational context.",
@@ -509,10 +509,10 @@
        "locator": "Gate 3 · Reasonable 'After an R1 resection…' (avoid)"
       }
      ],
-     "divergence": "NCCN places nodal involvement alongside margin status as a trigger for considering chemoradiation, and the Milan consensus, while calling adjuvant radiotherapy unproven, sees any suggested benefit mainly in R1 and N1 disease, whereas BSG restricts it to R1, and the node-positive benefit rests on retrospective meta-analysis.",
-     "proposal": "For R1 resection the roadmap makes chemoradiation in addition to systemic therapy a Reasonable shared decision (grade C) after radiation oncology review. It is not mandatory. For node-positive R0 disease it states the question is open, and the October 2026 update adds that nodal disease warrants individualized review.",
+     "divergence": "NCCN places nodal involvement alongside margin status as a trigger for considering chemoradiation, and the Milan consensus, while calling adjuvant radiotherapy unproven, sees any suggested benefit mainly in R1 and N1 disease, whereas BSG restricts it to R1, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.",
+     "proposal": "After an R1 resection, ask radiation oncology to review the case. Discuss adding chemoradiation to systemic therapy with the patient. This is a reasonable option (grade C). For node-positive R0 disease it states the question is open, and the October 2026 update adds that nodal disease warrants individualized review.",
      "proposal_locator": "Gate 3 · Reasonable 'After an R1 resection, discuss adjuvant chemoradiation…' (note); Liver directed therapy evidence update · 'Adjuvant and biliary treatments'",
-     "rationale": "NCCN places nodal involvement alongside margin status as a trigger for discussing chemoradiation; BSG 2023 limits its recommendation to R1 resection, and the node-positive benefit rests on retrospective meta-analysis.",
+     "rationale": "NCCN places nodal involvement alongside margin status as a trigger for discussing chemoradiation; BSG 2023 limits its recommendation to R1 resection, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.",
      "audit": "Registry: margin status, nodal status, adjuvant modality, local and distant recurrence.",
      "web": "hilar/#question-pCCA-D10",
      "number": 9,
@@ -866,7 +866,7 @@
       }
      ],
      "proposal": "Use intraductal primary-tumor sampling and complete regional-node EUS assessment with FNA of safely accessible nodes before neoadjuvant therapy. Specify targets and safe needle paths. If safe sampling is infeasible, record a multidisciplinary alternative; a routine selective-node-only policy would be a local departure requiring approval. Preserve operative staging regardless of EUS results.",
-     "rationale": "The default follows AASLD pre-neoadjuvant nodal staging guidance. OPTN policy is permissive about EUS-FNA and mandatory about operative staging; these are complementary assessments. Local implementation must define a safe alternative when sampling is infeasible.",
+     "rationale": "The default follows AASLD pre-neoadjuvant nodal staging guidance. OPTN allows EUS-FNA and requires operative staging. The two assessments provide complementary information. Local implementation must define a safe alternative when sampling is infeasible.",
      "owners": "Advanced GI · transplant surgery",
      "web": "transplant/pcca/#meeting-sampling",
      "number": 19,
@@ -1039,7 +1039,7 @@
      "id": "pCCA-B1",
      "set": "highrisk",
      "title": "Tumor size, biopsy history or previously malignant nodes",
-     "question": "Size, prior biopsy and prior nodes: one exclusion or separate research strata?",
+     "question": "Should the research protocol assess tumor size, prior biopsy and previous nodal involvement separately or group all three findings under a single exclusion?",
      "kind": "high-risk review",
      "status": "Expansion closed · not activated",
      "context": "Review exact radial size, the route of any primary-tumor biopsy, and the full nodal history. These proposed expansions remain closed. Distant or peritoneal disease at any time ends the route.",
@@ -1296,7 +1296,7 @@
      "rationale": "Conventional fluoropyrimidine-based chemoradiation remains the most mature benchmark. Alternatives have genuine LT evidence, but none has demonstrated noninferiority. The evidence does not justify singling out SBRT as the only acceptable research alternative while categorically closing GemCis-only. Vascular/biliary harm needs prospective surveillance alongside recurrence and dropout.",
      "counter": "RT may reduce recurrence yet increase vascular morbidity. Chemo-only favorable selected-recipient outcomes do not reveal who progressed before LT. No-NAT European recipients are not a rationale to omit all induction in a US exception pathway. GCS/RT and SBRT are not interchangeable.",
      "certainty": "Moderate confidence in feasibility of conventional selected NAT/LT; very low comparative certainty between named regimens. Direct vascular safety signal deserves action despite nonrandomization.",
-     "threshold_basis": "POLICY: OPTN requires an approved written protocol including NAT/staging but does not mandate a particular radiation dose. STUDY: SBRT 50–60 Gy/3–5 fractions and GCS/56 Gy are published pilot recipes only. LOCAL: GemCis-only prospective arm, no simultaneous biology expansion, and initial ICI exclusion are risk-management proposals. No validated minimum cycle count or safe vascular dose threshold is inferred.",
+     "threshold_basis": "POLICY: OPTN requires an approved written protocol including NAT/staging but does not specify a required radiation dose. STUDY: SBRT 50–60 Gy/3–5 fractions and GCS/56 Gy are published pilot recipes only. LOCAL: GemCis-only prospective arm, no simultaneous biology expansion, and initial ICI exclusion are risk-management proposals. No validated minimum cycle count or safe vascular dose threshold is inferred.",
      "studies": [
       {
        "source": "Darwish Murad 2012",
@@ -1397,7 +1397,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       },
@@ -1483,7 +1483,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       },
@@ -1608,7 +1608,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       }
@@ -1638,7 +1638,7 @@
      "rules": [
       "Proposed initial cap: ten transplants per separately approved biological stratum. Review after the first five have 90-day follow-up; no expansion decision until all first ten have at least 12-month follow-up. Reconcile vital status, graft events and known serious harms for every participant; require ≥90% completeness for other prespecified key outcomes.",
       "In an initial experimental cohort, one all-cause recipient death, graft loss or retransplantation within 90 days triggers a pause of further experimental enrollment/transplantation pending independent review. A later possibly treatment-related death/graft loss or a donor sentinel event also triggers review/pause. Rescue care is never withheld; reopening requires independent authorization.",
-      "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must ratify or replace them with indication-specific rules, denominators, pause authority and reopening criteria.",
+      "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must approve the proposed limits or replace them with disease-specific rules, denominators, pause authority and reopening criteria.",
       "Capture every screened candidate, including nonrecipients, conversion to resection, dropout, deaths and access barriers; report survival from entry and from LT, recurrence, graft use, donor recovery and quality of life. Ten survivors alone do not establish benefit or authorize expansion."
      ],
      "tests": "Locked eligibility strata; prospective entry/time-zero dataset; modern comparator; adverse-event definitions; follow-up-completeness report; independently signed statistical and safety plan.",

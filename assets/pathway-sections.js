@@ -70,7 +70,7 @@
     box.innerHTML =
       section('pw-limited', 'Practice choices with limited evidence', 'These practice choices in the pathway rest mainly on clinical reasoning, expert opinion or non-comparative data. Discuss the uncertainty and track outcomes prospectively.', limited(d)) +
       section('pw-questions', 'Questions for consensus', 'Review the proposed position and its supporting evidence<span data-doc-note>; the same questions are in the Word files under <b>Documents</b> (top right)</span>.', questions(d)) +
-      section('pw-team', 'Team responsibilities and quality monitoring', 'Decision owners, the team and the quality measures written in the protocols. They need local approval and rest on operational consensus, not comparative treatment trials.', team(d)) +
+      section('pw-team', 'Team responsibilities and quality monitoring', 'Decision owners, the team and the quality measures written in the protocols. They need local approval and reflect agreement among the teams involved, not comparative treatment trials.', team(d)) +
       section('pw-evidence', 'Evidence library', `Every source behind the pathway — policy, review guidance, clinical recommendations and studies — each with a one-line summary, a link into the TMC library resolver and what it can and cannot show (${d.sources.length} sources).`, evidence(d));
     box.querySelectorAll('.pw-toggle').forEach(btn => btn.addEventListener('click', () => {
       const body = box.querySelector('#' + btn.getAttribute('aria-controls')); fold(btn, body.hidden);

@@ -1,0 +1,1494 @@
+{
+  "id": "2026-12-29-zzz-plain-clinical-language",
+  "scope": "Plain clinical wording. No change to selection, evidence grades, site access, approval status or routing.",
+  "edits": [
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "steps",
+        1,
+        "stops",
+        0,
+        "text"
+      ],
+      "old": "Treat active bleeding first. Active macrovascular invasion or extrahepatic spread precludes a standard HCC exception. Refer a history of rupture for individual review.",
+      "new": "Treat active bleeding first. Active macrovascular invasion or extrahepatic spread rules out a standard HCC exception. Refer a history of rupture for individual review."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        0,
+        "steps",
+        2,
+        "stops",
+        0,
+        "text"
+      ],
+      "old": "Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+      "new": "Refer early for individual transplant assessment. Rupture usually rules out HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        1,
+        "issues",
+        1,
+        "rationale"
+      ],
+      "old": "The default follows AASLD pre-neoadjuvant nodal staging guidance. OPTN policy is permissive about EUS-FNA and mandatory about operative staging; these are complementary assessments. Local implementation must define a safe alternative when sampling is infeasible.",
+      "new": "The default follows AASLD pre-neoadjuvant nodal staging guidance. OPTN allows EUS-FNA and requires operative staging. The two assessments provide complementary information. Local implementation must define a safe alternative when sampling is infeasible."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        3,
+        "issues",
+        3,
+        "question"
+      ],
+      "old": "Which observation window governs: trial, consensus or NLRB?",
+      "new": "Which observation period should the team use for this decision? The trial, consensus recommendations and NLRB guidance specify different intervals."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        3,
+        "rationale"
+      ],
+      "old": "This is a local multidisciplinary safety decision; avoid unsupported numeric stop rules.",
+      "new": "The multidisciplinary team should decide how to sequence treatment based on patient safety. Avoid numeric stopping rules that lack evidence."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        4,
+        "issues",
+        5,
+        "comparisons",
+        1,
+        "text"
+      ],
+      "old": "Long-term benefit/recurrence data support continuing surveillance but do not mandate one schedule.",
+      "new": "Long-term benefit/recurrence data support continuing surveillance but do not establish a single required schedule."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "steps",
+        4,
+        "orders",
+        0,
+        "items",
+        1,
+        "text"
+      ],
+      "old": "Ratify a disease-specific surveillance schedule and record recurrence/outcomes.",
+      "new": "Agree on a surveillance schedule for this disease and record recurrence/outcomes."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        5,
+        "issues",
+        3,
+        "proposal"
+      ],
+      "old": "Document disease tempo, symptoms, alternatives and expected benefit before approval of the transplant plan. Choose observation selectively, without imposing a universal mandatory observation interval.",
+      "new": "Document disease tempo, symptoms, alternatives and expected benefit before approval of the transplant plan. Decide whether to observe each patient and for how long. Avoid a fixed observation period for everyone."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "index",
+        6,
+        "issues",
+        4,
+        "proposal"
+      ],
+      "old": "If the group chooses a narrower molecular rule, record its rationale and label it institutional rather than OPTN/NLRB mandated.",
+      "new": "If the group chooses a narrower molecular rule, explain why. Identify the narrower rule as a local choice. Neither OPTN nor the NLRB requires it."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "sources",
+        "H-neoresection",
+        "note"
+      ],
+      "old": "For a solitary HCC ≥10 cm, establish whether complete resection could prolong life and leave a functioning remnant. Discuss upfront resection and prospective perioperative treatment when recurrence risk is high. Agree on when to restage and what would preclude surgery. If transplantation remains plausible, involve the transplant team before checkpoint inhibition. Allocation, graft rejection risk and immunosuppression require separate assessment.",
+      "new": "For a solitary HCC ≥10 cm, establish whether complete resection could prolong life and leave a functioning remnant. Discuss upfront resection and prospective perioperative treatment when recurrence risk is high. Agree on when to restage and which findings would rule out surgery. If transplantation remains plausible, involve the transplant team before checkpoint inhibition. Allocation, graft rejection risk and immunosuppression require separate assessment."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "assistants",
+        "hcc/curative-route",
+        "rules",
+        6,
+        "text"
+      ],
+      "old": "Restage including the peritoneum and assess for staged resection. Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+      "new": "Restage including the peritoneum and assess for staged resection. Refer early for individual transplant assessment. Rupture usually rules out HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "assistants",
+        "hcc/allocation",
+        "rules",
+        0,
+        "text"
+      ],
+      "old": "Active macrovascular invasion or extrahepatic disease precludes a standard exception. Review any prior involvement individually. Document coexisting rupture separately.",
+      "new": "Active macrovascular invasion or extrahepatic disease rules out a standard exception. Review any prior involvement individually. Document coexisting rupture separately."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "assistants",
+        "hcc/allocation",
+        "rules",
+        8,
+        "text"
+      ],
+      "old": "Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points.",
+      "new": "Refer early for individual transplant assessment. Rupture usually rules out HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after rupture may undergo individual review if points are sought. This interval neither delays referral nor guarantees listing or points."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        2,
+        "evidence",
+        "threshold_basis"
+      ],
+      "old": "Vp1–2 restriction, complete vascular radiographic response and 12-month control are proposed local safeguards, not a jointly tested published rule. Sposito accepted sustained vascular CR/PR for ≥6 months; Assalino reported a median, not a minimum, 11.4-month interval. NLRB guidance permits selected branch-invasion/rupture cases after prolonged stability but does not mandate clinical acceptance or convert main-trunk/hepatic-vein disease into a standard exception. Preserve separate original and current vascular extent.",
+      "new": "Vp1–2 restriction, complete vascular radiographic response and 12-month control are proposed local safeguards, not a jointly tested published rule. Sposito accepted sustained vascular CR/PR for ≥6 months; Assalino reported a median, not a minimum, 11.4-month interval. NLRB guidance permits selected branch-invasion/rupture cases after prolonged stability but does not require the transplant team to accept the patient or convert main-trunk/hepatic-vein disease into a standard exception. Preserve separate original and current vascular extent."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hcc",
+        "reviews",
+        3,
+        "evidence",
+        "policy_context"
+      ],
+      "old": "NLRB guidance says prior ICI does not itself preclude exception consideration. That allocation statement does not establish perioperative immunologic safety or a safe washout interval.",
+      "new": "NLRB guidance says prior ICI alone does not rule out consideration for an exception. That allocation statement does not establish perioperative immunologic safety or a safe washout interval."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "pcca",
+        "reviews",
+        2,
+        "evidence",
+        "threshold_basis"
+      ],
+      "old": "POLICY: OPTN requires an approved written protocol including NAT/staging but does not mandate a particular radiation dose. STUDY: SBRT 50–60 Gy/3–5 fractions and GCS/56 Gy are published pilot recipes only. LOCAL: GemCis-only prospective arm, no simultaneous biology expansion, and initial ICI exclusion are risk-management proposals. No validated minimum cycle count or safe vascular dose threshold is inferred.",
+      "new": "POLICY: OPTN requires an approved written protocol including NAT/staging but does not specify a required radiation dose. STUDY: SBRT 50–60 Gy/3–5 fractions and GCS/56 Gy are published pilot recipes only. LOCAL: GemCis-only prospective arm, no simultaneous biology expansion, and initial ICI exclusion are risk-management proposals. No validated minimum cycle count or safe vascular dose threshold is inferred."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        1,
+        "tests"
+      ],
+      "old": "Dated regimen/response timeline; comparable liver imaging and systemic staging; RECIST and multidisciplinary adjudication; CA19-9 in obstruction context; repeated HPB review. Record latest confirmed progression, current effective-strategy start, first control, each imaging assessment and the proposed activation date; repeat R0/functional-FLR review after meaningful response.",
+      "new": "Dated regimen/response timeline; comparable liver imaging and systemic staging; RECIST and multidisciplinary review; CA19-9 in obstruction context; repeated HPB review. Record latest confirmed progression, current effective-strategy start, first control, each imaging assessment and the proposed activation date; repeat R0/functional-FLR review after meaningful response."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        1,
+        "allocation"
+      ],
+      "old": "This is the advanced-study clock; do not substitute it for the separate small-cirrhotic NLRB observation/exception requirements.",
+      "new": "The proposed six-month period of disease control applies to the advanced iCCA study. For a patient with cirrhosis and a small iCCA, use the separate NLRB observation and exception criteria."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        1,
+        "evidence",
+        "counterevidence"
+      ],
+      "old": "Successful later-line cases refute a categorical ban on all salvage but do not validate unrestricted repeated resets. Patients controlled for six months already have better non-LT prognosis. Comparing their post-LT survival with unselected advanced-cancer median survival exaggerates benefit. Unresolved lung, bone or nodal findings require adjudication before activation.",
+      "new": "Successful later-line cases refute a categorical ban on all salvage but do not validate unrestricted repeated resets. Patients controlled for six months already have better non-LT prognosis. Comparing their post-LT survival with unselected advanced-cancer median survival exaggerates benefit. Unresolved lung, bone or nodal findings require review before the team activates the patient on the waiting list."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "icca",
+        "reviews",
+        3,
+        "evidence",
+        "studies",
+        4,
+        "selection"
+      ],
+      "old": "Consecutive EUS staging; malignant regional nodes preclude resection or transplantation at this centre.",
+      "new": "Consecutive EUS staging; the center does not offer resection or transplantation to patients with confirmed regional lymph node metastases."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        0,
+        "rules",
+        2
+      ],
+      "old": "Renew certification after meaningful response or material treatment change and within 30 days before a final decision to proceed with transplantation. Restage approximately every eight weeks on active treatment. Consider HAI conversion when appropriate; do not mandate HAI treatment for every patient.",
+      "new": "Renew certification after meaningful response or material treatment change and within 30 days before a final decision to proceed with transplantation. Restage approximately every eight weeks on active treatment. Consider HAI conversion when appropriate; do not require every patient to receive HAI."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        0,
+        "evidence",
+        "synthesis"
+      ],
+      "old": "The best evidence supports LT only after a credible expert determination that complete, safe hepatic clearance cannot be achieved. TransMet excluded equivocal unresectability and used independent adjudication. The HAIP series shows that a subset labelled transplant-like can convert, but does not prove mandatory HAIP or equal survival. Long-term SECA-II supports durable benefit in narrowly selected unresectable disease, not a shortcut around reconstruction, ablation or FLR review.",
+      "new": "The best evidence supports LT only after a credible expert determination that complete, safe hepatic clearance cannot be achieved. TransMet required independent review and excluded patients when resectability was uncertain. Some patients who resembled transplant candidates became eligible for resection after HAIP. The study cannot establish equal survival or show that every patient needs HAIP. Long-term SECA-II supports durable benefit in narrowly selected unresectable disease, not a shortcut around reconstruction, ablation or FLR review."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        1,
+        "tests"
+      ],
+      "old": "Expert comparison of pretreatment and current liver MRI/CT; systemic staging; treatment dates and PET interpretation; liver reserve; separate adjudication of NED versus suspicious residual sites.",
+      "new": "Expert comparison of pretreatment and current liver MRI/CT; systemic staging; treatment dates and PET interpretation; liver reserve; separate review to distinguish no evidence of disease from suspected residual sites."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        1,
+        "allocation"
+      ],
+      "old": "A separate liver-failure indication does not automatically meet the CRLM exception pathway. Obtain case-specific clinical and allocation adjudication.",
+      "new": "A separate liver-failure indication does not automatically meet the CRLM exception pathway. Ask the transplant team to assess clinical eligibility and request a separate allocation review for this patient."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "crlm",
+        "reviews",
+        4,
+        "evidence",
+        "studies",
+        11,
+        "limits"
+      ],
+      "old": "Governs MELD-exception review, not clinical suitability or living-donor eligibility.",
+      "new": "The guidance addresses MELD exception review. The transplant team assesses clinical suitability or living-donor eligibility."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hehe",
+        "reviews",
+        0,
+        "rules",
+        2
+      ],
+      "old": "Six months is an expert-guidance-informed local default, not a national requirement or validated cutoff. Continued stability does not mandate LT: reassess resection, symptom burden, function and benefit over continued observation.",
+      "new": "Six months is an expert-guidance-informed local default, not a national requirement or validated cutoff. Continued stability does not mean the patient must receive a transplant: reassess resection, symptom burden, function and benefit over continued observation."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hehe",
+        "reviews",
+        0,
+        "allocation"
+      ],
+      "old": "This is a proposed clinical timing choice, not an added NLRB exception requirement. Standard HEHE protocol content is not rewritten in this edition.",
+      "new": "The proposed observation period would guide the clinical team’s decision about when to list a patient. The NLRB does not require this additional observation period for exception review. The standard HEHE protocol remains unchanged."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "pathways",
+        "hehe",
+        "reviews",
+        1,
+        "evidence",
+        "studies",
+        1,
+        "limits"
+      ],
+      "old": "These statements are key concepts, not GRADE-rated recommendations; optimistic comparative language rests on selected series.",
+      "new": "These statements are key concepts, not GRADE-rated recommendations; optimistic comparisons are based on selected case series."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        0,
+        "evidence",
+        "studies",
+        0,
+        "results"
+      ],
+      "old": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+      "new": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        1,
+        "evidence",
+        "studies",
+        1,
+        "results"
+      ],
+      "old": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+      "new": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        2,
+        "evidence",
+        "studies",
+        4,
+        "results"
+      ],
+      "old": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+      "new": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff."
+    },
+    {
+      "op": "replace_value",
+      "path": [
+        "high_risk",
+        "readiness",
+        3,
+        "rules",
+        2
+      ],
+      "old": "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must ratify or replace them with indication-specific rules, denominators, pause authority and reopening criteria.",
+      "new": "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must approve the proposed limits or replace them with disease-specific rules, denominators, pause authority and reopening criteria."
+    }
+  ],
+  "files": [
+    {
+      "file": "adenoma/data/critique.json",
+      "old": "explanation, which matters when the key comparison turns on a handful of events\",\"Size is the lesion's size at ",
+      "new": "explanation, which matters when the key comparison relies on very few events\",\"Size is the lesion's size at "
+    },
+    {
+      "file": "adenoma/data/critique.json",
+      "old": ", which the authors acknowledge precludes firm conclusions\",\"All included reports were cas",
+      "new": ", which the authors acknowledge prevents firm conclusions\",\"All included reports were cas"
+    },
+    {
+      "file": "adenoma/data/pathway.json",
+      "old": "  },\n   {\n    \"n\": 4,\n    \"q\": \"Does the programme resect every male adenoma irrespective of size, and is expert liver pathology review with sequencing mandatory in every male case?\",\n    \"why\": \"EASL, ACG and the",
+      "new": "  },\n   {\n    \"n\": 4,\n    \"q\": \"Should we recommend resection for men with hepatic adenomas of any size? Should a liver pathologist review every case and include sequencing?\",\n    \"why\": \"EASL, ACG and the"
+    },
+    {
+      "file": "adenoma/data/pathway.json",
+      "old": "\": [\n   {\n    \"n\": 1,\n    \"q\": \"Is MRI with a hepatobiliary contrast agent mandatory before any adenoma is managed as an adenoma, and who may waive it?\",\n    \"why\": \"27% of referred s",
+      "new": "\": [\n   {\n    \"n\": 1,\n    \"q\": \"Should every patient with a suspected hepatic adenoma have MRI with a hepatobiliary contrast agent before treatment or surveillance? Who can decide when to skip MRI?\",\n    \"why\": \"27% of referred s"
+    },
+    {
+      "file": "adenoma/data/pathway.json",
+      "old": "e it does not, it is a proposal for the group to ratify or reject. This version has been revised ",
+      "new": "e it does not, it is a proposal for the team to approve or reject. This version has been revised "
+    },
+    {
+      "file": "adenoma/data/pathway.json",
+      "old": "on and codon matter downstream: the local transplant protocol's molecular route turns on them, and S45 exon 3 is a genuinely ",
+      "new": "on and codon matter downstream: the local transplant team uses the molecular findings to assess eligibility, and S45 exon 3 is a genuinely "
+    },
+    {
+      "file": "nelm/data/critique.json",
+      "old": " a non-temozolomide control arm precludes any definitive conclusion about whether MGMT deficiency i",
+      "new": " a non-temozolomide control arm prevents a firm conclusion about whether MGMT deficiency i"
+    },
+    {
+      "file": "nelm/data/critique.json",
+      "old": "nsplantation figure, in a paper whose own definition of unresectability turns on a predicted perioperative morta",
+      "new": "nsplantation figure, in a paper that defines unresectability based on a predicted perioperative morta"
+    },
+    {
+      "file": "nelm/data/critique.json",
+      "old": "caused that difference, because allocation turned on waiting-list capacity, age and patient refusal rather than disease, the transp",
+      "new": "caused that difference, because treatment assignment depended on waiting-list capacity, age and whether the patient declined rather than disease, the transp"
+    },
+    {
+      "file": "nelm/data/pathway.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "incidental/data/critique.json",
+      "old": "nevaluated\",\"Stage assignment - the hinge on which every management decision turns - is a subjective ultrasound ju",
+      "new": "nevaluated\",\"Stage assignment - which guides every treatment decision - is a subjective ultrasound ju"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "psying an asymptomatic patient. Whether the programme adopts an unvalidated score and a mandatory biopsy for an incidental finding is a decision, not a reading of the guideline.\",\n    \"audit\": \"Patients with i",
+      "new": "psying an asymptomatic patient. The team must decide whether to use the unvalidated score and require a biopsy when the finding is incidental.\",\n    \"audit\": \"Patients with i"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": " criterion for the disorder and makes liver biopsy mandatory for the diagnosis, with adequacy set at 15 mm inc",
+      "new": " criterion for the disorder and requires a liver biopsy for diagnosis, with adequacy set at 15 mm inc"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "wner, edition and date on file; cases managed under the superseded edition after the new one became availa",
+      "new": "wner, edition and date on file; cases managed using the older edition after the new one became availa"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "nion where evidence was absent, and which has been superseded. The 2026 edition was not obtain",
+      "new": "nion where evidence was absent, and which EASL has since updated. The 2026 edition was not obtain"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": " },\n   {\n    \"n\": 15,\n    \"q\": \"Which edition of the EASL vascular-liver guidance governs this pathway, and who obtains and reads the 2026 edition?\",\n    \"why\": \"Everything on thi",
+      "new": " },\n   {\n    \"n\": 15,\n    \"q\": \"Which edition of the EASL guideline on vascular liver disease should we use? Who will obtain and review the 2026 edition?\",\n    \"why\": \"Everything on thi"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "ogy report alone?\",\n    \"why\": \"The ACR Appropriateness Criteria rate it usually appropriate in one of eight variants only. It is not an answer for a sub-centimetre lesion, and per-lesion sensitivity for colorectal liver metastases, 81.4%, is no better than MRI at 80.3%.\",\n    \"audit\": \"PET-CT ordered ",
+      "new": "ogy report alone?\",\n    \"why\": \"The ACR Appropriateness Criteria rate FDG PET-CT as usually appropriate in only one of eight scenarios. FDG PET-CT cannot reliably characterize a lesion smaller than 1 cm. For colorectal liver metastases, the reported sensitivity per lesion was 81.4% for FDG PET-CT and 80.3% for MRI.\",\n    \"audit\": \"PET-CT ordered "
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "% or more of portal tracts, and makes liver biopsy mandatory for the diagnosis. Read what it does not establis",
+      "new": "% or more of portal tracts, and requires a liver biopsy for diagnosis. Read what it does not establis"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "ts generally.\",\n       \"pref\": \"The at-risk liver, where the diagnosis turns on true washout in the portal venous or delayed",
+      "new": "ts generally.\",\n       \"pref\": \"In an at-risk liver, the diagnosis depends on true washout in the portal venous or delayed"
+    },
+    {
+      "file": "incidental/data/pathway.json",
+      "old": "ular-liver-disease guideline is the document that governs them, and it states plainly that cha",
+      "new": "ular-liver-disease guideline is the document that describes the requirements, and it states plainly that cha"
+    },
+    {
+      "file": "hilar/data/critique.json",
+      "old": " -0.22 to 0.99, I-squared 78%); the recommendation rests on two adjusted hazard ratios from",
+      "new": " -0.22 to 0.99, I-squared 78%); the recommendation is based on two adjusted hazard ratios from"
+    },
+    {
+      "file": "hilar/data/critique.json",
+      "old": "e may cause mucosal trauma that precludes adequate macroscopic evaluation\",\"EUS-guided fine-needle aspira",
+      "new": "e may cause mucosal trauma that prevents adequate visual assessment\",\"EUS-guided fine-needle aspira"
+    },
+    {
+      "file": "hilar/data/pathway.json",
+      "old": "mmendation to R1 resection, and the node-positive benefit rests on retrospective meta-analysis.\",\n        \"audit\": \"Registry: ",
+      "new": "mmendation to R1 resection, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.\",\n        \"audit\": \"Registry: "
+    },
+    {
+      "file": "hilar/data/pathway.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "hilar/data/pathway.json",
+      "old": "mmendation to R1 resection, and the node-positive benefit rests on retrospective meta-analysis.\"\n        }\n      ],\n      \"avo",
+      "new": "mmendation to R1 resection, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.\"\n        }\n      ],\n      \"avo"
+    },
+    {
+      "file": "pdac/data/critique.json",
+      "old": "tatus\",\"The single-group design precludes definitive comparison with standard treatment regimen",
+      "new": "tatus\",\"The single-group design prevents a definitive comparison with standard treatment regimen"
+    },
+    {
+      "file": "pdac/data/critique.json",
+      "old": "87% grade 3+ adverse events, so the choice between them turns on tolerability profile and cost - exactly the two things not presented\",\"THE FUNDER PARTICIPATED IN EV",
+      "new": "87% grade 3+ adverse events, so the choice depends on tolerability and cost. The authors reported neither comparison\",\"THE FUNDER PARTICIPATED IN EV"
+    },
+    {
+      "file": "pdac/data/pathway.json",
+      "old": "at experienced US trial centres with a mandatory pancreas-protocol scan within 28 days and formal surgical consultatio",
+      "new": "at experienced US trial centres that required a pancreas-protocol scan within 28 days and formal surgical consultatio"
+    },
+    {
+      "file": "pdac/data/pathway.json",
+      "old": "\n        \"n\": 12,\n        \"q\": \"Who adjudicates the resectability category before it is used to route a patient, given that roughly a third of ",
+      "new": "\n        \"n\": 12,\n        \"q\": \"Who confirms whether the tumor is resectable before the team selects a treatment, given that roughly a third of "
+    },
+    {
+      "file": "pdac/data/pathway.json",
+      "old": "hich regimen?\",\n        \"why\": \"The trials disagree and the page does not resolve them, and the full-text read made the disagreement worse rather than better. <b>No neoadjuvant trial gave it",
+      "new": "hich regimen?\",\n        \"why\": \"The trials reached different conclusions. Differences in the adjuvant treatment patients received after surgery make the results difficult to compare. <b>No neoadjuvant trial gave it"
+    },
+    {
+      "file": "pdac/data/pathway.json",
+      "old": "text read, the need for someone to adjudicate the resectability category, because roughly a third of pat",
+      "new": "text read, the need for someone to confirm whether the tumor is resectable, because roughly a third of pat"
+    },
+    {
+      "file": "icca/data/critique.json",
+      "old": "e comparator group\",\"The design precludes any assessment of how much the FGFR alteration",
+      "new": "e comparator group\",\"The design prevents an assessment of how much the FGFR alteration"
+    },
+    {
+      "file": "icca/data/pathway.json",
+      "old": "\n        \"n\": 15,\n        \"q\": \"Ratify early HAI review, disease-specific selection and",
+      "new": "\n        \"n\": 15,\n        \"q\": \"Approve early HAI review, disease-specific selection and"
+    },
+    {
+      "file": "icca/data/pathway.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "icca/data/pathway.json",
+      "old": "    \"n\": 6,\n        \"q\": \"Which liver-reserve findings preclude resection or each liver-directed treatmen",
+      "new": "    \"n\": 6,\n        \"q\": \"Which findings about liver function rule out resection or each liver-directed treatmen"
+    },
+    {
+      "file": "icca/data/pathway.json",
+      "old": "cs identify as a gap given that the adjuvant recommendation it then makes turns on nodal status; AASLD 2023 likewise makes no s",
+      "new": "cs identify as a gap given that the recommended treatment after surgery depends on whether cancer has spread to the lymph nodes; AASLD 2023 likewise makes no s"
+    },
+    {
+      "file": "icca/data/pathway.json",
+      "old": "ation.\",\n          \"flagnote\": \"Ratify HAI programme capability and patient selection. Evidence",
+      "new": "ation.\",\n          \"flagnote\": \"Confirm that the center can provide HAI and patient selection. Evidence"
+    },
+    {
+      "file": "crlm/data/critique.json",
+      "old": "ain in any quantitative form.\",\"The result is contingent on an organ allocation arrangement rather than on the operation: national organ-sharing organis",
+      "new": "ain in any quantitative form.\",\"The result depends on how the program allocates organs: national organ-sharing organis"
+    },
+    {
+      "file": "crlm/data/critique.json",
+      "old": "of the ten five-year survivors. That makes the result contingent on intensive surveillance and repe",
+      "new": "of the ten five-year survivors. The result therefore depends on intensive surveillance and repe"
+    },
+    {
+      "file": "crlm/data/critique.json",
+      "old": "y endpoint was progression, and whose subsequent interpretation turns on the pattern and timing of progr",
+      "new": "y endpoint was progression, and whose interpretation depends on the pattern and timing of progr"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "\n        \"n\": 19,\n        \"q\": \"Ratify early HAI review, disease-specific selection and",
+      "new": "\n        \"n\": 19,\n        \"q\": \"Approve early HAI review, disease-specific selection and"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ce guideline.\",\n        \"why\": \"This is a draft for multidisciplinary and institutional governance review, not active clinical policy, and the operating measures are grade D by construction.\",\n        \"audit\": \"The 20-case",
+      "new": "ce guideline.\",\n        \"why\": \"The draft still requires multidisciplinary and institutional approval. The proposed operating measures carry grade D because they reflect local consensus.\",\n        \"audit\": \"The 20-case"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "\n        \"n\": 18,\n        \"q\": \"Pilot for 90 days, audit 20 consecutive cases, then revise before approval as a clinical practice guideline.\",\n        \"why\": \"The draft sti",
+      "new": "\n        \"n\": 18,\n        \"q\": \"Should the program run a 90-day pilot, audit 20 consecutive cases and revise the draft before seeking approval as a clinical practice guideline?\",\n        \"why\": \"The draft sti"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ave their own CEA requirements. NLRB progression criteria govern exception review; RECIST 1.1 describes the clinical treatment response.\",\n        \"audit\": \"CEA, reques",
+      "new": "ave their own CEA requirements. Use NLRB progression criteria for exception review. Use RECIST 1.1 to assess treatment response.\",\n        \"audit\": \"CEA, reques"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": " the ambiguous instruction that the strictest criterion always governs without allowing a local consen",
+      "new": " the ambiguous instruction that the team always applies the strictest criterion without allowing a local consen"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ence based.\",\n        \"audit\": \"Mandatory registry recording whether criteria were met or exceeded, recurrence site and post-recurrence survival.\"\n      },\n      {\n        \"n\": ",
+      "new": "ence based.\",\n        \"audit\": \"For each patient, record whether the patient met or exceeded the criteria, where the cancer recurred and how long the patient survived after recurrence.\"\n      },\n      {\n        \"n\": "
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "{\n        \"n\": 4,\n        \"q\": \"Ratify the written liver transplant protocol for CRLM: eligibility,",
+      "new": "{\n        \"n\": 4,\n        \"q\": \"Approve the written liver transplant protocol for CRLM: eligibility,"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ording. The roadmap's rule that the stricter governs is a defensible institutional c",
+      "new": "ording. The roadmap's rule that the stricter requirement applies is a defensible institutional c"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "interval was derived or tested. Selection turns on regimen, tempo of response, pat",
+      "new": "interval was derived or tested. Patient selection depends on regimen, tempo of response, pat"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": " local boards thought eligible. Selection turns on the Oslo score, CEA, largest le",
+      "new": " local boards thought eligible. Patient selection depends on the Oslo score, CEA, largest le"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ere all left to local practice. Selection turns on remnant volume, biology, fitnes",
+      "new": "ere all left to local practice. Patient selection depends on remnant volume, biology, fitnes"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": " position or achievable margin. Selection turns on lesion size and location, achie",
+      "new": " position or achievable margin. Patient selection depends on lesion size and location, achie"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "eved on systemic therapy alone. Selection turns on liver-dominant burden, arterial",
+      "new": "eved on systemic therapy alone. Patient selection depends on liver-dominant burden, arterial"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "tution's own protocol conflict, the stricter governs. Apply the request-specific NLR",
+      "new": "tution's own protocol conflict, the stricter requirement applies. Apply the request-specific NLR"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "ote\": \"Interventional radiology must ratify that transarterial therapy is labelled regional control rather than clearance and is no",
+      "new": "ote\": \"Interventional radiology must agree to describe transarterial therapy as regional control rather than clearance and is no"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "tution's own protocol conflict, the stricter governs; the local decisions still open",
+      "new": "tution's own protocol conflict, the stricter requirement applies; the local decisions still open"
+    },
+    {
+      "file": "crlm/data/pathway.json",
+      "old": "\"flagnote\": \"Colorectal surgery must ratify the criteria for simultaneous versus liver-first, and the pelvic radiotherapy sc",
+      "new": "\"flagnote\": \"Colorectal surgery must agree on the criteria for simultaneous surgery versus a liver-first approach, and the pelvic radiotherapy sc"
+    },
+    {
+      "file": "ampullary/data/critique.json",
+      "old": "screpancy is small but it means two different models or datasets were in play and neither is identified\",\"The central finding - recurre",
+      "new": "screpancy is small but it means the authors used two different models or datasets without identifying either one\",\"The central finding - recurre"
+    },
+    {
+      "file": "ampullary/data/critique.json",
+      "old": "igher nodal metastasis risk and the whole clinical question turns on that split\",\"Nodal status is unknown for t",
+      "new": "igher nodal metastasis risk and the distinction between T1a and T1b affects treatment\",\"Nodal status is unknown for t"
+    },
+    {
+      "file": "ampullary/data/pathway.json",
+      "old": " the honest reason to continue. The ten-year argument rests on one patient recurring at 9.75 years in a cohort whose mean follow-u",
+      "new": " the honest reason to continue. The evidence for ten years of surveillance comes from one recurrence at 9.75 years in a cohort whose mean follow-u"
+    },
+    {
+      "file": "ampullary/data/pathway.json",
+      "old": "ents. It never reports T stage, which is the variable the whole question turns on, since T1b carries a substantially hig",
+      "new": "ents. It never reports T stage, which matters because T1b carries a substantially hig"
+    },
+    {
+      "file": "ampullary/data/pathway.json",
+      "old": "small discrepancy, but it means two models were in play and neither is identified. Rx behaved almost identically ",
+      "new": "small discrepancy, but it means the authors used two models without identifying either one. Rx behaved almost identically "
+    },
+    {
+      "file": "pnet/data/pathway.json",
+      "old": "hen it is missed?\",\n    \"why\": \"Not an evidence question. The entire safety case for observation rests on detecting growth, and in ASPEN preference accounted for many upfront operations; crossover from surveillance was mostly prompted by progression, so preference must not be described as the cause of most surveillance failures. Unowned surveillance converts into an unplanned operation.\",\n    \"audit\": \"Audit: surveill",
+      "new": "hen it is missed?\",\n    \"why\": \"Safe surveillance requires a team that follows patients and detects tumor growth. In ASPEN, patient preference explained many initial operations. Most patients who switched from surveillance to surgery did so because the disease progressed.\",\n    \"audit\": \"Audit: surveill"
+    },
+    {
+      "file": "pnet/data/pathway.json",
+      "old": " access or treatment selection. It does not validate a race-specific threshold, and NCCN does not change its algorithm on this basis. Equity and outcome monitoring a",
+      "new": " access or treatment selection. The observed association does not establish a race-specific threshold for surgery. NCCN does not change the treatment algorithm on the basis of race. Equity and outcome monitoring a"
+    },
+    {
+      "file": "pnet/data/pathway.json",
+      "old": "unctional tumour?\",\n    \"why\": \"ASPEN's authors state that surgery is always mandatory with a dilated main pancreatic duct and ENETS 2023 strongly recommends it; NCCN does not list duct dilatation as a resection trigger anywhere. The supporting evidence is asso",
+      "new": "unctional tumour?\",\n    \"why\": \"The ASPEN authors recommend surgery for all patients with a dilated main pancreatic duct. ENETS 2023 strongly recommends surgery in this setting. NCCN does not list duct dilation as an indication for resection. The supporting evidence is asso"
+    },
+    {
+      "file": "pnet/data/pathway.json",
+      "old": "tional on this pathway, because grade and receptor status are what the decision points turn on. Owners: specialty leads.\",\n   ",
+      "new": "tional on this pathway, because grade and receptor status guide treatment. Owners: specialty leads.\",\n   "
+    },
+    {
+      "file": "hcc/data/critique.json",
+      "old": "observer data, in a study where the clinical decision turns on a few mmHg either side of the cut-point\",\n      \"Decompensation was ass",
+      "new": "observer data, in a study where a difference of a few mmHg near the threshold could change the treatment recommendation\",\n      \"Decompensation was ass"
+    },
+    {
+      "file": "hcc/data/critique.json",
+      "old": "criteria. In the United States, OPTN Policy 9.5.I.iv governs standard HCC exception priority. If AFP ever exceeded 1,000, a ",
+      "new": "criteria. In the United States, OPTN Policy 9.5.I.iv sets the AFP requirements for a standard HCC exception. If AFP ever exceeded 1,000, a "
+    },
+    {
+      "file": "pcyst/data/critique.json",
+      "old": "veillance schedule, and its key subgroup claims rest on single-digit event counts.\",\"fu",
+      "new": "veillance schedule, and its key subgroup results reflect single-digit event counts.\",\"fu"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "in none of the four guidelines, its superiority claim over aspiration rests on two retrospective within-patient comparisons with an odds ratio spanning 1.1",
+      "new": "in none of the four guidelines, the claim that it outperforms aspiration is based on two retrospective comparisons in the same patients with an odds ratio spanning 1.1"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "on for mucinous cystic neoplasm rests on an absence of events in a 90-patient series and a 344-case review. Against that, ACG asks for yea",
+      "new": "on for mucinous cystic neoplasm is based on the absence of events in a 90-patient series and a review of 344 cases. Against that, ACG asks for yea"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "revise on different cycles, and this page is a first draft with no ratified roadmap behind it.\",\n    \"audit\": \"Named owner, wi",
+      "new": "revise on different cycles, and the team has yet to approve this draft roadmap.\",\n    \"audit\": \"Named owner, wi"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "  },\n   {\n    \"n\": 9,\n    \"q\": \"What happens to high-grade dysplasia at the duct margin when clearing it requires a total pancreatectomy?\",\n    \"why\": \"Kyoto 2024 recomm",
+      "new": "  },\n   {\n    \"n\": 9,\n    \"q\": \"If the frozen section shows high-grade dysplasia at the duct margin, should the surgeon proceed to total pancreatectomy when no smaller resection can clear the margin?\",\n    \"why\": \"Kyoto 2024 recomm"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "  },\n   {\n    \"n\": 6,\n    \"q\": \"Cyst fluid panel: does glucose replace CEA as first-line, is cytology mandatory on every aspirate, and is molecular testing offered and funded?\",\n    \"why\": \"Glucose outperfor",
+      "new": "  },\n   {\n    \"n\": 6,\n    \"q\": \"Should we test cyst fluid for glucose first instead of CEA? Should we send every aspirate for cytology? Will we offer and fund molecular testing?\",\n    \"why\": \"Glucose outperfor"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": "t point in one referral cohort; the age-and-size rule rests on two and three cancers with confidence intervals compa",
+      "new": "t point in one referral cohort; the age and size thresholds are based on two and three cancers with confidence intervals compa"
+    },
+    {
+      "file": "pcyst/data/pathway.json",
+      "old": " hazard ratio looks afterwards. There are now four definitions in play, not three: Kyoto 2.5 mm per year, ACG more",
+      "new": " hazard ratio looks afterwards. Four definitions are currently used. Kyoto 2.5 mm per year, ACG more"
+    },
+    {
+      "file": "chcca/data/critique.json",
+      "old": "group data\",\n      \"Challenging guidelines that mandate routine lymphadenectomy on the basis of",
+      "new": "group data\",\n      \"Challenging guidelines that require routine lymphadenectomy on the basis of"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": " and who owns it?\",\n    \"why\": \"Unlike the five existing disease pages, this one has no ratified roadmap behind it. The only local source is a tran",
+      "new": " and who owns it?\",\n    \"why\": \"The team has yet to approve a roadmap for this disease. The only local source is a tran"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "rted in 25–35% of cHCC-CCA, and the iCCA guideline that governs the staging system carries out a porta hepatis dis",
+      "new": "rted in 25–35% of cHCC-CCA, and the iCCA guideline that defines the staging system carries out a porta hepatis dis"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "y then mandatory?\",\n    \"why\": \"This is where the disease is won or lost. NCCN already names raised CA 19",
+      "new": "y then mandatory?\",\n    \"why\": \"The imaging findings and tumor markers help the team decide whether to request a biopsy. NCCN already names raised CA 19"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "  },\n   {\n    \"n\": 3,\n    \"q\": \"What triggers the cHCC-CCA question in a patient submitted as hepatocellular carcinoma — and is a biopsy then mandatory?\",\n    \"why\": \"The imaging findi",
+      "new": "  },\n   {\n    \"n\": 3,\n    \"q\": \"Which findings suggest combined HCC–CCA in a patient referred with HCC? Do we need a biopsy in that situation?\",\n    \"why\": \"The imaging findi"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "dence question.\",\n    \"audit\": \"Registry mandatory if the pathway stays open: every recipient including explant-diagnosed cases, with recurrence, graft and patient survival, reported against the programme's own matched HCC recipients.\"\n   },\n   {\n    \"n\": 2,\n    \"q\"",
+      "new": "dence question.\",\n    \"audit\": \"If the pathway stays open, enter every recipient in the registry, including patients diagnosed on explant pathology. Compare recurrence, graft survival and patient survival with the same outcomes in matched HCC recipients at our center.\"\n   },\n   {\n    \"n\": 2,\n    \"q\""
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "s cancer. The OPTN review-board pathway that now governs the exception request requires biopsy-proven mixed HC",
+      "new": "s cancer. The OPTN review-board pathway for the exception request requires biopsy-proven mixed HC"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "t denominator. The threshold is the one that governs the submission, so the page applies it. It is ",
+      "new": "t denominator. The threshold is the one the team must use for the request, so the page applies it. It is "
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "paper does not report how many. Any local rule that turns on radiological Milan should be written knowing that ",
+      "new": "paper does not report how many. Any local rule that uses imaging to assess the Milan criteria should be written knowing that "
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "four are not the same criteria, the one that governs the allocation request is the first, and none of them ",
+      "new": "four are not the same criteria, the one the team must use for the allocation request is the first, and none of them "
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "e pattern, and concordance with the iCCA guideline that governs the staging system. The mapping study it leans on ",
+      "new": "e pattern, and concordance with the iCCA guideline that defines the staging system. The mapping study it leans on "
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "nce was nodal.\",\n     \"avoid\": \"Do not make the dissection contingent on how the tumour looks: the whole problem of this asse",
+      "new": "nce was nodal.\",\n     \"avoid\": \"Do not decide whether to perform the dissection based on the tumor’s appearance alone: the whole problem of this asse"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "dules.\"\n    },\n    {\n     \"t\": \"If the transplant pathway is in play, tissue is mandatory, not optional — the OPTN review-board criteria require biopsy-proven mixed HCC-iCCA, and the transperitoneal-route prohibition you apply in perihilar disease does not carry over here.\",\n     \"l\": \"Standard\",\n     \"g",
+      "new": "dules.\"\n    },\n    {\n     \"t\": \"If the team is considering transplantation, obtain a tissue diagnosis. The OPTN review board requires biopsy confirmation of mixed HCC-iCCA. The restriction on transperitoneal biopsy for perihilar disease does not apply to mixed HCC-iCCA.\",\n     \"l\": \"Standard\",\n     \"g"
+    },
+    {
+      "file": "chcca/data/pathway.json",
+      "old": "meets imaging criteria for HCC. That footnote is the practical trigger this assessment turns on. What the marker work cannot do ",
+      "new": "meets imaging criteria for HCC. The footnote explains when to consider a biopsy. What the marker work cannot do "
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "Pan 2024</a></p>\n<p><b>Transplant.</b> Refer early for individual transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after r",
+      "new": "Pan 2024</a></p>\n<p><b>Transplant.</b> Refer early for individual transplant assessment. Rupture usually rules out HCC exception points under NLRB guidance. Selected candidates with at least 12 months of documented stability after r"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "asive tests may not apply.\",\n  \"Whether the resection decision actually turns on portal pressure, in which case measure HVPG; aetiology and BMI; whether a shunt reflects current or historical physiology.\",\n  \"Proportion of resection de",
+      "new": "asive tests may not apply.\",\n  \"Measure HVPG if the result could change whether you recommend resection. Consider the cause of liver disease, the patient’s BMI and whether a shunt reflects current or previous portal hypertension.\",\n  \"Proportion of resection de"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "th><th>Comparative evidence and what governs selection</th></tr></thead><tbody id=\"loc",
+      "new": "th><th>Comparative evidence and how to choose treatment</th></tr></thead><tbody id=\"loc"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": " transplant assessment. Rupture generally precludes HCC exception points under NLRB guidance. Selected c",
+      "new": " transplant assessment. Rupture usually rules out HCC exception points under NLRB guidance. Selected c"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "4px\"><b>Unresolved locally.</b> Whether a large spontaneous shunt can decompress the portal system enough to lower measured HVPG is a physiological concern raised in practice that this roadmap has not verified against a primary source. Hepatology should rule on it before a sub-10 value is treated as reassuring.</div>\n</div>\n<div class=\"card\">",
+      "new": "4px\"><b>Unresolved locally.</b> If imaging shows a large spontaneous portosystemic shunt, ask hepatology whether an HVPG below 10 mmHg reliably reflects portal pressure. The team has not yet verified whether a large shunt can lower HVPG enough to affect the surgical decision.</div>\n</div>\n<div class=\"card\">"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "ent 1.23, weak recommendation). Useful where HVPG is unavailable or declined — measure HVPG when the resection decision turns on it. <span class=\"flag\">EXPERTISE</s",
+      "new": "ent 1.23, weak recommendation). Use noninvasive tests if HVPG measurement is unavailable or the patient declines it. Measure HVPG if the result could change the recommendation for resection. <span class=\"flag\">EXPERTISE</s"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "</td><td>HVPG ≥10 mmHg.</td><td>Defines CSPH. BCLC states HVPG remains the gold standard; non-invasive tools may rule it in or out. Measure it when the decision turns on it.</td></tr>\n   <tr><td><b>Specifi",
+      "new": "</td><td>HVPG ≥10 mmHg.</td><td>BCLC identifies HVPG as the reference test for CSPH. Noninvasive tests can help identify or exclude CSPH. Measure the hepatic venous pressure gradient (HVPG) if the result could change whether you recommend liver resection.</td></tr>\n   <tr><td><b>Specifi"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "h. Agree on when to restage and what would preclude surgery. If transplantation remains pla",
+      "new": "h. Agree on when to restage and which findings would rule out surgery. If transplantation remains pla"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "ew from 6 statements to 34, and the ratification list from 9 items to 20. Nothing was",
+      "new": "ew from 6 statements to 34, and the list of decisions awaiting approval from 9 items to 20. Nothing was"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": " 10 and 12 of the roadmap, plus the ratification list. These are stakeholder-derived ",
+      "new": " 10 and 12 of the roadmap, plus the list of decisions awaiting approval. These are stakeholder-derived "
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "known</th><th style=\"width:26%\">Variables that should govern selection</th><th style=\"width:20%\">Track",
+      "new": "known</th><th style=\"width:26%\">Factors to consider when choosing treatment</th><th style=\"width:20%\">Track"
+    },
+    {
+      "file": "assets/contextual-copy.js",
+      "old": "standard/1\": {\n      \"source\": \"If the transplant pathway is in play, tissue is mandatory, not optional — the OPTN review-board criteria require biopsy-proven mixed HCC-iCCA, and the transperitoneal-route prohibition you apply in perihilar disease does not carry over here.\",\n      \"concise\": \"Transplant ",
+      "new": "standard/1\": {\n      \"source\": \"If the team is considering transplantation, obtain a tissue diagnosis. The OPTN review board requires biopsy confirmation of mixed HCC-iCCA. The restriction on transperitoneal biopsy for perihilar disease does not apply to mixed HCC-iCCA.\",\n      \"concise\": \"Transplant "
+    },
+    {
+      "file": "assets/compact-evidence-data.js",
+      "old": "ogically, rarely confirmed; key subgroup claims rest on single-digit event counts\"},\"25",
+      "new": "ogically, rarely confirmed; key subgroup results reflect single-digit event counts\"},\"25"
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": "ted recommendations; optimistic comparative language rests on selected series.\",\n      \"locator\": \"Table 3 ke",
+      "new": "ted recommendations; optimistic comparisons are based on selected case series.\",\n      \"locator\": \"Table 3 ke"
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": "ransplantation and total grafts used. Record recurrence site, salvage treatment, time off systemic therapy, functional recovery and quality of life, not survival alone.\",\n     \"Before a transplanting study opens, biostatistics and the independent safety board must approve indication-specific monitoring, evaluable denominators, pause authority and reopening criteria. ALLOC-B4 now proposes explicit initial-cohort review triggers for ratification; they are not validated efficacy/futility boundaries. No universal cross-cancer five-year survival cutoff is adopted.\",\n     \"Use a contemporary comparator with the same eligibility and time zero. Account for the interval needed to survive to transplantation, crossover, competing risks and overlapping study cohorts. A nonsignificant difference is not proof of equivalence.\"\n    ],\n    \"locator\": \"High-risk pathway docu",
+      "new": "ransplantation and total grafts used. Record recurrence site, salvage treatment, time off systemic therapy, functional recovery and quality of life, not survival alone.\",\n     \"Before a transplanting study opens, biostatistics and the independent safety board must approve indication-specific monitoring, evaluable denominators, pause authority and reopening criteria. ALLOC-B4 now proposes explicit initial-cohort review criteria for the team to review and approve; they are not validated efficacy/futility boundaries. No universal cross-cancer five-year survival cutoff is adopted.\",\n     \"Use a contemporary comparator with the same eligibility and time zero. Account for the interval needed to survive to transplantation, crossover, competing risks and overlapping study cohorts. A nonsignificant difference is not proof of equivalence.\"\n    ],\n    \"locator\": \"High-risk pathway docu"
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": "trol-clock\",\n      \"question\": \"Which observation window governs: trial, consensus or NLRB?\",\n      \"resolved\": false,\n    ",
+      "new": "trol-clock\",\n      \"question\": \"Which observation period should the team use for this decision? The trial, consensus recommendations and NLRB guidance specify different intervals.\",\n      \"resolved\": false,\n    "
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": "n, infection, arterial and biliary complications, graft loss, retransplantation and total grafts used. Record recurrence site, salvage treatment, time off systemic therapy, functional recovery and quality of life, not survival alone.\",\n     \"Before a transplanting study opens, biostatistics and the independent safety board must approve indication-specific monitoring, evaluable denominators, pause authority and reopening criteria. ALLOC-B4 now proposes explicit initial-cohort review triggers for ratification; they are not validated efficacy/futility boundaries. No universal cross-cancer five-year survival cutoff is adopted.\",\n     \"Use a contemporary comparator with the same eligibility and time zero. Account for the interval needed to survive to transplantation, crossover, competing risks and overlapping study cohorts. A nonsignificant difference is not proof of equivalence.\"\n    ],\n    \"locator\": \"Standard pathway document §5 Waitlist Management (last bullet); High-risk pathway docum",
+      "new": "n, infection, arterial and biliary complications, graft loss, retransplantation and total grafts used. Record recurrence site, salvage treatment, time off systemic therapy, functional recovery and quality of life, not survival alone.\",\n     \"Before a transplanting study opens, biostatistics and the independent safety board must approve indication-specific monitoring, evaluable denominators, pause authority and reopening criteria. ALLOC-B4 now proposes explicit initial-cohort review criteria for the team to review and approve; they are not validated efficacy/futility boundaries. No universal cross-cancer five-year survival cutoff is adopted.\",\n     \"Use a contemporary comparator with the same eligibility and time zero. Account for the interval needed to survive to transplantation, crossover, competing risks and overlapping study cohorts. A nonsignificant difference is not proof of equivalence.\"\n    ],\n    \"locator\": \"Standard pathway document §5 Waitlist Management (last bullet); High-risk pathway docum"
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": " explicit initial-cohort review triggers for ratification; they are not validated efficac",
+      "new": " explicit initial-cohort review criteria for the team to review and approve; they are not validated efficac"
+    },
+    {
+      "file": "transplant/assets/pathway-sections.json",
+      "old": "h. Agree on when to restage and what would preclude surgery. If transplantation remains pla",
+      "new": "h. Agree on when to restage and which findings would rule out surgery. If transplantation remains pla"
+    },
+    {
+      "file": "lrt/matrix.json",
+      "old": "dvantage; drainage and organ-at-risk constraints govern feasibility.\",\n          \"ev\": [\n          ",
+      "new": "dvantage; drainage and organ-at-risk limits determine whether treatment is feasible.\",\n          \"ev\": [\n          "
+    },
+    {
+      "file": "lrt/comparisons.json",
+      "old": "dvantage; drainage and organ-at-risk constraints govern feasibility.\",\n      \"result\": \"ASCO 2024 a",
+      "new": "dvantage; drainage and organ-at-risk limits determine whether treatment is feasible.\",\n      \"result\": \"ASCO 2024 a"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": " and the independent board must ratify or replace them with indication-specific rules, denominators, pause auth",
+      "new": " and the independent board must approve the proposed limits or replace them with disease-specific rules, denominators, pause auth"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "ct; complete PDF requested.\"\n          },\n          {\n            \"key\": \"optn\",\n            \"design_population\": \"Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026.\",\n            \"selection\": \"Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.\",\n            \"results\": \"Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.\",\n            \"limits\": \"A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.\",\n            \"locator\": \"Policies 9, 14.2–14.4 and 18; current official PDF.\"\n     ",
+      "new": "ct; complete PDF requested.\"\n          },\n          {\n            \"key\": \"optn\",\n            \"design_population\": \"Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026.\",\n            \"selection\": \"Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.\",\n            \"results\": \"Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.\",\n            \"limits\": \"A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.\",\n            \"locator\": \"Policies 9, 14.2–14.4 and 18; current official PDF.\"\n     "
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "spect-for-persons sections.\"\n          },\n          {\n            \"key\": \"optn\",\n            \"design_population\": \"Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026.\",\n            \"selection\": \"Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.\",\n            \"results\": \"Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.\",\n            \"limits\": \"A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.\",\n            \"locator\": \"Policies 9, 14.2–14.4 and 18; current official PDF.\"\n     ",
+      "new": "spect-for-persons sections.\"\n          },\n          {\n            \"key\": \"optn\",\n            \"design_population\": \"Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026.\",\n            \"selection\": \"Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.\",\n            \"results\": \"Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.\",\n            \"limits\": \"A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.\",\n            \"locator\": \"Policies 9, 14.2–14.4 and 18; current official PDF.\"\n     "
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "ions.\",\n            \"results\": \"Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/cons",
+      "new": "ions.\",\n            \"results\": \"Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/cons"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "ted recommendations; optimistic comparative language rests on selected series.\",\n                \"locator\": \"",
+      "new": "ted recommendations; optimistic comparisons are based on selected case series.\",\n                \"locator\": \""
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "iew.\",\n          \"allocation\": \"This is a proposed clinical timing choice, not an added NLRB exception requirement. Standard HEHE protocol content is not rewritten in this edition.\",\n          \"references\": [\n   ",
+      "new": "iew.\",\n          \"allocation\": \"The proposed observation period would guide the clinical team’s decision about when to list a patient. The NLRB does not require this additional observation period for exception review. The standard HEHE protocol remains unchanged.\",\n          \"references\": [\n   "
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "ted cutoff. Continued stability does not mandate LT: reassess resection, symptom bu",
+      "new": "ted cutoff. Continued stability does not mean the patient must receive a transplant: reassess resection, symptom bu"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "a.\",\n                \"limits\": \"Governs MELD-exception review, not clinical suitability or living-donor eligibility.\",\n",
+      "new": "a.\",\n                \"limits\": \"The guidance addresses MELD exception review. The transplant team assesses clinical suitability or living-donor eligibility.\",\n"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "eet the CRLM exception pathway. Obtain case-specific clinical and allocation adjudication.\",\n          \"references\": [\n   ",
+      "new": "eet the CRLM exception pathway. Ask the transplant team to assess clinical eligibility and request a separate allocation review for this patient.\",\n          \"references\": [\n   "
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "tation; liver reserve; separate adjudication of NED versus suspicious residual sites.\",\n          \"allocation\"",
+      "new": "tation; liver reserve; separate review to distinguish no evidence of disease from suspected residual sites.\",\n          \"allocation\""
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": " used independent adjudication. The HAIP series shows that a subset labelled transplant-like can convert, but does not prove mandatory HAIP or equal survival. Long-term SECA-II supports dura",
+      "new": " used independent adjudication. Some patients who resembled transplant candidates became eligible for resection after HAIP. The study cannot establish equal survival or show that every patient needs HAIP. Long-term SECA-II supports dura"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "c clearance cannot be achieved. TransMet excluded equivocal unresectability and used independent adjudication. Some patients who resembled tra",
+      "new": "c clearance cannot be achieved. TransMet required independent review and excluded patients when resectability was uncertain. Some patients who resembled tra"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "AI conversion when appropriate; do not mandate HAI treatment for every patient.\"\n          ],\n          \"tests",
+      "new": "AI conversion when appropriate; do not require every patient to receive HAI.\"\n          ],\n          \"tests"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "ion\": \"Consecutive EUS staging; malignant regional nodes preclude resection or transplantation at this centre.\",\n                \"results\": \"",
+      "new": "ion\": \"Consecutive EUS staging; the center does not offer resection or transplantation to patients with confirmed regional lymph node metastases.\",\n                \"results\": \""
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "nefit. Unresolved lung, bone or nodal findings require adjudication before activation.\",\n            \"certainty\": \"Ve",
+      "new": "nefit. Unresolved lung, bone or nodal findings require review before the team activates the patient on the waiting list.\",\n            \"certainty\": \"Ve"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "nse.\",\n          \"allocation\": \"This is the advanced-study clock; do not substitute it for the separate small-cirrhotic NLRB observation/exception requirements.\",\n          \"references\": [\n   ",
+      "new": "nse.\",\n          \"allocation\": \"The proposed six-month period of disease control applies to the advanced iCCA study. For a patient with cirrhosis and a small iCCA, use the separate NLRB observation and exception criteria.\",\n          \"references\": [\n   "
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "nd systemic staging; RECIST and multidisciplinary adjudication; CA19-9 in obstruction context;",
+      "new": "nd systemic staging; RECIST and multidisciplinary review; CA19-9 in obstruction context;"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "tocol including NAT/staging but does not mandate a particular radiation dose. STUDY: SBRT 50–60 Gy/3–5 fract",
+      "new": "tocol including NAT/staging but does not specify a required radiation dose. STUDY: SBRT 50–60 Gy/3–5 fract"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": ": \"NLRB guidance says prior ICI does not itself preclude exception consideration. That allocation statement does",
+      "new": ": \"NLRB guidance says prior ICI alone does not rule out consideration for an exception. That allocation statement does"
+    },
+    {
+      "file": "tools/decision_assistant_source/high_risk_data.json",
+      "old": "s after prolonged stability but does not mandate clinical acceptance or convert main-trunk/hepatic-v",
+      "new": "s after prolonged stability but does not require the transplant team to accept the patient or convert main-trunk/hepatic-v"
+    },
+    {
+      "file": "tools/compact_evidence_source.json",
+      "old": "criteria. In the United States, OPTN Policy 9.5.I.iv governs standard HCC exception priority. If AFP ever exceeded 1,000, a ",
+      "new": "criteria. In the United States, OPTN Policy 9.5.I.iv sets the AFP requirements for a standard HCC exception. If AFP ever exceeded 1,000, a "
+    },
+    {
+      "file": "tools/compact_evidence_source.json",
+      "old": "ogically, rarely confirmed; key subgroup claims rest on single-digit event counts\",\n   ",
+      "new": "ogically, rarely confirmed; key subgroup results reflect single-digit event counts\",\n   "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pnet.json",
+      "old": " carefully…'\",\n   \"rationale\": \"Not an evidence question. The entire safety case for observation rests on detecting growth, and in ASPEN preference accounted for many upfront operations; crossover from surveillance was mostly prompted by progression, so preference must not be described as the cause of most surveillance failures. Unowned surveillance converts into an unplanned operation.\",\n   \"audit\": \"Audit: surveilla",
+      "new": " carefully…'\",\n   \"rationale\": \"Safe surveillance requires a team that follows patients and detects tumor growth. In ASPEN, patient preference explained many initial operations. Most patients who switched from surveillance to surgery did so because the disease progressed.\",\n   \"audit\": \"Audit: surveilla"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pnet.json",
+      "old": " access or treatment selection. It does not validate a race-specific threshold, and NCCN does not change its algorithm on this basis. Equity and outcome monitoring a",
+      "new": " access or treatment selection. The observed association does not establish a race-specific threshold for surgery. NCCN does not change the treatment algorithm on the basis of race. Equity and outcome monitoring a"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pnet.json",
+      "old": "e…' · caveat\",\n   \"rationale\": \"ASPEN's authors state that surgery is always mandatory with a dilated main pancreatic duct and ENETS 2023 strongly recommends it; NCCN does not list duct dilatation as a resection trigger anywhere. The supporting evidence is asso",
+      "new": "e…' · caveat\",\n   \"rationale\": \"The ASPEN authors recommend surgery for all patients with a dilated main pancreatic duct. ENETS 2023 strongly recommends surgery in this setting. NCCN does not list duct dilation as an indication for resection. The supporting evidence is asso"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "in none of the four guidelines, its superiority claim over aspiration rests on two retrospective within-patient comparisons with an odds ratio spanning 1.1",
+      "new": "in none of the four guidelines, the claim that it outperforms aspiration is based on two retrospective comparisons in the same patients with an odds ratio spanning 1.1"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "on for mucinous cystic neoplasm rests on an absence of events in a 90-patient series and a 344-case review. Against that, ACG asks for yea",
+      "new": "on for mucinous cystic neoplasm is based on the absence of events in a 90-patient series and a review of 344 cases. Against that, ACG asks for yea"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "ion made on a high-risk stigma. Whether a local 'suspicious' alone mandates surgery, and the named cytopathology arrangement and vocabulary, are left to the programme.\",\n   \"proposal_locator\": \"Gate ",
+      "new": "ion made on a high-risk stigma. The team must decide whether a local cytology report of ‘suspicious’ is enough to recommend surgery, who will review the sample and which reporting terms to use.\",\n   \"proposal_locator\": \"Gate "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "revise on different cycles, and this page is a first draft with no ratified roadmap behind it.\",\n   \"audit\": \"Named owner, wit",
+      "new": "revise on different cycles, and the team has yet to approve this draft roadmap.\",\n   \"audit\": \"Named owner, wit"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "D9\",\n   \"n\": 9,\n   \"question\": \"What happens to high-grade dysplasia at the duct margin when clearing it requires a total pancreatectomy?\",\n   \"kind\": \"clinical\",\n   \"de",
+      "new": "D9\",\n   \"n\": 9,\n   \"question\": \"If the frozen section shows high-grade dysplasia at the duct margin, should the surgeon proceed to total pancreatectomy when no smaller resection can clear the margin?\",\n   \"kind\": \"clinical\",\n   \"de"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "'s choice depends on certainty. A mandatory policy remains the programme's call.\",\n   \"proposal_locator\": \"Gate ",
+      "new": "'s choice depends on certainty. The team still needs to decide whether to require EUS in every case.\",\n   \"proposal_locator\": \"Gate "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "D6\",\n   \"n\": 6,\n   \"question\": \"Cyst fluid panel: does glucose replace CEA as first-line, is cytology mandatory on every aspirate, and is molecular testing offered and funded?\",\n   \"kind\": \"clinical\",\n   \"de",
+      "new": "D6\",\n   \"n\": 6,\n   \"question\": \"Should we test cyst fluid for glucose first instead of CEA? Should we send every aspirate for cytology? Will we offer and fund molecular testing?\",\n   \"kind\": \"clinical\",\n   \"de"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "er 40 mm without risk features; Kyoto 2024 does not adjudicate, and the roadmap calls this the",
+      "new": "er 40 mm without risk features; the Kyoto 2024 guideline does not resolve the disagreement, and the roadmap calls this the"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pcyst.json",
+      "old": "t point in one referral cohort; the age-and-size rule rests on two and three cancers with confidence intervals compa",
+      "new": "t point in one referral cohort; the age and size thresholds are based on two and three cancers with confidence intervals compa"
+    },
+    {
+      "file": "tools/consensus_source/high_risk_questions.json",
+      "old": " },\n \"HCA-B1\": {\n  \"question\": \"Which of the four guidance routes is actually being invoked?\",\n  \"group\": \"HCA\",\n  \"source_p",
+      "new": " },\n \"HCA-B1\": {\n  \"question\": \"Which of the four routes in the NLRB guidance supports an exception request for a patient with hepatocellular adenoma?\",\n  \"group\": \"HCA\",\n  \"source_p"
+    },
+    {
+      "file": "tools/consensus_source/high_risk_questions.json",
+      "old": "},\n \"iCCA-B2\": {\n  \"question\": \"What does sustained control have to prove before transplant activation?\",\n  \"group\": \"iCCA\",\n  \"source_",
+      "new": "},\n \"iCCA-B2\": {\n  \"question\": \"How long must the cancer remain controlled before the transplant team can activate the patient on the waiting list?\",\n  \"group\": \"iCCA\",\n  \"source_"
+    },
+    {
+      "file": "tools/consensus_source/high_risk_questions.json",
+      "old": "},\n \"pCCA-B1\": {\n  \"question\": \"Size, prior biopsy and prior nodes: one exclusion or separate research strata?\",\n  \"group\": \"pCCA\",\n  \"source_",
+      "new": "},\n \"pCCA-B1\": {\n  \"question\": \"Should the research protocol assess tumor size, prior biopsy and previous nodal involvement separately or group all three findings under a single exclusion?\",\n  \"group\": \"pCCA\",\n  \"source_"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_nelm.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_nelm.json",
+      "old": ", tracked on the dashboard, and ratify the documented institutional positions; the owner and cycle are not y",
+      "new": ", tracked on the dashboard, and approve the center’s written recommendations; the owner and cycle are not y"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_nelm.json",
+      "old": "ep before PRRT remains open for local ratification.\",\n   \"proposal_locator\": \"Gate",
+      "new": "ep before PRRT remains open for local approval.\",\n   \"proposal_locator\": \"Gate"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "9\",\n   \"n\": 19,\n   \"question\": \"Ratify early HAI review, disease-specific selection and",
+      "new": "9\",\n   \"n\": 19,\n   \"question\": \"Approve early HAI review, disease-specific selection and"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "he dashboard\",\n   \"rationale\": \"This is a draft for multidisciplinary and institutional governance review, not active clinical policy, and the operating measures are grade D by construction.\",\n   \"audit\": \"The 20-case audi",
+      "new": "he dashboard\",\n   \"rationale\": \"The draft still requires multidisciplinary and institutional approval. The proposed operating measures carry grade D because they reflect local consensus.\",\n   \"audit\": \"The 20-case audi"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "8\",\n   \"n\": 18,\n   \"question\": \"Pilot for 90 days, audit 20 consecutive cases, then revise before approval as a clinical practice guideline.\",\n   \"kind\": \"governance\",\n   \"",
+      "new": "8\",\n   \"n\": 18,\n   \"question\": \"Should the program run a 90-day pilot, audit 20 consecutive cases and revise the draft before seeking approval as a clinical practice guideline?\",\n   \"kind\": \"governance\",\n   \""
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "ibility before liver radiation; IR to ratify the regional-control label and not-first-line use.\",\n   \"p",
+      "new": "ibility before liver radiation; IR to confirm the regional-control label and not-first-line use.\",\n   \"p"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "ave their own CEA requirements. NLRB progression criteria govern exception review; RECIST 1.1 describes the clinical treatment response.\",\n   \"audit\": \"CEA, request typ",
+      "new": "ave their own CEA requirements. Use NLRB progression criteria for exception review. Use RECIST 1.1 to assess treatment response.\",\n   \"audit\": \"CEA, request typ"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": " the ambiguous instruction that the strictest criterion always governs without allowing a local consen",
+      "new": " the ambiguous instruction that the team always applies the strictest criterion without allowing a local consen"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": " evidence based.\",\n   \"audit\": \"Mandatory registry recording whether criteria were met or exceeded, recurrence site and post-recurrence survival.\"\n  },\n  {\n   \"id\": \"CRLM-D6\",\n ",
+      "new": " evidence based.\",\n   \"audit\": \"For each patient, record whether the patient met or exceeded the criteria, where the cancer recurred and how long the patient survived after recurrence.\"\n  },\n  {\n   \"id\": \"CRLM-D6\",\n "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_crlm.json",
+      "old": "D4\",\n   \"n\": 4,\n   \"question\": \"Ratify the written liver transplant protocol for CRLM: eligibility,",
+      "new": "D4\",\n   \"n\": 4,\n   \"question\": \"Approve the written liver transplant protocol for CRLM: eligibility,"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hilar.json",
+      "old": "mmendation to R1 resection, and the node-positive benefit rests on retrospective meta-analysis.\",\n   \"audit\": \"Registry: margi",
+      "new": "mmendation to R1 resection, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.\",\n   \"audit\": \"Registry: margi"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hilar.json",
+      "old": "eas BSG restricts it to R1, and the node-positive benefit rests on retrospective meta-analysis.\",\n   \"proposal\": \"For R1 resec",
+      "new": "eas BSG restricts it to R1, and the evidence of benefit in patients with positive nodes comes from a meta-analysis of retrospective studies.\",\n   \"proposal\": \"For R1 resec"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hilar.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_ampullary.json",
+      "old": "rsion string.\",\n   \"proposal\": \"No owner or update cycle is proposed. The roadmap requires the ESPAC-3 wording to be checked against the published NCCN PDF and the edition confirmed before any version is published or ratified, and meanwhile does not cite ESPAC-3 as establishing ampullary benefit.\",\n   \"proposal_locator\": \"What ",
+      "new": "rsion string.\",\n   \"proposal\": \"The team has yet to name a reviewer or set an update schedule. Before approving or publishing the roadmap, confirm the NCCN edition and check the ESPAC-3 summary against the published PDF. Until then, avoid citing ESPAC-3 as proof of benefit for ampullary cancer.\",\n   \"proposal_locator\": \"What "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_ampullary.json",
+      "old": " the honest reason to continue. The ten-year argument rests on one patient recurring at 9.75 years in a cohort whose mean follow-u",
+      "new": " the honest reason to continue. The evidence for ten years of surveillance comes from one recurrence at 9.75 years in a cohort whose mean follow-u"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_adenoma.json",
+      "old": "he resection trigger (PICO 11), without saying which governs.\",\n     \"locator\": \"Decisions t",
+      "new": "he resection trigger (PICO 11), without specifying which criterion to use.\",\n     \"locator\": \"Decisions t"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_adenoma.json",
+      "old": "MELD exception…' and the gate's ratification note; Decisions this programme still",
+      "new": "MELD exception…' and the gate's approval note; Decisions this programme still"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_adenoma.json",
+      "old": "D4\",\n   \"n\": 4,\n   \"question\": \"Does the programme resect every male adenoma irrespective of size, and is expert liver pathology review with sequencing mandatory in every male case?\",\n   \"kind\": \"clinical\",\n   \"de",
+      "new": "D4\",\n   \"n\": 4,\n   \"question\": \"Should we recommend resection for men with hepatic adenomas of any size? Should a liver pathologist review every case and include sequencing?\",\n   \"kind\": \"clinical\",\n   \"de"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_adenoma.json",
+      "old": "D1\",\n   \"n\": 1,\n   \"question\": \"Is MRI with a hepatobiliary contrast agent mandatory before any adenoma is managed as an adenoma, and who may waive it?\",\n   \"kind\": \"clinical\",\n   \"de",
+      "new": "D1\",\n   \"n\": 1,\n   \"question\": \"Should every patient with a suspected hepatic adenoma have MRI with a hepatobiliary contrast agent before treatment or surveillance? Who can decide when to skip MRI?\",\n   \"kind\": \"clinical\",\n   \"de"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_icca.json",
+      "old": "5\",\n   \"n\": 15,\n   \"question\": \"Ratify early HAI review, disease-specific selection and",
+      "new": "5\",\n   \"n\": 15,\n   \"question\": \"Approve early HAI review, disease-specific selection and"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_icca.json",
+      "old": ": \"37770126\",\n     \"position\": \"States neither extent nor node yield, a gap its critics note because its adjuvant recommendation turns on nodal status.\",\n     \"locator\": \"What we are ",
+      "new": ": \"37770126\",\n     \"position\": \"The guideline does not specify how extensive the lymph node dissection should be or how many nodes to examine. Critics point out that the recommended treatment after surgery depends on whether cancer has spread to the lymph nodes.\",\n     \"locator\": \"What we are "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_icca.json",
+      "old": "urrent allocation requirements, ratify the documented institutional positions, and maintain the update cycle",
+      "new": "urrent allocation requirements, approve the center’s written recommendations, and maintain the update cycle"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_icca.json",
+      "old": "  \"n\": 6,\n   \"question\": \"Which liver-reserve findings preclude resection or each liver-directed treatmen",
+      "new": "  \"n\": 6,\n   \"question\": \"Which findings about liver function rule out resection or each liver-directed treatmen"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_icca.json",
+      "old": "\"\n    }\n   ],\n   \"divergence\": \"NCCN confines HAI to trials or experienced centres, and the supporting cohorts are nonrandomised, overlapping and lack a modern chemo-immunotherapy comparator, so the decision turns on programme capability more than on evidence.\",\n   \"proposal\": \"The roadmap d",
+      "new": "\"\n    }\n   ],\n   \"divergence\": \"NCCN limits hepatic arterial infusion (HAI) to clinical trials or experienced centers. The studies were nonrandomized, included some of the same patients and did not compare HAI with current chemoimmunotherapy. The team should consider whether the center has the experience and resources to offer HAI.\",\n   \"proposal\": \"The roadmap d"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "psying an asymptomatic patient. Whether the programme adopts an unvalidated score and a mandatory biopsy for an incidental finding is a decision, not a reading of the guideline.\",\n   \"audit\": \"Patients with in",
+      "new": "psying an asymptomatic patient. The team must decide whether to use the unvalidated score and require a biopsy when the finding is incidental.\",\n   \"audit\": \"Patients with in"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": " criterion for the disorder and makes liver biopsy mandatory for the diagnosis, with adequacy set at 15 mm inc",
+      "new": " criterion for the disorder and requires a liver biopsy for diagnosis, with adequacy set at 15 mm inc"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "er the vascular-liver guidance. The roadmap does not adopt the consensus's mandatory biopsy or score for incidental findings; that is left to the group.\",\n   \"proposal_locator\": \"Clini",
+      "new": "er the vascular-liver guidance. The team still needs to decide whether to require a biopsy or use the proposed score for incidental findings.\",\n   \"proposal_locator\": \"Clini"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "wner, edition and date on file; cases managed under the superseded edition after the new one became availa",
+      "new": "wner, edition and date on file; cases managed using the older edition after the new one became availa"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "nion where evidence was absent, and which has been superseded. The 2026 edition was not obtain",
+      "new": "nion where evidence was absent, and which EASL has since updated. The 2026 edition was not obtain"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "5\",\n   \"n\": 15,\n   \"question\": \"Which edition of the EASL vascular-liver guidance governs this pathway, and who obtains and reads the 2026 edition?\",\n   \"kind\": \"governance\",\n   \"",
+      "new": "5\",\n   \"n\": 15,\n   \"question\": \"Which edition of the EASL guideline on vascular liver disease should we use? Who will obtain and review the 2026 edition?\",\n   \"kind\": \"governance\",\n   \""
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "telets, coagulation and ascites are governed by the AASLD position paper and local interventional radiol",
+      "new": "telets, coagulation and ascites follow the recommendations in the AASLD position paper and local interventional radiol"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_incidental.json",
+      "old": "'FDG PET-CT'\",\n   \"rationale\": \"The ACR Appropriateness Criteria rate it usually appropriate in one of eight variants only. It is not an answer for a sub-centimetre lesion, and per-lesion sensitivity for colorectal liver metastases, 81.4%, is no better than MRI at 80.3%.\",\n   \"audit\": \"PET-CT ordered f",
+      "new": "'FDG PET-CT'\",\n   \"rationale\": \"The ACR Appropriateness Criteria rate FDG PET-CT as usually appropriate in only one of eight scenarios. FDG PET-CT cannot reliably characterize a lesion smaller than 1 cm. For colorectal liver metastases, the reported sensitivity per lesion was 81.4% for FDG PET-CT and 80.3% for MRI.\",\n   \"audit\": \"PET-CT ordered f"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": " \"clinical\",\n      \"proposal\": \"Assess response, technical adequacy, hepatic reserve and treatment intent after each session; define these inputs locally rather than using a mandatory session count.\",\n      \"proposal_locator\": \"St",
+      "new": " \"clinical\",\n      \"proposal\": \"After each session, assess treatment response, technical adequacy, liver function and the goal of treatment. Agree on local criteria for repeating treatment. Avoid a fixed number of sessions.\",\n      \"proposal_locator\": \"St"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "p text or page data beyond this ratification item\",\n      \"positions\": []\n    },\n",
+      "new": "p text or page data beyond this item awaiting approval\",\n      \"positions\": []\n    },\n"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "r\": \"Provenance; Status banner; Ratification list · Programme operations\",\n      \"r",
+      "new": "r\": \"Provenance; Status banner; Decisions awaiting approval · Programme operations\",\n      \"r"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": " plan for an early graft offer. Prior ICI alone does not preclude an HCC exception.\",\n      \"audit\": \"\"\n    },\n    ",
+      "new": " plan for an early graft offer. Prior ICI treatment alone does not rule out an HCC exception.\",\n      \"audit\": \"\"\n    },\n    "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "Locoregional selector SBRT row; Ratification list · Radiation oncology; Decisions t",
+      "new": "Locoregional selector SBRT row; Decisions awaiting approval · Radiation oncology; Decisions t"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "omy; Locoregional selector row; Ratification list · Interventional radiology\",\n    ",
+      "new": "omy; Locoregional selector row; Decisions awaiting approval · Interventional radiology\",\n    "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "v16 text)\",\n      \"rationale\": \"This is a physiological concern raised in practice that the roadmap has not verified against a primary source, and it decides whether a reassuring HVPG can be trusted in a patient with a shunt on staging CT. Hepatology has to rule on it before a sub-10 value is treated as reassuring.\",\n      \"audit\": \"\"\n    },\n    ",
+      "new": "v16 text)\",\n      \"rationale\": \"When staging CT shows a large spontaneous portosystemic shunt, ask hepatology whether an HVPG below 10 mmHg reliably reflects portal pressure in that patient. The team has raised this concern in clinical practice but has yet to verify the concern against a primary study.\",\n      \"audit\": \"\"\n    },\n    "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "v16 text)\",\n      \"rationale\": \"The Baveno VIII HCC statements are new, graded level of evidence 3 with weak strength, and the thresholds are device- and technique-specific and unvalidated in obese MASLD. Recording the criterion used, its value and its date must be a condition of proposing resection, because “no portal hypertension” without a stated basis is the most common way this decision is made on incomplete information.\",\n      \"audit\": \"\"\n    },\n    ",
+      "new": "v16 text)\",\n      \"rationale\": \"Baveno VIII gives weak recommendations for patients with HCC based on level 3 evidence. The thresholds depend on the device and measurement technique. They have not been validated in patients with both obesity and MASLD. Recording the test, result and date lets the team check how the clinician assessed portal hypertension before recommending surgery.\",\n      \"audit\": \"\"\n    },\n    "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "e.\",\n      \"proposal_locator\": \"Curative tab · Establishing CSPH (Baveno criteria table, 'What to record'); Quick reference · CSPH table (v16 text)\",\n      \"rationale\": \"Baveno VI",
+      "new": "e.\",\n      \"proposal_locator\": \"Curative treatment · How to assess portal hypertension · What to record\",\n      \"rationale\": \"Baveno VI"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "ese MASLD.\",\n      \"proposal\": \"Measure HVPG when the resection decision turns on portal pressure; non-invasive rule-in is useful where HVPG is unavailable or declined, and in BCLC 0–A HCC without a >5 cm right-lobe nodule an ANTICIPATE score of 75% or more is only highly suggestive. Every resection proposal records the criterion used, its value and its date; an unsupported 'no portal hypertension' entry is not acceptable.\",\n      \"proposal_locator\": \"Cu",
+      "new": "ese MASLD.\",\n      \"proposal\": \"Measure the hepatic venous pressure gradient (HVPG) if the result could change whether you recommend liver resection. If HVPG measurement is unavailable or the patient declines the test, noninvasive tests can help assess portal hypertension. For patients with BCLC stage 0–A HCC and no right-lobe nodule larger than 5 cm, an ANTICIPATE score of 75% or higher strongly suggests clinically significant portal hypertension (CSPH). The score alone cannot confirm CSPH. For every proposed resection, document the test or criterion, the result and the date. If you conclude that the patient has no portal hypertension, explain which findings support that conclusion.\",\n      \"proposal_locator\": \"Cu"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "}\n      ],\n      \"divergence\": \"BCLC keeps HVPG as gold standard while allowing non-invasive rule-in or rule-out, and the Baveno VIII HCC statements are weak, device-specific and unvalidated in obese MASLD.\",\n      \"proposal\": \"Measure th",
+      "new": "}\n      ],\n      \"divergence\": \"BCLC identifies HVPG as the reference test for CSPH. Noninvasive tests can help identify or exclude CSPH. The Baveno VIII recommendations for HCC are weak, and the thresholds vary by device. The thresholds have not been validated in patients with both obesity and MASLD.\",\n      \"proposal\": \"Measure th"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "120736\",\n          \"position\": \"Defines CSPH as HVPG of 10 mmHg or more, with non-invasive thresholds validated only in viral, alcohol-related and non-obese NASH disease; the roadmap reads it as describing risk, not deciding operability.\",\n          \"locator\": \"Baveno ",
+      "new": "120736\",\n          \"position\": \"An HVPG of 10 mmHg or higher defines CSPH. Researchers validated the noninvasive thresholds in patients with viral or alcohol-related liver disease or NASH without obesity. The roadmap uses these findings to assess surgical risk alongside other clinical factors.\",\n          \"locator\": \"Baveno "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "151697\",\n          \"position\": \"Accepts surrogate markers, citing Baveno VII for them, and keeps HVPG as the gold standard while allowing non-invasive tools to rule CSPH in or out.\",\n          \"locator\": \"Curativ",
+      "new": "151697\",\n          \"position\": \"BCLC identifies HVPG as the reference test for CSPH and cites Baveno VII for noninvasive tests that help identify or exclude CSPH.\",\n          \"locator\": \"Curativ"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "624290\",\n          \"position\": \"Rule-in: liver stiffness ≥25 kPa (not obese MASLD), spleen stiffness >55 kPa, ANTICIPATE ≥75%; rule-out: ≤15 kPa with platelets ≥150. Its HCC statements are new, LoE 3 and weak, and non-invasive tests may not apply with macrovascular invasion.\",\n          \"locator\": \"Baveno ",
+      "new": "624290\",\n          \"position\": \"Baveno VIII lists liver stiffness ≥25 kPa in selected patients, spleen stiffness >55 kPa and an ANTICIPATE score ≥75% as findings that support CSPH. The liver stiffness threshold of 25 kPa does not apply to patients with obesity and MASLD. In patients with compensated advanced chronic liver disease, liver stiffness ≤15 kPa with platelets ≥150 × 10⁹/L can help exclude CSPH. The recommendations for HCC are weak (level 3 evidence). Macrovascular invasion may limit the accuracy of noninvasive tests.\",\n          \"locator\": \"Baveno "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": "-out may stand in for HVPG when the resection decision turns on portal pressure, and make recording the criteri",
+      "new": "-out may stand in for HVPG when portal pressure could change the recommendation for resection, and make recording the criteri"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_hcc.json",
+      "old": " #4 (why)\",\n      \"rationale\": \"The selector is the page's operative content and it crosses six specialties; a concept everyone agrees with and a table nobody has signed is not a ratified pathway. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology each own part of it.\",\n      \"audit\": \"Record prior ",
+      "new": " #4 (why)\",\n      \"rationale\": \"The treatment table guides decisions about repeating TACE or changing treatment. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology should review and approve the recommendations together.\",\n      \"audit\": \"Record prior "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "tem 10 (why)\",\n   \"rationale\": \"Unlike the five existing disease pages, this one has no ratified roadmap behind it. The only local source is a tran",
+      "new": "tem 10 (why)\",\n   \"rationale\": \"The team has yet to approve a roadmap for this disease. The only local source is a tran"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "rted in 25–35% of cHCC-CCA, and the iCCA guideline that governs the staging system carries out a porta hepatis dis",
+      "new": "rted in 25–35% of cHCC-CCA, and the iCCA guideline that defines the staging system carries out a porta hepatis dis"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "hout tissue'\",\n   \"rationale\": \"This is where the disease is won or lost. NCCN already names raised CA 19",
+      "new": "hout tissue'\",\n   \"rationale\": \"The imaging findings and tumor markers help the team decide whether to request a biopsy. NCCN already names raised CA 19"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "ad as a reason to get tissue…'; Gate 1 · Standard 'If the transplant pathway is in play…' and Reasonable option 'Proceed ",
+      "new": "ad as a reason to get tissue…'; Transplant evaluation · Tissue diagnosis and Reasonable option 'Proceed "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "imited yield.\",\n   \"proposal\": \"Tag at triage every case submitted as HCC with raised CA 19-9 or CEA, or any LR-M feature, so the mixed question is asked explicitly. LR-M is a reason for tissue. Biopsy (core, not aspirate) is mandatory if the transplant pathway is in play; resection without tissue remains reasonable when the operation would not change.\",\n   \"proposal_locator\": \"Opera",
+      "new": "imited yield.\",\n   \"proposal\": \"At triage, flag possible combined HCC–CCA when a patient referred for HCC has elevated CA 19-9 or CEA, or any LR-M feature. An LR-M finding warrants tissue sampling. If the team is considering transplantation, obtain a core biopsy. Aspiration alone is insufficient. For patients proceeding directly to resection, surgery without prior biopsy is reasonable if the result would not change the operation.\",\n   \"proposal_locator\": \"Opera"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "stract only.\",\n     \"locator\": \"Gate 1 · Standard 'If the transplant pathway is in play, tissue is mandatory…' (pref, note)\"\n    },\n    {\n     \"source\": \"L",
+      "new": "stract only.\",\n     \"locator\": \"Transplant evaluation · Tissue diagnosis\"\n    },\n    {\n     \"source\": \"L"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "D3\",\n   \"n\": 3,\n   \"question\": \"What triggers the cHCC-CCA question in a patient submitted as hepatocellular carcinoma — and is a biopsy then mandatory?\",\n   \"kind\": \"clinical\",\n   \"de",
+      "new": "D3\",\n   \"n\": 3,\n   \"question\": \"Which findings suggest combined HCC–CCA in a patient referred with HCC? Do we need a biopsy in that situation?\",\n   \"kind\": \"clinical\",\n   \"de"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "exclusion, stand until changed. Use clinically indicated bone imaging; any fixed serial MR bone survey schedule is an unapproved local departure under cHCC-CCA-D15, not a guideline-mandated test.\",\n   \"proposal_locator\": \"Gate ",
+      "new": "exclusion, stand until changed. Obtain bone imaging when clinically indicated. The guidelines do not require routine MR bone surveys at fixed intervals. The proposed local schedule still needs approval under cHCC-CCA-D15.\",\n   \"proposal_locator\": \"Gate "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_chcca.json",
+      "old": "idence question.\",\n   \"audit\": \"Registry mandatory if the pathway stays open: every recipient including explant-diagnosed cases, with recurrence, graft and patient survival, reported against the programme's own matched HCC recipients.\"\n  },\n  {\n   \"id\": \"cHCC-CCA-D2",
+      "new": "idence question.\",\n   \"audit\": \"If the pathway stays open, enter every recipient in the registry, including patients diagnosed on explant pathology. Compare recurrence, graft survival and patient survival with the same outcomes in matched HCC recipients at our center.\"\n  },\n  {\n   \"id\": \"cHCC-CCA-D2"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pdac.json",
+      "old": "at experienced US trial centres with a mandatory pancreas-protocol scan within 28 days and formal surgical consultatio",
+      "new": "at experienced US trial centres that required a pancreas-protocol scan within 28 days and formal surgical consultatio"
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pdac.json",
+      "old": "    \"n\": 12,\n      \"question\": \"Who adjudicates the resectability category before it is used to route a patient, given that roughly a third of ",
+      "new": "    \"n\": 12,\n      \"question\": \"Who confirms whether the tumor is resectable before the team selects a treatment, given that roughly a third of "
+    },
+    {
+      "file": "tools/consensus_source/roadmap_pdac.json",
+      "old": "agnosis.'\",\n      \"rationale\": \"The trials disagree and the page does not resolve them, and the full-text read made the disagreement worse rather than better. No neoadjuvant trial gave its c",
+      "new": "agnosis.'\",\n      \"rationale\": \"The trials reached different conclusions. Differences in the adjuvant treatment patients received after surgery make the results difficult to compare. No neoadjuvant trial gave its c"
+    }
+  ],
+  "presentation": [
+    {
+      "file": "hcc/index.html",
+      "old": " through a trial or a registry? What standards should govern eligibility, credentials, consent and follo",
+      "new": " through a trial or a registry? Which criteria should the team use to assess eligibility, credentials, consent and follo"
+    },
+    {
+      "file": "hcc/index.html",
+      "old": "isk assessment is required?\",\n \"When portal pressure could change the surgical plan, can noninvasive Baveno VIII criteria replace HVPG measurement? Should every resection proposal include the criterion, result and date?\",\n \"Could a large spontaneous p",
+      "new": "isk assessment is required?\",\n \"When can the Baveno VIII noninvasive criteria replace HVPG measurement before liver resection? Should every surgical plan include the test, result and date?\",\n \"Could a large spontaneous p"
+    }
+  ]
+}

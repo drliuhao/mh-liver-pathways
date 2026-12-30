@@ -62,7 +62,7 @@
      ],
      "pref": "Every new liver mass in which cHCC-CCA is on the differential. In a 137-patient three-centre gadoxetate study separating 52 cHCC-CCA from 85 mass-forming iCCA, all in hepatitis B infection or HBV cirrhosis, AFP above 100 ng/mL was the only independent predictor of cHCC-CCA (OR 3.42, p=0.012); AFP was raised in 69.2% of cHCC-CCA against 31.8% of iCCA (p<0.001) while CA 19-9 was raised in 50.0% against 70.6% (p=0.019). AFP above 100 ng/mL alone gave an AUC of 0.687 (sensitivity 69.2%, specificity 68.2%); adding targetoid diffusion restriction raised it to 0.807 (sensitivity 88.5%, specificity 64.7%, Z=3.196, p=0.001).",
      "avoid": "Do not expect dual marker elevation to make the diagnosis, and do not quote a single figure for how often it happens: the review literature puts simultaneous AFP and CA 19-9 elevation at about 15% and at about 20% of patients, while a 21-patient Japanese cohort using a wider definition — any HCC marker with any biliary marker — reported 57.1%. Do not use a normal AFP to exclude the diagnosis either: in the Japanese nationwide survey AFP was under 10 ng/mL in 46.2% and CA 19-9 under 37 U/mL in 60.0%, and NCCN notes AFP levels in cHCC-CCA do not differ significantly from those in HCC. A normal CA 19-9 is equally unhelpful — it was in the normal range in 57.9% of 19 transplant recipients whose explants showed cHCC-CCA.",
-     "note": "NCCN's Principles of Core Needle Biopsy lists raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for biopsy even when the lesion meets imaging criteria for HCC. That footnote is the practical trigger this assessment turns on. What the marker work cannot do is the thing that matters most for a transplant pathway: the 137-patient study had no HCC comparator group at all, so it says nothing about the error of calling a cHCC-CCA an HCC and listing it."
+     "note": "NCCN's Principles of Core Needle Biopsy lists raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for biopsy even when the lesion meets imaging criteria for HCC. The footnote explains when to consider a biopsy. What the marker work cannot do is the thing that matters most for a transplant pathway: the 137-patient study had no HCC comparator group at all, so it says nothing about the error of calling a cHCC-CCA an HCC and listing it."
     }
    ],
    "alt": [
@@ -175,7 +175,7 @@
      "note": "A specificity of 100% with a sensitivity of 48% means the result you can act on is a positive one. A biopsy reporting cHCC-CCA is almost certainly right; a biopsy reporting pure HCC in a tumour that looks wrong on imaging has told you very little. Both figures come from 21 cases against 21 controls, so the confidence intervals are wide and the 1:1 construction means the predictive values do not transfer to a surveillance population in which this tumour is 1–5% of nodules."
     },
     {
-     "t": "If the transplant pathway is in play, tissue is mandatory, not optional — the OPTN review-board criteria require biopsy-proven mixed HCC-iCCA, and the transperitoneal-route prohibition you apply in perihilar disease does not carry over here.",
+     "t": "If the team is considering transplantation, obtain a tissue diagnosis. The OPTN review board requires biopsy confirmation of mixed HCC-iCCA. The restriction on transperitoneal biopsy for perihilar disease does not apply to mixed HCC-iCCA.",
      "l": "Standard",
      "g": "D",
      "refs": [
@@ -475,8 +475,8 @@
       "38425471"
      ],
      "pref": "Every resection in which the histology is known or suspected pre-operatively. NCCN's Principles of Surgery for intrahepatic biliary disease state that a regional lymphadenectomy of the porta hepatis is carried out; the contemporary surgical review makes nodal dissection part of the definition of a potentially curative operation and puts nodal metastasis in cHCC-CCA at 25–35%; and where nodal recurrence occurs it concentrates at the hepatic hilum, involved in 62.3% of the 53 patients in the mapping study whose first recurrence was nodal.",
-     "avoid": "Do not make the dissection contingent on how the tumour looks: the whole problem of this assessment is that the histology is usually not known until afterwards. Nodal status is also an AJCC category — N1 is stage IIIB regardless of T — so an unsampled node leaves the patient unstaged rather than node-negative.",
-     "note": "Grade C, and the honest position is that no study has shown that lymphadenectomy improves survival in cHCC-CCA. The case for it is staging information, the nodal recurrence pattern, and concordance with the iCCA guideline that governs the staging system. The mapping study it leans on had only 11 cHCC-CCA patients among 53, counts recurrences rather than patients at risk, and was designed to define radiotherapy volumes. It is not a demonstrated survival benefit."
+     "avoid": "Do not decide whether to perform the dissection based on the tumor’s appearance alone: the whole problem of this assessment is that the histology is usually not known until afterwards. Nodal status is also an AJCC category — N1 is stage IIIB regardless of T — so an unsampled node leaves the patient unstaged rather than node-negative.",
+     "note": "Grade C, and the honest position is that no study has shown that lymphadenectomy improves survival in cHCC-CCA. The case for it is staging information, the nodal recurrence pattern, and concordance with the iCCA guideline that defines the staging system. The mapping study it leans on had only 11 cHCC-CCA patients among 53, counts recurrences rather than patients at risk, and was designed to define radiotherapy volumes. It is not a demonstrated survival benefit."
     },
     {
      "t": "Where cHCC-CCA was not suspected and no nodes were taken, write that in the operative note as a decision with a reason, not as an omission.",
@@ -1223,7 +1223,7 @@
   },
   {
    "title": "Transplant criteria — four documents, four thresholds",
-   "intro": "The most consequential page here: these four are not the same criteria, the one that governs the allocation request is the first, and none of them was derived in patients known to have this disease before transplant.",
+   "intro": "The most consequential page here: these four are not the same criteria, the one the team must use for the allocation request is the first, and none of them was derived in patients known to have this disease before transplant.",
    "rows": [
     [
      "OPTN NLRB transplant-oncology guidance",
@@ -1341,11 +1341,11 @@
   },
   {
    "t": "Imaging-based Milan classification systematically understages this tumour, which undermines the measurement every favourable transplant figure is built on.",
-   "why": "In 19 transplant recipients whose explants showed cHCC-CCA, 84.2% were within Milan on pre-transplant imaging but only 36.8% remained within Milan on explant pathology (p=0.01 against matched controls). The 12-centre analysis classified Milan status on initial imaging. Imaging-based classification is prospectively knowable, which is a genuine strength of that study, but it also means its 70.1% within-Milan survival describes a group that was substantially beyond Milan in reality, and the paper does not report how many. Any local rule that turns on radiological Milan should be written knowing that this disease will cross it silently in roughly half of patients."
+   "why": "In 19 transplant recipients whose explants showed cHCC-CCA, 84.2% were within Milan on pre-transplant imaging but only 36.8% remained within Milan on explant pathology (p=0.01 against matched controls). The 12-centre analysis classified Milan status on initial imaging. Imaging-based classification is prospectively knowable, which is a genuine strength of that study, but it also means its 70.1% within-Milan survival describes a group that was substantially beyond Milan in reality, and the paper does not report how many. Any local rule that uses imaging to assess the Milan criteria should be written knowing that this disease will cross it silently in roughly half of patients."
   },
   {
    "t": "The 3 cm threshold that will decide your patient's exception request was derived in a population from which this histology was excluded.",
-   "why": "The OPTN transplant-oncology criteria and the ILTS-ILCA 3 cm statement trace to the 17-centre 'very early' intrahepatic cholangiocarcinoma study, which made mixed hepatocellular-cholangiocarcinoma in the same nodule an explicit exclusion criterion — it is an iCCA series, and citing it in support of transplanting cHCC-CCA misreads its population. Its favourable group is 15 patients defined on explant pathology, of whom 46.7% were incidental findings, with 65% 5-year survival; the extension from 2 cm to 3 cm rests on an intermediate subgroup of 6 patients with 61% 5-year survival; central pathology review covered 67.9% of cases; and there is no waitlist denominator. The threshold is the one that governs the submission, so the page applies it. It is grade D however firmly a guideline states it."
+   "why": "The OPTN transplant-oncology criteria and the ILTS-ILCA 3 cm statement trace to the 17-centre 'very early' intrahepatic cholangiocarcinoma study, which made mixed hepatocellular-cholangiocarcinoma in the same nodule an explicit exclusion criterion — it is an iCCA series, and citing it in support of transplanting cHCC-CCA misreads its population. Its favourable group is 15 patients defined on explant pathology, of whom 46.7% were incidental findings, with 65% 5-year survival; the extension from 2 cm to 3 cm rests on an intermediate subgroup of 6 patients with 61% 5-year survival; central pathology review covered 67.9% of cases; and there is no waitlist denominator. The threshold is the one the team must use for the request, so the page applies it. It is grade D however firmly a guideline states it."
   },
   {
    "t": "Waitlist dropout does not explain the favourable per-protocol figures. The deficit in this disease is after transplantation, not before it.",
@@ -1377,7 +1377,7 @@
   },
   {
    "t": "The local Mixed Hepatocholangiocarcinoma CPG's diagnostic criterion cannot be met as written. It asks for \"imaging characteristics consistent with intrahepatic mixed hepato-cholangiocarcinoma on CT or MRI\" plus biopsy or cytology showing malignancy.",
-   "why": "No such imaging phenotype exists — that is the finding of every imaging study in the disease — and a biopsy showing malignancy is a criterion for cancer, not for this cancer. The OPTN review-board pathway that now governs the exception request requires biopsy-proven mixed HCC-iCCA. A patient can satisfy the local document completely and have no evidence of cholangiocytic differentiation at all. This is the single wording on the local protocol most likely to produce a declined request, and it is an easy fix."
+   "why": "No such imaging phenotype exists — that is the finding of every imaging study in the disease — and a biopsy showing malignancy is a criterion for cancer, not for this cancer. The OPTN review-board pathway for the exception request requires biopsy-proven mixed HCC-iCCA. A patient can satisfy the local document completely and have no evidence of cholangiocytic differentiation at all. This is the single wording on the local protocol most likely to produce a declined request, and it is an easy fix."
   },
   {
    "t": "The local CPG's \"regardless of size\" is the widest gap between any two documents on this page, and the evidence does not support it.",
@@ -1455,7 +1455,7 @@
     "n": 1,
     "q": "Does this programme transplant for combined hepatocellular-cholangiocarcinoma, under whose governance, and against which written criteria?",
     "why": "The evidence is entirely retrospective and the two most relevant single-centre series linked to this programme (the 2018 cohort was transplanted at UCLA) point in opposite directions — a 2018 propensity-matched analysis of 12 recipients argued that low-grade tumours should not be excluded, and a 2026 matched cohort of 19 incidentally diagnosed recipients found mortality hazard ratios of 6.47 (95% CI 2.87–14.55) against controls matched on pre-transplant variables and 4.67 (95% CI 2.07–10.53) against controls matched on explant pathology. The multicentre licence is thinner than it looks: in the 12-centre analysis only 2 of 99 transplant recipients were knowingly transplanted with the diagnosis, the within-Milan equivalence is a p value of 0.806 in 67 patients, and recurrence in that same subgroup was double (23.1% against 11.5%, p<0.001). UNOS data show the lowest waitlist mortality and dropout of the three diagnoses compared and the lowest 15-year graft and patient survival, so dropout does not explain the favourable per-protocol figures. Graft stewardship at 27.3% 15-year patient survival is an institutional judgement, not an evidence question.",
-    "audit": "Registry mandatory if the pathway stays open: every recipient including explant-diagnosed cases, with recurrence, graft and patient survival, reported against the programme's own matched HCC recipients."
+    "audit": "If the pathway stays open, enter every recipient in the registry, including patients diagnosed on explant pathology. Compare recurrence, graft survival and patient survival with the same outcomes in matched HCC recipients at our center."
    },
    {
     "n": 2,
@@ -1465,14 +1465,14 @@
    },
    {
     "n": 3,
-    "q": "What triggers the cHCC-CCA question in a patient submitted as hepatocellular carcinoma — and is a biopsy then mandatory?",
-    "why": "This is where the disease is won or lost. NCCN already names raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for core needle biopsy even in a lesion meeting HCC imaging criteria, and the ILTS-ILCA consensus recommends biopsy in HCC candidates to rule out a mixed tumour. Against that, biopsy has its own costs and most of these diagnoses are still made on the specimen. The group has to decide whether the NCCN footnote becomes a local rule.",
+    "q": "Which findings suggest combined HCC–CCA in a patient referred with HCC? Do we need a biopsy in that situation?",
+    "why": "The imaging findings and tumor markers help the team decide whether to request a biopsy. NCCN already names raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for core needle biopsy even in a lesion meeting HCC imaging criteria, and the ILTS-ILCA consensus recommends biopsy in HCC candidates to rule out a mixed tumour. Against that, biopsy has its own costs and most of these diagnoses are still made on the specimen. The group has to decide whether the NCCN footnote becomes a local rule.",
     "audit": "Pre-operative histology against specimen histology, every case; and the proportion of flagged cases in which the trigger was acted on."
    },
    {
     "n": 4,
     "q": "Routine porta hepatis lymphadenectomy for every resection in which cHCC-CCA is known or suspected, or a selective policy with a documented reason?",
-    "why": "No study shows a survival benefit for lymphadenectomy in this disease. The case for routine dissection is that nodal status is an AJCC category that cannot be recovered later, the lymph node is the second commonest site of first recurrence here but not in HCC, nodal metastasis is reported in 25–35% of cHCC-CCA, and the iCCA guideline that governs the staging system carries out a porta hepatis dissection. The case against is morbidity in a cirrhotic liver and a 179-patient cohort in which selective dissection showed no adjusted difference in overall survival (HR 0.78, 95% CI 0.46–1.30) — but that same cohort found adjusted progression-free survival significantly worse without dissection (HR 2.12, 95% CI 1.20–3.77), only 30% of patients had any dissection and only 26% of those reached 6 nodes, the indication was confounded by the pre-operative label (OR 3.33), and its 77-patient cHCC-CCA subgroup analyses were all non-significant.",
+    "why": "No study shows a survival benefit for lymphadenectomy in this disease. The case for routine dissection is that nodal status is an AJCC category that cannot be recovered later, the lymph node is the second commonest site of first recurrence here but not in HCC, nodal metastasis is reported in 25–35% of cHCC-CCA, and the iCCA guideline that defines the staging system carries out a porta hepatis dissection. The case against is morbidity in a cirrhotic liver and a 179-patient cohort in which selective dissection showed no adjusted difference in overall survival (HR 0.78, 95% CI 0.46–1.30) — but that same cohort found adjusted progression-free survival significantly worse without dissection (HR 2.12, 95% CI 1.20–3.77), only 30% of patients had any dissection and only 26% of those reached 6 nodes, the indication was confounded by the pre-operative label (OR 3.33), and its 77-patient cHCC-CCA subgroup analyses were all non-significant.",
     "audit": "Nodes retrieved and involved by pre-operative diagnosis, with nodal recurrence at two years."
    },
    {
@@ -1508,7 +1508,7 @@
    {
     "n": 10,
     "q": "Does this draft become the programme's pathway for this disease, and who owns it?",
-    "why": "Unlike the five existing disease pages, this one has no ratified roadmap behind it. The only local source is a transplant clinical practice guideline that is authoritative for one assessment and silent on the other nine. Every assessment outside the transplant question is a first draft written from guidelines and primary literature, and it needs specialty review before it is treated as institutional policy.",
+    "why": "The team has yet to approve a roadmap for this disease. The only local source is a transplant clinical practice guideline that is authoritative for one assessment and silent on the other nine. Every assessment outside the transplant question is a first draft written from guidelines and primary literature, and it needs specialty review before it is treated as institutional policy.",
     "audit": "Named owner, version and date, a multidisciplinary approval record, and an agreed update cycle covering NCCN editions, OPTN guidance revisions and the WHO classification."
    },
    {

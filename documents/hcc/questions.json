@@ -286,7 +286,7 @@
      "divergence": "AASLD permits Y90 as an alternative to TACE in BCLC B. EASL favors systemic therapy for multiple tumors unsuitable for TACE or surgery, with selected lobar SIRT when systemic therapy is contraindicated. Both require reassessment after ineffective treatment; a fixed treatment count is not a substitute for response, reserve and access review.",
      "proposal": "Choose treatment according to the goal of care, anatomy, liver reserve and response to previous therapy. After each TACE, reassess decompensation, worsening reserve, selective access, disease distribution and treatment adequacy. The group must specify when another selective TACE or Y90 remains appropriate and when systemic treatment becomes the preferred next step. Portal-vein tumor invasion is assessed as advanced HCC. Device availability alone is not an indication. Allow delayed response after radiation.",
      "proposal_locator": "Locoregional tab · Decision sequence, selector table and Stop and switch rules; Decisions table #4 (why)",
-     "rationale": "The selector is the page's operative content and it crosses six specialties; a concept everyone agrees with and a table nobody has signed is not a ratified pathway. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology each own part of it.",
+     "rationale": "The treatment table guides decisions about repeating TACE or changing treatment. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology should review and approve the recommendations together.",
      "audit": "Record prior response, liver reserve, intended treatment goal, selected next modality and the reason for choosing further local treatment instead of systemic therapy.",
      "web": "hcc/#question-HCC-D4",
      "number": 8,
@@ -348,8 +348,8 @@
     {
      "id": "HCC-D6",
      "set": "roadmap",
-     "title": "When portal pressure could change the surgical plan, can noninvasive Baveno VIII criteria replace HVPG measurement? Should every resection proposal include the criterion, result and date?",
-     "question": "When portal pressure could change the surgical plan, can noninvasive Baveno VIII criteria replace HVPG measurement? Should every resection proposal include the criterion, result and date?",
+     "title": "When can the Baveno VIII noninvasive criteria replace HVPG measurement before liver resection? Should every surgical plan include the test, result and date?",
+     "question": "When can the Baveno VIII noninvasive criteria replace HVPG measurement before liver resection? Should every surgical plan include the test, result and date?",
      "kind": "clinical",
      "status": "OPEN — not yet decided",
      "resolved": false,
@@ -367,26 +367,26 @@
       {
        "source": "Baveno VIII",
        "key": "pm42624290",
-       "says": "Rule-in: liver stiffness ≥25 kPa (not obese MASLD), spleen stiffness >55 kPa, ANTICIPATE ≥75%; rule-out: ≤15 kPa with platelets ≥150. Its HCC statements are new, LoE 3 and weak, and non-invasive tests may not apply with macrovascular invasion.",
+       "says": "Baveno VIII lists liver stiffness ≥25 kPa in selected patients, spleen stiffness >55 kPa and an ANTICIPATE score ≥75% as findings that support CSPH. The liver stiffness threshold of 25 kPa does not apply to patients with obesity and MASLD. In patients with compensated advanced chronic liver disease, liver stiffness ≤15 kPa with platelets ≥150 × 10⁹/L can help exclude CSPH. The recommendations for HCC are weak (level 3 evidence). Macrovascular invasion may limit the accuracy of noninvasive tests.",
        "locator": "Baveno VIII, pp. 995–996, Figure 1 and statements 1.15–1.23."
       },
       {
        "source": "BCLC 2026",
        "key": "pm41151697",
-       "says": "Accepts surrogate markers, citing Baveno VII for them, and keeps HVPG as the gold standard while allowing non-invasive tools to rule CSPH in or out.",
+       "says": "BCLC identifies HVPG as the reference test for CSPH and cites Baveno VII for noninvasive tests that help identify or exclude CSPH.",
        "locator": "Curative tab · Establishing CSPH"
       },
       {
        "source": "Baveno VII",
        "key": "pm35120736",
-       "says": "Defines CSPH as HVPG of 10 mmHg or more, with non-invasive thresholds validated only in viral, alcohol-related and non-obese NASH disease; the roadmap reads it as describing risk, not deciding operability.",
+       "says": "An HVPG of 10 mmHg or higher defines CSPH. Researchers validated the noninvasive thresholds in patients with viral or alcohol-related liver disease or NASH without obesity. The roadmap uses these findings to assess surgical risk alongside other clinical factors.",
        "locator": "Baveno VII, pp. 960–963, Figure 1 on p. 963."
       }
      ],
-     "divergence": "BCLC keeps HVPG as gold standard while allowing non-invasive rule-in or rule-out, and the Baveno VIII HCC statements are weak, device-specific and unvalidated in obese MASLD.",
-     "proposal": "Measure HVPG when the resection decision turns on portal pressure; non-invasive rule-in is useful where HVPG is unavailable or declined, and in BCLC 0–A HCC without a >5 cm right-lobe nodule an ANTICIPATE score of 75% or more is only highly suggestive. Every resection proposal records the criterion used, its value and its date; an unsupported 'no portal hypertension' entry is not acceptable.",
-     "proposal_locator": "Curative tab · Establishing CSPH (Baveno criteria table, 'What to record'); Quick reference · CSPH table (v16 text)",
-     "rationale": "The Baveno VIII HCC statements are new, graded level of evidence 3 with weak strength, and the thresholds are device- and technique-specific and unvalidated in obese MASLD. Recording the criterion used, its value and its date must be a condition of proposing resection, because “no portal hypertension” without a stated basis is the most common way this decision is made on incomplete information.",
+     "divergence": "BCLC identifies HVPG as the reference test for CSPH. Noninvasive tests can help identify or exclude CSPH. The Baveno VIII recommendations for HCC are weak, and the thresholds vary by device. The thresholds have not been validated in patients with both obesity and MASLD.",
+     "proposal": "Measure the hepatic venous pressure gradient (HVPG) if the result could change whether you recommend liver resection. If HVPG measurement is unavailable or the patient declines the test, noninvasive tests can help assess portal hypertension. For patients with BCLC stage 0–A HCC and no right-lobe nodule larger than 5 cm, an ANTICIPATE score of 75% or higher strongly suggests clinically significant portal hypertension (CSPH). The score alone cannot confirm CSPH. For every proposed resection, document the test or criterion, the result and the date. If you conclude that the patient has no portal hypertension, explain which findings support that conclusion.",
+     "proposal_locator": "Curative treatment · How to assess portal hypertension · What to record",
+     "rationale": "Baveno VIII gives weak recommendations for patients with HCC based on level 3 evidence. The thresholds depend on the device and measurement technique. They have not been validated in patients with both obesity and MASLD. Recording the test, result and date lets the team check how the clinician assessed portal hypertension before recommending surgery.",
      "audit": "",
      "web": "hcc/#question-HCC-D6",
      "number": 2,
@@ -433,7 +433,7 @@
      "divergence": "No source cited in the roadmap addresses whether a large shunt lowers measured HVPG; the roadmap states the concern is unverified against a primary source.",
      "proposal": "Ask hepatology to interpret an HVPG below 10 mmHg before concluding that portal pressure is safe for resection. Document any shunt seen on staging CT. When the underlying cause has been treated, or the patient has a portosinusoidal disorder or steatotic liver disease, neither a shunt nor a low HVPG resolves the question alone.",
      "proposal_locator": "Curative tab · 'Unresolved locally' callout and shunt situations; Quick reference · CSPH table footnote (v16 text)",
-     "rationale": "This is a physiological concern raised in practice that the roadmap has not verified against a primary source, and it decides whether a reassuring HVPG can be trusted in a patient with a shunt on staging CT. Hepatology has to rule on it before a sub-10 value is treated as reassuring.",
+     "rationale": "When staging CT shows a large spontaneous portosystemic shunt, ask hepatology whether an HVPG below 10 mmHg reliably reflects portal pressure in that patient. The team has raised this concern in clinical practice but has yet to verify the concern against a primary study.",
      "audit": "",
      "web": "hcc/#question-HCC-D7",
      "number": 3,
@@ -498,7 +498,7 @@
      ],
      "divergence": "AASLD permits targeted radioembolization or EBRT as alternatives to thermal ablation in nonsurgical BCLC A disease; BCLC also recognizes selected use. The draft retains thermal-ablation unsuitability as a local selection condition for discussion. Agree phenotype, dose planning and interpretation of single-arm imaging and pathology outcomes; no universal curative size cutoff or superiority over ablation is established.",
      "proposal": "Consider radiation segmentectomy with curative intent for a solitary localized HCC when ablation is unsuitable, the entire tumor can be targeted through its arterial supply and an ablative dose is feasible. The roadmap rates this option Reasonable, grade C, and the treatment table lists it as Preferred in this setting. Evidence is strongest for tumors ≤3 cm. There is no universal 8 cm cutoff. Lack of individualized dosimetry is a concern. These conclusions do not extend to lobar Y-90.",
-     "proposal_locator": "Stage A Reasonable · Radiation segmentectomy; Locoregional selector row; Ratification list · Interventional radiology",
+     "proposal_locator": "Stage A Reasonable · Radiation segmentectomy; Locoregional selector row; Decisions awaiting approval · Interventional radiology",
      "rationale": "Single-arm imaging and pathology studies support local tumor destruction. Gabr found complete necrosis in 30/45 surgical specimens (67%), including 11/11 after >400 Gy to the perfused segment. These selected cohorts do not establish superiority or survival benefit. LEGACY included later transplant or resection in 28%, so survival cannot be attributed to radiation alone. Retain the current grade C and explain these limits during consent.",
      "audit": "",
      "web": "hcc/#question-HCC-D8",
@@ -604,7 +604,7 @@
      ],
      "divergence": "BCLC, AASLD and ASTRO recognize selected early-stage EBRT alternatives. This does not establish universal equivalence or superiority to resection or ablation; local selection, constraints and evidence presentation require agreement.",
      "proposal": "Retain SBRT as a selected definitive alternative when surgery or thermal ablation is unsuitable and uninvolved liver and adjacent-organ constraints can be met; prior catheter-therapy failure is not required. Radiation oncology and the MDT agree selection and constraints. Report the external guideline recommendation separately from the local evidence grade.",
-     "proposal_locator": "Stage 0 and Stage A Reasonable · SBRT; Locoregional selector SBRT row; Ratification list · Radiation oncology; Decisions table #10 (why)",
+     "proposal_locator": "Stage 0 and Stage A Reasonable · SBRT; Locoregional selector SBRT row; Decisions awaiting approval · Radiation oncology; Decisions table #10 (why)",
      "rationale": "The supporting survival figures come from a retrospective multinational individual-patient cohort from 30 of 96 invited centres (31%) with prior publications meeting prespecified technical standards, with no resection, ablation or TACE arm and a formally violated proportional hazards assumption. Radiation oncology must agree what grade that supports.",
      "audit": "",
      "web": "hcc/#question-HCC-D10",
@@ -666,7 +666,7 @@
       }
      ],
      "divergence": "OPTN standardized exception policy, AASLD guidance and EASL clinical selection wording differ. Exception priority, waitlist registration and any stricter OPEN local proposal are separate decisions.",
-     "proposal": "Record each AFP result with its date and any treatment since the previous measurement. Verify the current OPTN Policy 9 criteria and apply the stricter of the OPTN and local requirements. The proposed pause for a confirmed AFP ≥500 ng/mL under HCC B1.1 is still under review. It does not authorize automatic removal from the waiting list. The group needs to name the person who will monitor AFP.",
+     "proposal": "Record each AFP result with its date and any treatment since the previous measurement. Verify the current OPTN Policy 9 criteria and apply the stricter of the OPTN and local requirements. The proposed pause for a confirmed AFP ≥500 ng/mL under HCC B1.1 is still under review. The proposed pause would not automatically remove a patient from the waiting list. The group needs to name the person who will monitor AFP.",
      "proposal_locator": "Transplant tab · Four kinds of statement and Eligibility pathways (AFP rule); AFP-only discordance and HCC B1.1 OPEN proposals (v16 text)",
      "rationale": "Apply current OPTN policy to standardized exception scoring: AFP >1,000 requires reduction below 500 after treatment. AASLD uses ≥1,000, while EASL requires AFP <1,000 for at least three months after downstaging. Record the source and purpose of each threshold; do not convert an OPEN local AFP proposal into automatic delisting.",
      "audit": "",
@@ -677,8 +677,8 @@
     {
      "id": "HCC-D12",
      "set": "roadmap",
-     "title": "Should we offer histotripsy through a trial or a registry? What standards should govern eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
-     "question": "Should we offer histotripsy through a trial or a registry? What standards should govern eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
+     "title": "Should we offer histotripsy through a trial or a registry? Which criteria should the team use to assess eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
+     "question": "Should we offer histotripsy through a trial or a registry? Which criteria should the team use to assess eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
      "kind": "governance",
      "status": "OPEN — not yet decided",
      "resolved": false,
@@ -819,7 +819,7 @@
       }
      ],
      "divergence": "AASLD advises against neoadjuvant/adjuvant systemic therapy and EASL against any adjuvant treatment. Adjuvant TACE/HAI signals from predominantly Eastern populations do not create an approved local treatment policy.",
-     "proposal": "After resection, obtain multiphase liver imaging and chest imaging every 3–6 months and continue long-term surveillance. The roadmap advises against adjuvant atezolizumab plus bevacizumab. It makes no specific recommendation on adjuvant TACE or HAI and restricts HAI to trials.",
+     "proposal": "After resection, obtain multiphase liver imaging and chest imaging every 3–6 months and continue long-term surveillance. The roadmap advises against adjuvant atezolizumab plus bevacizumab. The roadmap gives no specific recommendation on adjuvant TACE or HAI and limits HAI to clinical trials.",
      "proposal_locator": "Curative tab · Resection; Systemic therapy tab · Adjuvant therapy; What we are not sure about #30; Locoregional selector row 'Hepatic arterial infusion'",
      "rationale": "AASLD statement 32 advises against neoadjuvant and adjuvant systemic therapy after resection or ablation. EASL 2025 advises against any adjuvant treatment. Chinese trials and broader meta-analyses report locoregional benefit signals, but generalizability and the local treatment policy require explicit review.",
      "audit": "",
@@ -864,7 +864,7 @@
      "divergence": "No pre-transplant washout interval is prospectively validated; the earlier pooled review addresses post-transplant use, and the pre-transplant cohorts are observational.",
      "proposal": "Before the first dose of a checkpoint inhibitor, the transplant team must review the proposed washout interval, immunosuppression plan and alternatives (Reasonable, grade C). Document the last dose, proposed interval, urgency, alternatives and transplant program approval. The team still needs to agree on the timing protocol. Apply the stricter of OPTN and local requirements.",
      "proposal_locator": "Stage C Reasonable · pre-transplant checkpoint inhibitor (v16 text); Decisions table #15 (why); Transplant tab · Four kinds of statement",
-     "rationale": "The earlier 52-patient review concerns ICI AFTER LT and cannot define a pre-LT washout. Pre-LT cohorts provide observational timing evidence, not a universally safe cutoff. Agree the plan before the first dose and record last exposure, proposed interval, urgency, alternatives and transplant-governance approval. The transplant protocol’s OPEN decision remains controlling. Record the last doses of the ICI and bevacizumab separately and plan for an early graft offer. Prior ICI alone does not preclude an HCC exception.",
+     "rationale": "The earlier 52-patient review concerns ICI AFTER LT and cannot define a pre-LT washout. Pre-LT cohorts provide observational timing evidence, not a universally safe cutoff. Agree the plan before the first dose and record last exposure, proposed interval, urgency, alternatives and transplant-governance approval. The transplant protocol’s OPEN decision remains controlling. Record the last doses of the ICI and bevacizumab separately and plan for an early graft offer. Prior ICI treatment alone does not rule out an HCC exception.",
      "audit": "",
      "web": "hcc/#question-HCC-D15",
      "number": 17,
@@ -999,7 +999,7 @@
      ],
      "positions": [],
      "divergence": "The program must decide this question locally.",
-     "proposal": "The proposed program targets are at least 90% data completeness by month 3, at least 95% for decision reliability and consideration of curative options, and at least 90% for imaging. Triage urgent cases within one business day. Review cases in which patients underwent three or more procedures before transplant referral. These are local quality targets based on consensus (grade D).",
+     "proposal": "The proposed program targets are at least 90% data completeness by month 3, at least 95% for decision reliability and consideration of curative options, and at least 90% for imaging. Triage urgent cases within one business day. Review cases in which patients underwent three or more procedures before transplant referral. The proposed quality targets reflect local consensus (grade D).",
      "proposal_locator": "Operations · Quality dashboard; What we are not sure about #34; Team responsibilities section introduction",
      "rationale": "None of these numbers is derived from comparative outcome evidence; they were chosen, and the curative-first discipline measure is new and was previously unmeasured. Agreeing that openly is what keeps them auditable for adherence rather than quoted as effectiveness targets.",
      "audit": "",
@@ -1033,7 +1033,7 @@
      ],
      "divergence": "No source disagreement; the risk is staleness, because binding OPTN policy changes without notice to the document.",
      "proposal": "Every criterion drawn from OPTN policy, drug labelling or device authorisation is to be re-verified at implementation and at each scheduled review; OPTN criteria were last checked on 1 October 2026 and NCCN positions are quoted from v2.2026. No owner or calendar date is named.",
-     "proposal_locator": "Provenance; Status banner; Ratification list · Programme operations",
+     "proposal_locator": "Provenance; Status banner; Decisions awaiting approval · Programme operations",
      "rationale": "OPTN policy is binding and changes without notice to this document, and every numeric criterion must be re-verified against the current Policy 9 text before it is applied to a listing decision. Without a named owner and a date, the page silently goes stale.",
      "audit": "",
      "web": "hcc/#question-HCC-D19",
@@ -1196,7 +1196,7 @@
        "url": "hcc/#question-HCC-D5"
       },
       {
-       "label": "When portal pressure could change the surgical plan, can noninvasive Baveno VIII criteria replace HVPG measurement? Should every resection proposal include the criterion, result and date?",
+       "label": "When can the Baveno VIII noninvasive criteria replace HVPG measurement before liver resection? Should every surgical plan include the test, result and date?",
        "url": "hcc/#question-HCC-D6"
       }
      ],
@@ -1314,7 +1314,7 @@
      "specialty": "Transplant and hepatobiliary surgery",
      "question": "When should we consider transplant review after downstaging from beyond UNOS limits, and how should we track outcomes?",
      "kind": "governance",
-     "proposal": "Consider selected patients after sustained response and assessment of tumor biology. Seek transplant program and National Liver Review Board review as appropriate, or use an approved protocol. Track outcomes prospectively. Successful downstaging beyond standard entry criteria does not confer an automatic exception.",
+     "proposal": "Consider selected patients after sustained response and assessment of tumor biology. Seek transplant program and National Liver Review Board review as appropriate, or use an approved protocol. Track outcomes prospectively. Patients who initially exceeded the standard downstaging limits still need individual exception review after successful downstaging.",
      "proposal_locator": "Transplant tab · Eligibility pathways ('Beyond the downstaging pool'); Operations · Quality dashboard (Innovation)",
      "positions": [],
      "where": [
@@ -1477,7 +1477,7 @@
      "specialty": "Diagnostic radiology",
      "question": "Which LI-RADS response algorithm should we use after radiation and after other treatments?",
      "kind": "clinical",
-     "proposal": "Use the LI-RADS nonradiation response algorithm after ablation or TACE. Use the radiation response algorithm after radioembolization or SBRT. Choosing the correct algorithm is mandatory. The supporting evidence is grade C to D.",
+     "proposal": "Use the LI-RADS nonradiation response algorithm after ablation or TACE. Use the radiation response algorithm after radioembolization or SBRT. Match the response criteria to the treatment the patient received. The supporting evidence is grade C to D.",
      "proposal_locator": "Response assessment tab; Quick reference · LI-RADS table (v16 text); Operations · Quality dashboard (Imaging)",
      "positions": [],
      "where": [
@@ -1526,7 +1526,7 @@
      "question": "When should we use abbreviated MRI for surveillance, and can our imaging service accommodate it?",
      "kind": "clinical",
      "proposal": "The group still needs to define when abbreviated MRI should replace ultrasound for surveillance and whether the service can provide it.",
-     "proposal_locator": "Not found in the roadmap text or page data beyond this ratification item",
+     "proposal_locator": "Not found in the roadmap text or page data beyond this item awaiting approval",
      "positions": [],
      "where": [],
      "further_reading": [
@@ -1650,7 +1650,7 @@
      "specialty": "Interventional radiology",
      "question": "How should we assess the technical adequacy of each TACE session, tumor response and remaining liver function before repeating treatment?",
      "kind": "clinical",
-     "proposal": "Assess response, technical adequacy, hepatic reserve and treatment intent after each session; define these inputs locally rather than using a mandatory session count.",
+     "proposal": "After each session, assess treatment response, technical adequacy, liver function and the goal of treatment. Agree on local criteria for repeating treatment. Avoid a fixed number of sessions.",
      "proposal_locator": "Stage B Avoid (note); Locoregional tab · Stop and switch rules; What we are not sure about #32",
      "positions": [
       {
@@ -1692,7 +1692,7 @@
      ],
      "where": [
       {
-       "label": "Should we offer histotripsy through a trial or a registry? What standards should govern eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
+       "label": "Should we offer histotripsy through a trial or a registry? Which criteria should the team use to assess eligibility, credentials, consent and follow-up, and how will we ensure that the registry uses the prespecified assessment of local control?",
        "url": "hcc/#question-HCC-D12"
       }
      ],
@@ -3203,7 +3203,7 @@
      "rationale": "Anatomy, treatment response and biology all matter, but the available cohorts do not validate a sharp universal Vp2/Vp3 boundary or a single control-duration requirement. Several selected branch or even main-trunk recipients survived long term; this argues against a blanket futility claim. Conversely, small anatomy strata, highly selective transplantation, exclusion of perioperative deaths in some cohorts and absent entry denominators prevent a routine-policy expansion. Overall mRECIST response is not synonymous with vascular sterilization, and imaging disappearance can coexist with viable explant PVTT.",
      "counter": "Poorer outcomes for lobar/main-trunk groups in Choi, Yang and Ye favor caution, while Yoon's selected Vp4 survivors and Sposito's downstaged cohort show that advanced anatomy is not invariably fatal. Assalino included hepatic-vein and mixed first-order/main-trunk disease, but its selected-recipient results cannot establish that these groups should enter an initial US pilot. Differences in anatomical definitions prevent a valid pooled Vp-grade survival estimate.",
      "certainty": "Very low for a specific anatomy or waiting-time threshold; low for an association between response/biologic selection and better recipient outcomes. No reviewed randomized study directly established the transplant strategy's net benefit from confirmed-PVTT treatment entry.",
-     "threshold_basis": "Vp1–2 restriction, complete vascular radiographic response and 12-month control are proposed local safeguards, not a jointly tested published rule. Sposito accepted sustained vascular CR/PR for ≥6 months; Assalino reported a median, not a minimum, 11.4-month interval. NLRB guidance permits selected branch-invasion/rupture cases after prolonged stability but does not mandate clinical acceptance or convert main-trunk/hepatic-vein disease into a standard exception. Preserve separate original and current vascular extent.",
+     "threshold_basis": "Vp1–2 restriction, complete vascular radiographic response and 12-month control are proposed local safeguards, not a jointly tested published rule. Sposito accepted sustained vascular CR/PR for ≥6 months; Assalino reported a median, not a minimum, 11.4-month interval. NLRB guidance permits selected branch-invasion/rupture cases after prolonged stability but does not require the transplant team to accept the patient or convert main-trunk/hepatic-vein disease into a standard exception. Preserve separate original and current vascular extent.",
      "studies": [
       {
        "source": "Yoon 2026",
@@ -3639,7 +3639,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       },
@@ -3725,7 +3725,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       },
@@ -3850,7 +3850,7 @@
        "source": "OPTN policy",
        "key": "hr-optn",
        "population": "Binding OPTN policy posting effective 1 October 2026, checked 24 October 2026. Clinical candidacy, exception scoring, living-donor protection and reporting have different policy sections.",
-       "results": "Policy 9 governs liver allocation; Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
+       "results": "Policy 9 sets the rules for liver allocation. Policy 14 requires independent donor advocacy/consent; Policy 18 specifies reporting. None establishes a universal cancer-benefit cutoff.",
        "limits": "A center’s additional safeguards are not national policy. Review the active text and applicability before individual decisions.",
        "locator": "Policies 9, 14.2–14.4 and 18; current official PDF."
       }
@@ -3880,7 +3880,7 @@
      "rules": [
       "Proposed initial cap: ten transplants per separately approved biological stratum. Review after the first five have 90-day follow-up; no expansion decision until all first ten have at least 12-month follow-up. Reconcile vital status, graft events and known serious harms for every participant; require ≥90% completeness for other prespecified key outcomes.",
       "In an initial experimental cohort, one all-cause recipient death, graft loss or retransplantation within 90 days triggers a pause of further experimental enrollment/transplantation pending independent review. A later possibly treatment-related death/graft loss or a donor sentinel event also triggers review/pause. Rescue care is never withheld; reopening requires independent authorization.",
-      "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must ratify or replace them with indication-specific rules, denominators, pause authority and reopening criteria.",
+      "These are proposed conservative review triggers, not statistically validated efficacy/futility boundaries. Before opening, biostatistics and the independent board must approve the proposed limits or replace them with disease-specific rules, denominators, pause authority and reopening criteria.",
       "Capture every screened candidate, including nonrecipients, conversion to resection, dropout, deaths and access barriers; report survival from entry and from LT, recurrence, graft use, donor recovery and quality of life. Ten survivors alone do not establish benefit or authorize expansion."
      ],
      "tests": "Locked eligibility strata; prospective entry/time-zero dataset; modern comparator; adverse-event definitions; follow-up-completeness report; independently signed statistical and safety plan.",

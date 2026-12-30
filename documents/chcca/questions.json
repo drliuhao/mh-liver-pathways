@@ -124,7 +124,7 @@
      "proposal": "The roadmap keeps transplantation within Milan as Reasonable at grade D, only under a written protocol with prospective registry entry and judged against the OPTN review-board criteria, and lists transplanting outside such a protocol as Avoid. Whether to transplant at all is left to the programme as a graft-stewardship judgement.",
      "proposal_locator": "Gate 5 · Reasonable 'Transplantation for cHCC-CCA within Milan criteria…'; Standard 'Use the OPTN National Liver Review Board transplant-oncology criteria…'; Avoid 'Do not transplant for cHCC-CCA outside a written protocol…' (note)",
      "rationale": "The evidence is entirely retrospective and the two most relevant single-centre series linked to this programme (the 2018 cohort was transplanted at UCLA) point in opposite directions — a 2018 propensity-matched analysis of 12 recipients argued that low-grade tumours should not be excluded, and a 2026 matched cohort of 19 incidentally diagnosed recipients found mortality hazard ratios of 6.47 (95% CI 2.87–14.55) against controls matched on pre-transplant variables and 4.67 (95% CI 2.07–10.53) against controls matched on explant pathology. The multicentre licence is thinner than it looks: in the 12-centre analysis only 2 of 99 transplant recipients were knowingly transplanted with the diagnosis, the within-Milan equivalence is a p value of 0.806 in 67 patients, and recurrence in that same subgroup was double (23.1% against 11.5%, p<0.001). UNOS data show the lowest waitlist mortality and dropout of the three diagnoses compared and the lowest 15-year graft and patient survival, so dropout does not explain the favourable per-protocol figures. Graft stewardship at 27.3% 15-year patient survival is an institutional judgement, not an evidence question.",
-     "audit": "Registry mandatory if the pathway stays open: every recipient including explant-diagnosed cases, with recurrence, graft and patient survival, reported against the programme's own matched HCC recipients.",
+     "audit": "If the pathway stays open, enter every recipient in the registry, including patients diagnosed on explant pathology. Compare recurrence, graft survival and patient survival with the same outcomes in matched HCC recipients at our center.",
      "web": "chcca/#question-cHCC-CCA-D1",
      "number": 13,
      "total": 16
@@ -187,7 +187,7 @@
       }
      ],
      "divergence": "The 2022 CPG is broader than the OPTN guidance on size, cirrhosis and histological proof, and older than WHO 2019 and the current NCCN systemic recommendations.",
-     "proposal": "The roadmap does not choose among reaffirm, revise or replace, but identifies concrete revisions: a histological diagnostic criterion, dropping 'regardless of size' for the OPTN limits, a current induction list, sequencing on the diagnostic specimen, and closing the 3–6 cm adjuvant gap. Rules it does not contest, such as the radiation exclusion, stand until changed. Use clinically indicated bone imaging; any fixed serial MR bone survey schedule is an unapproved local departure under cHCC-CCA-D15, not a guideline-mandated test.",
+     "proposal": "The roadmap does not choose among reaffirm, revise or replace, but identifies concrete revisions: a histological diagnostic criterion, dropping 'regardless of size' for the OPTN limits, a current induction list, sequencing on the diagnostic specimen, and closing the 3–6 cm adjuvant gap. Rules it does not contest, such as the radiation exclusion, stand until changed. Obtain bone imaging when clinically indicated. The guidelines do not require routine MR bone surveys at fixed intervals. The proposed local schedule still needs approval under cHCC-CCA-D15.",
      "proposal_locator": "Gate 0 · Avoid 'Do not accept \"imaging characteristics consistent…\"'; Gate 5 · Avoid 'Do not list a patient on the strength of the words \"regardless of size\"'; Gate 5 · Reasonable 'Where the local protocol is used…' (avoid, note); Gate 8 · Avoid 'Do not use external-beam radiation as pre-transplant therapy…'; What we are not sure about · items 13–14",
      "rationale": "Its diagnostic criterion cannot be met as written — there is no cHCC-CCA imaging phenotype, and it asks only for biopsy or cytology showing malignancy where the NLRB guidance route (nonstandard review) requires biopsy-proven mixed histology. It permits listing 'regardless of size' where every other document and every dataset sets a limit. It does not require cirrhosis. It states that the MELD exception will be sought 'once the exception is available from UNOS', and it is now available and narrower than the protocol. Its induction regimen list predates every immunotherapy combination now recommended, it specifies next-generation sequencing on the explant rather than the diagnostic specimen when 34.7% of these tumours carry a potentially actionable alteration, its adjuvant tiers leave a 3-to-6 cm gap, and its newest reference is from 2018.",
      "audit": "Named owner, a revision date, and a standing reconciliation against the current OPTN guidance text and NCCN editions.",
@@ -198,8 +198,8 @@
     {
      "id": "cHCC-CCA-D3",
      "set": "roadmap",
-     "title": "What triggers the cHCC-CCA question in a patient submitted as hepatocellular carcinoma — and is a biopsy then mandatory?",
-     "question": "What triggers the cHCC-CCA question in a patient submitted as hepatocellular carcinoma — and is a biopsy then mandatory?",
+     "title": "Which findings suggest combined HCC–CCA in a patient referred with HCC? Do we need a biopsy in that situation?",
+     "question": "Which findings suggest combined HCC–CCA in a patient referred with HCC? Do we need a biopsy in that situation?",
      "kind": "clinical",
      "status": "OPEN — not yet decided",
      "resolved": false,
@@ -224,7 +224,7 @@
        "source": "ILTS-ILCA 2024 consensus",
        "key": "pm40014003",
        "says": "Recommends biopsy in HCC transplant candidates to rule out cholangiocarcinoma or a mixed tumour (weak evidence, moderate strength); cited from its abstract only.",
-       "locator": "Gate 1 · Standard 'If the transplant pathway is in play, tissue is mandatory…' (pref, note)"
+       "locator": "Transplant evaluation · Tissue diagnosis"
       },
       {
        "source": "Lee 2019 LR-M features",
@@ -246,9 +246,9 @@
       }
      ],
      "divergence": "NCCN and ILTS-ILCA support biopsy when markers or transplant candidacy raise the question, but imaging cannot reliably flag the tumour and biopsy misses about half, so any trigger will have limited yield.",
-     "proposal": "Tag at triage every case submitted as HCC with raised CA 19-9 or CEA, or any LR-M feature, so the mixed question is asked explicitly. LR-M is a reason for tissue. Biopsy (core, not aspirate) is mandatory if the transplant pathway is in play; resection without tissue remains reasonable when the operation would not change.",
-     "proposal_locator": "Operations · board meeting 'The diagnosis flag'; Gate 0 · Standard 'Treat an LR-M read as a reason to get tissue…'; Gate 1 · Standard 'If the transplant pathway is in play…' and Reasonable option 'Proceed to resection without tissue'",
-     "rationale": "This is where the disease is won or lost. NCCN already names raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for core needle biopsy even in a lesion meeting HCC imaging criteria, and the ILTS-ILCA consensus recommends biopsy in HCC candidates to rule out a mixed tumour. Against that, biopsy has its own costs and most of these diagnoses are still made on the specimen. The group has to decide whether the NCCN footnote becomes a local rule.",
+     "proposal": "At triage, flag possible combined HCC–CCA when a patient referred for HCC has elevated CA 19-9 or CEA, or any LR-M feature. An LR-M finding warrants tissue sampling. If the team is considering transplantation, obtain a core biopsy. Aspiration alone is insufficient. For patients proceeding directly to resection, surgery without prior biopsy is reasonable if the result would not change the operation.",
+     "proposal_locator": "Operations · board meeting 'The diagnosis flag'; Gate 0 · Standard 'Treat an LR-M read as a reason to get tissue…'; Transplant evaluation · Tissue diagnosis and Reasonable option 'Proceed to resection without tissue'",
+     "rationale": "The imaging findings and tumor markers help the team decide whether to request a biopsy. NCCN already names raised CA 19-9 or CEA with suspicion of iCCA or cHCC-CCA as an indication for core needle biopsy even in a lesion meeting HCC imaging criteria, and the ILTS-ILCA consensus recommends biopsy in HCC candidates to rule out a mixed tumour. Against that, biopsy has its own costs and most of these diagnoses are still made on the specimen. The group has to decide whether the NCCN footnote becomes a local rule.",
      "audit": "Pre-operative histology against specimen histology, every case; and the proportion of flagged cases in which the trigger was acted on.",
      "web": "chcca/#question-cHCC-CCA-D3",
      "number": 1,
@@ -303,7 +303,7 @@
      "divergence": "Guideline wording and recurrence patterns favour routine dissection, but no study shows a survival benefit, and the one cohort cited for selective dissection is confounded and reaches opposite conclusions on its two endpoints.",
      "proposal": "Standard (grade C): porta hepatis lymphadenectomy whenever cHCC-CCA is known or suspected, recording nodes retrieved and involved; where it was not suspected and no nodes were taken, document that as a decision with a reason. Do not extend routinely to para-aortic or splenic regions. What counts as an adequate harvest is left open.",
      "proposal_locator": "Gate 4 · Standard options; Gate 4 · Reasonable options (flagnote); Gate 4 · Avoid 'Do not extend the dissection…'",
-     "rationale": "No study shows a survival benefit for lymphadenectomy in this disease. The case for routine dissection is that nodal status is an AJCC category that cannot be recovered later, the lymph node is the second commonest site of first recurrence here but not in HCC, nodal metastasis is reported in 25–35% of cHCC-CCA, and the iCCA guideline that governs the staging system carries out a porta hepatis dissection. The case against is morbidity in a cirrhotic liver and a 179-patient cohort in which selective dissection showed no adjusted difference in overall survival (HR 0.78, 95% CI 0.46–1.30) — but that same cohort found adjusted progression-free survival significantly worse without dissection (HR 2.12, 95% CI 1.20–3.77), only 30% of patients had any dissection and only 26% of those reached 6 nodes, the indication was confounded by the pre-operative label (OR 3.33), and its 77-patient cHCC-CCA subgroup analyses were all non-significant.",
+     "rationale": "No study shows a survival benefit for lymphadenectomy in this disease. The case for routine dissection is that nodal status is an AJCC category that cannot be recovered later, the lymph node is the second commonest site of first recurrence here but not in HCC, nodal metastasis is reported in 25–35% of cHCC-CCA, and the iCCA guideline that defines the staging system carries out a porta hepatis dissection. The case against is morbidity in a cirrhotic liver and a 179-patient cohort in which selective dissection showed no adjusted difference in overall survival (HR 0.78, 95% CI 0.46–1.30) — but that same cohort found adjusted progression-free survival significantly worse without dissection (HR 2.12, 95% CI 1.20–3.77), only 30% of patients had any dissection and only 26% of those reached 6 nodes, the indication was confounded by the pre-operative label (OR 3.33), and its 77-patient cHCC-CCA subgroup analyses were all non-significant.",
      "audit": "Nodes retrieved and involved by pre-operative diagnosis, with nodal recurrence at two years.",
      "web": "chcca/#question-cHCC-CCA-D4",
      "number": 3,
@@ -605,7 +605,7 @@
      "divergence": "No ratified system roadmap or alignment worksheet exists for this disease, so outside the transplant question there is no institutional position to compare against.",
      "proposal": "No adoption decision is stated. The roadmap calls itself a first draft built from guidelines and primary literature that needs specialty review before it is treated as policy; where documents disagree it shows the disagreement rather than resolving it, and every flagnote is a decision not yet taken.",
      "proposal_locator": "What we are not sure about · item 22; References · 'No system roadmap exists'; Decisions · item 10 (why)",
-     "rationale": "Unlike the five existing disease pages, this one has no ratified roadmap behind it. The only local source is a transplant clinical practice guideline that is authoritative for one assessment and silent on the other nine. Every assessment outside the transplant question is a first draft written from guidelines and primary literature, and it needs specialty review before it is treated as institutional policy.",
+     "rationale": "The team has yet to approve a roadmap for this disease. The only local source is a transplant clinical practice guideline that is authoritative for one assessment and silent on the other nine. Every assessment outside the transplant question is a first draft written from guidelines and primary literature, and it needs specialty review before it is treated as institutional policy.",
      "audit": "Named owner, version and date, a multidisciplinary approval record, and an agreed update cycle covering NCCN editions, OPTN guidance revisions and the WHO classification.",
      "web": "chcca/#question-cHCC-CCA-D10",
      "number": 15,

@@ -112,7 +112,7 @@
       "divergence": "AASLD permits Y90 as an alternative to TACE in BCLC B. EASL favors systemic therapy for multiple tumors unsuitable for TACE or surgery, with selected lobar SIRT when systemic therapy is contraindicated. Both require reassessment after ineffective treatment; a fixed treatment count is not a substitute for response, reserve and access review.",
       "proposal": "Use a non-ranked selector based on treatment goal, anatomy, reserve and response. After each TACE, reassess decompensation, worsening reserve, selective access, disease distribution and treatment adequacy. The group must specify when another selective TACE or Y90 remains appropriate and when systemic treatment becomes the preferred next step. Portal-vein tumor invasion is assessed as advanced HCC. Device availability alone is not an indication; allow delayed response after radiation.",
       "proposal_locator": "Locoregional tab · Decision sequence, selector table and Stop and switch rules; Decisions table #4 (why)",
-      "rationale": "The selector is the page's operative content and it crosses six specialties; a concept everyone agrees with and a table nobody has signed is not a ratified pathway. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology each own part of it.",
+      "rationale": "The treatment table guides decisions about repeating TACE or changing treatment. Hepatobiliary and transplant surgery, hepatology, interventional radiology, radiation oncology, diagnostic radiology and medical oncology should review and approve the recommendations together.",
       "audit": "Record prior response, liver reserve, intended treatment goal, selected next modality and the reason for choosing further local treatment instead of systemic therapy."
     },
     {
@@ -159,7 +159,7 @@
     {
       "id": "HCC-D6",
       "n": 6,
-      "question": "Decide whether a non-invasive Baveno VIII rule-in or rule-out may stand in for HVPG when the resection decision turns on portal pressure, and make recording the criterion used, its value and its date a condition of proposing resection.",
+      "question": "Decide whether a non-invasive Baveno VIII rule-in or rule-out may stand in for HVPG when portal pressure could change the recommendation for resection, and make recording the criterion used, its value and its date a condition of proposing resection.",
       "kind": "clinical",
       "decisions": [
         "0",
@@ -169,26 +169,26 @@
         {
           "source": "Baveno VIII",
           "ref": "42624290",
-          "position": "Rule-in: liver stiffness ≥25 kPa (not obese MASLD), spleen stiffness >55 kPa, ANTICIPATE ≥75%; rule-out: ≤15 kPa with platelets ≥150. Its HCC statements are new, LoE 3 and weak, and non-invasive tests may not apply with macrovascular invasion.",
+          "position": "Baveno VIII lists liver stiffness ≥25 kPa in selected patients, spleen stiffness >55 kPa and an ANTICIPATE score ≥75% as findings that support CSPH. The liver stiffness threshold of 25 kPa does not apply to patients with obesity and MASLD. In patients with compensated advanced chronic liver disease, liver stiffness ≤15 kPa with platelets ≥150 × 10⁹/L can help exclude CSPH. The recommendations for HCC are weak (level 3 evidence). Macrovascular invasion may limit the accuracy of noninvasive tests.",
           "locator": "Baveno VIII, pp. 995–996, Figure 1 and statements 1.15–1.23."
         },
         {
           "source": "BCLC 2026",
           "ref": "41151697",
-          "position": "Accepts surrogate markers, citing Baveno VII for them, and keeps HVPG as the gold standard while allowing non-invasive tools to rule CSPH in or out.",
+          "position": "BCLC identifies HVPG as the reference test for CSPH and cites Baveno VII for noninvasive tests that help identify or exclude CSPH.",
           "locator": "Curative tab · Establishing CSPH"
         },
         {
           "source": "Baveno VII",
           "ref": "35120736",
-          "position": "Defines CSPH as HVPG of 10 mmHg or more, with non-invasive thresholds validated only in viral, alcohol-related and non-obese NASH disease; the roadmap reads it as describing risk, not deciding operability.",
+          "position": "An HVPG of 10 mmHg or higher defines CSPH. Researchers validated the noninvasive thresholds in patients with viral or alcohol-related liver disease or NASH without obesity. The roadmap uses these findings to assess surgical risk alongside other clinical factors.",
           "locator": "Baveno VII, pp. 960–963, Figure 1 on p. 963."
         }
       ],
-      "divergence": "BCLC keeps HVPG as gold standard while allowing non-invasive rule-in or rule-out, and the Baveno VIII HCC statements are weak, device-specific and unvalidated in obese MASLD.",
-      "proposal": "Measure HVPG when the resection decision turns on portal pressure; non-invasive rule-in is useful where HVPG is unavailable or declined, and in BCLC 0–A HCC without a >5 cm right-lobe nodule an ANTICIPATE score of 75% or more is only highly suggestive. Every resection proposal records the criterion used, its value and its date; an unsupported 'no portal hypertension' entry is not acceptable.",
-      "proposal_locator": "Curative tab · Establishing CSPH (Baveno criteria table, 'What to record'); Quick reference · CSPH table (v16 text)",
-      "rationale": "The Baveno VIII HCC statements are new, graded level of evidence 3 with weak strength, and the thresholds are device- and technique-specific and unvalidated in obese MASLD. Recording the criterion used, its value and its date must be a condition of proposing resection, because “no portal hypertension” without a stated basis is the most common way this decision is made on incomplete information.",
+      "divergence": "BCLC identifies HVPG as the reference test for CSPH. Noninvasive tests can help identify or exclude CSPH. The Baveno VIII recommendations for HCC are weak, and the thresholds vary by device. The thresholds have not been validated in patients with both obesity and MASLD.",
+      "proposal": "Measure the hepatic venous pressure gradient (HVPG) if the result could change whether you recommend liver resection. If HVPG measurement is unavailable or the patient declines the test, noninvasive tests can help assess portal hypertension. For patients with BCLC stage 0–A HCC and no right-lobe nodule larger than 5 cm, an ANTICIPATE score of 75% or higher strongly suggests clinically significant portal hypertension (CSPH). The score alone cannot confirm CSPH. For every proposed resection, document the test or criterion, the result and the date. If you conclude that the patient has no portal hypertension, explain which findings support that conclusion.",
+      "proposal_locator": "Curative treatment · How to assess portal hypertension · What to record",
+      "rationale": "Baveno VIII gives weak recommendations for patients with HCC based on level 3 evidence. The thresholds depend on the device and measurement technique. They have not been validated in patients with both obesity and MASLD. Recording the test, result and date lets the team check how the clinician assessed portal hypertension before recommending surgery.",
       "audit": ""
     },
     {
@@ -223,7 +223,7 @@
       "divergence": "No source cited in the roadmap addresses whether a large shunt lowers measured HVPG; the roadmap states the concern is unverified against a primary source.",
       "proposal": "Unresolved: hepatology is to rule before a sub-10 mmHg HVPG is treated as reassuring. Meanwhile a shunt on staging CT is treated as a staging finding, and in three settings (cured aetiology, portosinusoidal disorder, steatotic disease) neither a shunt nor a sub-threshold HVPG settles the question alone.",
       "proposal_locator": "Curative tab · 'Unresolved locally' callout and shunt situations; Quick reference · CSPH table footnote (v16 text)",
-      "rationale": "This is a physiological concern raised in practice that the roadmap has not verified against a primary source, and it decides whether a reassuring HVPG can be trusted in a patient with a shunt on staging CT. Hepatology has to rule on it before a sub-10 value is treated as reassuring.",
+      "rationale": "When staging CT shows a large spontaneous portosystemic shunt, ask hepatology whether an HVPG below 10 mmHg reliably reflects portal pressure in that patient. The team has raised this concern in clinical practice but has yet to verify the concern against a primary study.",
       "audit": ""
     },
     {
@@ -275,7 +275,7 @@
       ],
       "divergence": "AASLD permits targeted radioembolization or EBRT as alternatives to thermal ablation in nonsurgical BCLC A disease; BCLC also recognizes selected use. The draft retains thermal-ablation unsuitability as a local selection condition for discussion. Agree phenotype, dose planning and interpretation of single-arm imaging and pathology outcomes; no universal curative size cutoff or superiority over ablation is established.",
       "proposal": "Reasonable, grade C (Preferred in the selector for its phenotype): a selected definitive curative-intent option for solitary localized HCC when ablation is unsuitable, with full arterial coverage and ablative dosimetry. Strongest evidence is 3 cm or less; 8 cm is not a universal cut-off; unavailable personalised dosimetry is a caution; curative claims do not transfer to lobar Y-90.",
-      "proposal_locator": "Stage A Reasonable · Radiation segmentectomy; Locoregional selector row; Ratification list · Interventional radiology",
+      "proposal_locator": "Stage A Reasonable · Radiation segmentectomy; Locoregional selector row; Decisions awaiting approval · Interventional radiology",
       "rationale": "Single-arm imaging and pathology studies support local tumor destruction. Gabr found complete necrosis in 30/45 surgical specimens (67%), including 11/11 after >400 Gy to the perfused segment. These selected cohorts do not establish superiority or survival benefit. LEGACY included later transplant or resection in 28%, so survival cannot be attributed to radiation alone. Retain the current grade C and explain these limits during consent.",
       "audit": ""
     },
@@ -357,7 +357,7 @@
       ],
       "divergence": "BCLC, AASLD and ASTRO recognize selected early-stage EBRT alternatives. This does not establish universal equivalence or superiority to resection or ablation; local selection, constraints and evidence presentation require agreement.",
       "proposal": "Retain SBRT as a selected definitive alternative when surgery or thermal ablation is unsuitable and uninvolved liver and adjacent-organ constraints can be met; prior catheter-therapy failure is not required. Radiation oncology and the MDT agree selection and constraints. Report the external guideline recommendation separately from the local evidence grade.",
-      "proposal_locator": "Stage 0 and Stage A Reasonable · SBRT; Locoregional selector SBRT row; Ratification list · Radiation oncology; Decisions table #10 (why)",
+      "proposal_locator": "Stage 0 and Stage A Reasonable · SBRT; Locoregional selector SBRT row; Decisions awaiting approval · Radiation oncology; Decisions table #10 (why)",
       "rationale": "The supporting survival figures come from a retrospective multinational individual-patient cohort from 30 of 96 invited centres (31%) with prior publications meeting prespecified technical standards, with no resection, ablation or TACE arm and a formally violated proportional hazards assumption. Radiation oncology must agree what grade that supports.",
       "audit": ""
     },
@@ -555,7 +555,7 @@
       "divergence": "No pre-transplant washout interval is prospectively validated; the earlier pooled review addresses post-transplant use, and the pre-transplant cohorts are observational.",
       "proposal": "Pre-transplant checkpoint inhibitors only through transplant-specific review (Reasonable C, TX-TIMING), with washout, immunosuppression plan and alternative agreed before the first dose; the record covers the last dose, the proposed interval, urgency, alternatives and transplant-governance sign-off. The OPEN decision in the transplant protocol controls, and the stricter of OPTN and local policy governs.",
       "proposal_locator": "Stage C Reasonable · pre-transplant checkpoint inhibitor (v16 text); Decisions table #15 (why); Transplant tab · Four kinds of statement",
-      "rationale": "The earlier 52-patient review concerns ICI AFTER LT and cannot define a pre-LT washout. Pre-LT cohorts provide observational timing evidence, not a universally safe cutoff. Agree the plan before the first dose and record last exposure, proposed interval, urgency, alternatives and transplant-governance approval. The transplant protocol’s OPEN decision remains controlling. Record the last doses of the ICI and bevacizumab separately and plan for an early graft offer. Prior ICI alone does not preclude an HCC exception.",
+      "rationale": "The earlier 52-patient review concerns ICI AFTER LT and cannot define a pre-LT washout. Pre-LT cohorts provide observational timing evidence, not a universally safe cutoff. Agree the plan before the first dose and record last exposure, proposed interval, urgency, alternatives and transplant-governance approval. The transplant protocol’s OPEN decision remains controlling. Record the last doses of the ICI and bevacizumab separately and plan for an early graft offer. Prior ICI treatment alone does not rule out an HCC exception.",
       "audit": ""
     },
     {
@@ -665,7 +665,7 @@
       ],
       "divergence": "No source disagreement; the risk is staleness, because binding OPTN policy changes without notice to the document.",
       "proposal": "Every criterion drawn from OPTN policy, drug labelling or device authorisation is to be re-verified at implementation and at each scheduled review; OPTN criteria were last checked on 1 October 2026 and NCCN positions are quoted from v2.2026. No owner or calendar date is named.",
-      "proposal_locator": "Provenance; Status banner; Ratification list · Programme operations",
+      "proposal_locator": "Provenance; Status banner; Decisions awaiting approval · Programme operations",
       "rationale": "OPTN policy is binding and changes without notice to this document, and every numeric criterion must be re-verified against the current Policy 9 text before it is applied to a listing decision. Without a named owner and a date, the page silently goes stale.",
       "audit": ""
     },
@@ -943,7 +943,7 @@
       "question": "Alternative surveillance with abbreviated MRI: indications and capacity.",
       "kind": "clinical",
       "proposal": "No proposal stated in the roadmap; the programme decides.",
-      "proposal_locator": "Not found in the roadmap text or page data beyond this ratification item",
+      "proposal_locator": "Not found in the roadmap text or page data beyond this item awaiting approval",
       "positions": []
     },
     {
@@ -1010,7 +1010,7 @@
       "specialty": "Interventional radiology",
       "question": "Per-session TACE response and reserve review, including what counts as technically adequate treatment.",
       "kind": "clinical",
-      "proposal": "Assess response, technical adequacy, hepatic reserve and treatment intent after each session; define these inputs locally rather than using a mandatory session count.",
+      "proposal": "After each session, assess treatment response, technical adequacy, liver function and the goal of treatment. Agree on local criteria for repeating treatment. Avoid a fixed number of sessions.",
       "proposal_locator": "Stage B Avoid (note); Locoregional tab · Stop and switch rules; What we are not sure about #32",
       "positions": [
         {

@@ -669,7 +669,7 @@ window.ContextualCopy = {
       "concise": "NLRB exception review: biopsy-proven mixed HCC–iCCA, solitary ≤3 cm, cirrhosis, unresectable, 6 months stability after local/systemic therapy, no extrahepatic disease; MMaT−3."
     },
     "chcca/1/standard/1": {
-      "source": "If the transplant pathway is in play, tissue is mandatory, not optional — the OPTN review-board criteria require biopsy-proven mixed HCC-iCCA, and the transperitoneal-route prohibition you apply in perihilar disease does not carry over here.",
+      "source": "If the team is considering transplantation, obtain a tissue diagnosis. The OPTN review board requires biopsy confirmation of mixed HCC-iCCA. The restriction on transperitoneal biopsy for perihilar disease does not apply to mixed HCC-iCCA.",
       "concise": "Transplant assessment requires biopsy-proven mixed HCC–iCCA. The pCCA transperitoneal-biopsy prohibition does not apply here."
     },
     "chcca/7/standard/1": {

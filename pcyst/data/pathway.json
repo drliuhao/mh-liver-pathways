@@ -1578,7 +1578,7 @@
   },
   {
    "t": "The 2.5 mm per year growth threshold was chosen by how often it had been published, not by how well it performed.",
-   "why": "Kyoto 2024 states that reported predictive growth rates range from 0.96 to 3.5 mm per year and that 2.5 mm per year was 'reported most frequently', and adopts it on that basis. The resulting variable does perform in one cohort — subdistribution hazard ratio 3.83 (95% CI 2.14 to 6.86) — but a threshold selected by vote frequency among candidate values is a grade D derivation however good the hazard ratio looks afterwards. There are now four definitions in play, not three: Kyoto 2.5 mm per year, ACG more than 3 mm per year, Fukuoka 2017 5 mm over 2 years and the European guideline 5 mm per year. None has published measurement reproducibility, and the AGA technical review found that an increase in cyst size was not a statistically significant risk factor for malignancy at all."
+   "why": "Kyoto 2024 states that reported predictive growth rates range from 0.96 to 3.5 mm per year and that 2.5 mm per year was 'reported most frequently', and adopts it on that basis. The resulting variable does perform in one cohort — subdistribution hazard ratio 3.83 (95% CI 2.14 to 6.86) — but a threshold selected by vote frequency among candidate values is a grade D derivation however good the hazard ratio looks afterwards. Four definitions are currently used. Kyoto 2.5 mm per year, ACG more than 3 mm per year, Fukuoka 2017 5 mm over 2 years and the European guideline 5 mm per year. None has published measurement reproducibility, and the AGA technical review found that an increase in cyst size was not a statistically significant risk factor for malignancy at all."
   },
   {
    "t": "Duct growth predicted later cancer where cyst growth did not, and no guideline uses it.",
@@ -1726,7 +1726,7 @@
    {
     "n": 3,
     "q": "The stopping rule: continue while fit, stop at 5 years of stability, or stop by age and size?",
-    "why": "Each has a different failure mode. Continuing indefinitely commits imaging to patients who will die of something else; stopping at 5 years accepts a documented 4.4% rate of invasive cancer after that point in one referral cohort; the age-and-size rule rests on two and three cancers with confidence intervals compatible with a threefold excess, in a retrospective cohort no guideline has endorsed. The three supporting cohorts differ in baseline selection, in conditioning on survival to 5 years, in whether high-grade dysplasia counts as an event against an invasive-cancer comparator, and in how long they watched past the mark — and those four differences account for their opposite conclusions. Choosing a rule means choosing one of those designs.",
+    "why": "Each has a different failure mode. Continuing indefinitely commits imaging to patients who will die of something else; stopping at 5 years accepts a documented 4.4% rate of invasive cancer after that point in one referral cohort; the age and size thresholds are based on two and three cancers with confidence intervals compatible with a threefold excess, in a retrospective cohort no guideline has endorsed. The three supporting cohorts differ in baseline selection, in conditioning on survival to 5 years, in whether high-grade dysplasia counts as an event against an invasive-cancer comparator, and in how long they watched past the mark — and those four differences account for their opposite conclusions. Choosing a rule means choosing one of those designs.",
     "audit": "Stopping decisions by rule applied, and any pancreatic cancer diagnosed after surveillance stopped, reported as a named event."
    },
    {
@@ -1743,7 +1743,7 @@
    },
    {
     "n": 6,
-    "q": "Cyst fluid panel: does glucose replace CEA as first-line, is cytology mandatory on every aspirate, and is molecular testing offered and funded?",
+    "q": "Should we test cyst fluid for glucose first instead of CEA? Should we send every aspirate for cytology? Will we offer and fund molecular testing?",
     "why": "Glucose outperformed CEA head to head on pooled data, but neither ACG nor the European guideline names it, Kyoto quotes it without recommending it, and the two meta-analyses behind it pool largely the same seven primary studies so are not independent confirmation of each other. The molecular panel has good prospective multi-institutional data, is required by no guideline, is a single laboratory's assay analysed in a single laboratory, has a coverage question, and has a sensitivity of 47% rather than 90% for mucinous cystic neoplasm specifically. [PAYER]",
     "audit": "Tests sent per aspirate, non-diagnostic rate, and whether each result changed the recorded plan."
    },
@@ -1761,7 +1761,7 @@
    },
    {
     "n": 9,
-    "q": "What happens to high-grade dysplasia at the duct margin when clearing it requires a total pancreatectomy?",
+    "q": "If the frozen section shows high-grade dysplasia at the duct margin, should the surgeon proceed to total pancreatectomy when no smaller resection can clear the margin?",
     "why": "Kyoto 2024 recommends additional resection for high-grade dysplasia at the frozen-section margin and, separately, permits leaving it. The full text conditions the permission on the patient being older or frail, on invasive cancer already being present so that prognosis is set by the invasive component, and on colloid-type disease. The unresolved case is high-grade dysplasia at the margin with no invasive component in a fit patient, where clearing it may mean a total pancreatectomy at 25% major morbidity and 6% 30-day mortality (95% CI 4 to 8%). This should not be settled for the first time in theatre. [EXPERTISE]",
     "audit": "Margin grade, extent taken, 90-day morbidity and mortality, and remnant recurrence."
    },
@@ -1780,7 +1780,7 @@
    {
     "n": 12,
     "q": "Who owns the cyst registry, the recall report and the annual review of this page against current guideline versions?",
-    "why": "Every schedule here assumes the next scan happens, and the default failure mode of a surveillance programme is silence. Kyoto 2024, ACG 2018, the European 2018 guideline and NCCN all revise on different cycles, and this page is a first draft with no ratified roadmap behind it.",
+    "why": "Every schedule here assumes the next scan happens, and the default failure mode of a surveillance programme is silence. Kyoto 2024, ACG 2018, the European 2018 guideline and NCCN all revise on different cycles, and the team has yet to approve this draft roadmap.",
     "audit": "Named owner, with the guideline edition and date recorded, an agreed update cycle, and a monthly overdue-by-name report."
    },
    {
@@ -1816,13 +1816,13 @@
    {
     "n": 18,
     "q": "Which cysts are formally released, and in writing — serous cystadenoma, pseudocyst, resected mucinous cystic neoplasm without cancer?",
-    "why": "ACG makes three strong recommendations for discharge: no follow-up after resection of a serous cystadenoma, pseudocyst or other benign cyst, none after a resected mucinous cystic neoplasm without cancer, and the European guideline releases a radiologically confident serous cystadenoma after one year to symptom-based follow-up only. The strong recommendation for mucinous cystic neoplasm rests on an absence of events in a 90-patient series and a 344-case review. Against that, ACG asks for yearly follow-up for at least 5 years after resection of a solid pseudopapillary neoplasm, on a 4.4% recurrence rate at a median of 50.5 months, which this page previously omitted. Leaving benign lesions on a surveillance list is the clearest avoidable waste in the pathway; discharging the wrong one is not recoverable.",
+    "why": "ACG makes three strong recommendations for discharge: no follow-up after resection of a serous cystadenoma, pseudocyst or other benign cyst, none after a resected mucinous cystic neoplasm without cancer, and the European guideline releases a radiologically confident serous cystadenoma after one year to symptom-based follow-up only. The strong recommendation for mucinous cystic neoplasm is based on the absence of events in a 90-patient series and a review of 344 cases. Against that, ACG asks for yearly follow-up for at least 5 years after resection of a solid pseudopapillary neoplasm, on a 4.4% recurrence rate at a median of 50.5 months, which this page previously omitted. Leaving benign lesions on a surveillance list is the clearest avoidable waste in the pathway; discharging the wrong one is not recoverable.",
     "audit": "Patients formally discharged by entity and reason, and any later presentation of a discharged lesion reported as a named event."
    },
    {
     "n": 19,
     "q": "Which non-guideline adjuncts are offered — and is the page's own evidence summary reviewed when they are proposed?",
-    "why": "Through-the-needle microforceps biopsy is in none of the four guidelines, its superiority claim over aspiration rests on two retrospective within-patient comparisons with an odds ratio spanning 1.12 to 67.12, and the meta-analysis's own results text states there was no significant difference in accuracy — contradicting its abstract. Needle-based confocal laser endomicroscopy is recommended <i>against</i> by the European guideline at GRADE 1C, and in the best training study trained readers reached only 57% sensitivity for mucinous cystic neoplasm and 65% for serous cystadenoma with interobserver agreement of kappa 0.32 and 0.44, which undercuts the economic case for it. Endoscopic ablation resolves cysts in 33 to 79% with adverse events in about 12%, has produced an adenocarcinoma after treatment, does not remove the need for surveillance, and Kyoto 2024 says it should only be performed in a clinical trial. If any of these is offered here it needs an indication, a consent form and a registry.",
+    "why": "Through-the-needle microforceps biopsy is in none of the four guidelines, the claim that it outperforms aspiration is based on two retrospective comparisons in the same patients with an odds ratio spanning 1.12 to 67.12, and the meta-analysis's own results text states there was no significant difference in accuracy — contradicting its abstract. Needle-based confocal laser endomicroscopy is recommended <i>against</i> by the European guideline at GRADE 1C, and in the best training study trained readers reached only 57% sensitivity for mucinous cystic neoplasm and 65% for serous cystadenoma with interobserver agreement of kappa 0.32 and 0.44, which undercuts the economic case for it. Endoscopic ablation resolves cysts in 33 to 79% with adverse events in about 12%, has produced an adenocarcinoma after treatment, does not remove the need for surveillance, and Kyoto 2024 says it should only be performed in a clinical trial. If any of these is offered here it needs an indication, a consent form and a registry.",
     "audit": "Use of each adjunct by indication, adverse events, whether the result changed the plan, and final histology where an operation followed."
    }
   ]

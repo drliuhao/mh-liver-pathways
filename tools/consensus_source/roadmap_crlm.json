@@ -78,7 +78,7 @@
   {
    "id": "CRLM-D4",
    "n": 4,
-   "question": "Ratify the written liver transplant protocol for CRLM: eligibility, review-board route, graft strategy including living donation, registry dataset and recurrence plan.",
+   "question": "Approve the written liver transplant protocol for CRLM: eligibility, review-board route, graft strategy including living donation, registry dataset and recurrence plan.",
    "kind": "governance",
    "decisions": [
     "4"
@@ -153,7 +153,7 @@
    "proposal": "The roadmap leaves the either/or open but constrains it: a favourable prognostic score must not justify listing outside the protocol, any pathway beyond the guidance criteria needs its own approved protocol and may not be presented as exception-eligible, the stricter criteria govern, and a mandatory registry records whether criteria were met or exceeded.",
    "proposal_locator": "Gate 4 · Reasonable 'Use the Oslo score…' (avoid); Gate 4 · Avoid 'Ad hoc listing…'; Gate 4 · Deceased-donor option (flagnote); What we are not sure about · 'Transplantation should be offered beyond TransMet criteria'",
    "rationale": "There is no randomised evidence outside the TransMet population, and the roadmap lists this among the statements that are locally reasonable but not evidence based.",
-   "audit": "Mandatory registry recording whether criteria were met or exceeded, recurrence site and post-recurrence survival."
+   "audit": "For each patient, record whether the patient met or exceeded the criteria, where the cancer recurred and how long the patient survived after recurrence."
   },
   {
    "id": "CRLM-D6",
@@ -354,7 +354,7 @@
    "divergence": "OPTN/NLRB, IHPBA and ESMO describe different purposes and candidate groups. BRAF wild type, microsatellite stability and the stated chronology are requirements of the described NLRB CRLM request route; a local vote cannot waive them. Additional PET, age, histology and treatment-response restrictions, or a separately approved investigational route, require explicit local decisions.",
    "proposal": "Apply the current NLRB requirements to each CRLM MELD-exception request. State separately which additional clinical criteria the programme adopts from TransMet, IHPBA or ESMO, with each source named. A candidate outside the NLRB route may be discussed only through the relevant clinical, allocation and institutional review; this is not automatic transplant eligibility or an exception-points entitlement.",
    "proposal_locator": "Gate 4 · Standard option 'Deceased-donor transplantation…' (flagnote); Quick reference · transplant decision points (foot); What we are not sure about · 'There is one set of criteria…'",
-   "rationale": "Allocation eligibility and clinical selection answer different questions. A single table should identify the required criteria for the request being filed, additional local restrictions and any proposed research criteria. This removes the ambiguous instruction that the strictest criterion always governs without allowing a local consensus vote to change allocation requirements.",
+   "rationale": "Allocation eligibility and clinical selection answer different questions. A single table should identify the required criteria for the request being filed, additional local restrictions and any proposed research criteria. This removes the ambiguous instruction that the team always applies the strictest criterion without allowing a local consensus vote to change allocation requirements.",
    "audit": "A single written criteria table in the protocol, with the source of every assessment named and every conflict shown as resolved; conformance checked for each listed patient."
   },
   {
@@ -382,7 +382,7 @@
    "divergence": "The NLRB initial request excludes CEA >80 µg/L; extensions require CEA <80 µg/L. Its progression criterion is >10% diameter increase or new lesions; record clinical RECIST 1.1 assessment separately.",
    "proposal": "Apply the NLRB request-specific criteria: initial exclusion CEA >80 µg/L; extensions CEA <80 µg/L; progression >10% diameter increase or new lesions. Record clinical RECIST 1.1 assessment separately.",
    "proposal_locator": "Gate 4 · Standard 'Keep the candidate inside protocol while waiting…' (note); Quick reference · transplant decision points (foot)",
-   "rationale": "Initial and extension requests have their own CEA requirements. NLRB progression criteria govern exception review; RECIST 1.1 describes the clinical treatment response.",
+   "rationale": "Initial and extension requests have their own CEA requirements. Use NLRB progression criteria for exception review. Use RECIST 1.1 to assess treatment response.",
    "audit": "CEA, request type and radiographic progression documented against the applicable NLRB criteria before filing.",
    "resolved": true,
    "status": "Guidance criteria — no local threshold decision"
@@ -475,7 +475,7 @@
     }
    ],
    "divergence": "EPOCH met surrogate endpoints without a survival gain and ASCO advises against routine SIRT, while the DEBIRI survival signal comes from one small trial against an obsolete comparator.",
-   "proposal": "Keep second-line Y90 (Reasonable, grade B) and TACE or DEBIRI (grade D) as hepatic-control options for selected liver-dominant refractory disease, never offered for survival, with no set priority among them; record intent as control with a reassessment date, restage before repeating, check HAI eligibility before liver radiation; IR to ratify the regional-control label and not-first-line use.",
+   "proposal": "Keep second-line Y90 (Reasonable, grade B) and TACE or DEBIRI (grade D) as hepatic-control options for selected liver-dominant refractory disease, never offered for survival, with no set priority among them; record intent as control with a reassessment date, restage before repeating, check HAI eligibility before liver radiation; IR to confirm the regional-control label and not-first-line use.",
    "proposal_locator": "Gate 5 · Standard 'Record the intent as control…'; Gate 5 · Reasonable options (order, flagnote)",
    "rationale": "EPOCH did not demonstrate OS benefit (14.0 versus 14.4 months), with grade ≥3 events in 68% and three possibly related deaths. The small DEBIRI trial reported OS 22 versus 15 months (P=.031), but its older comparator and reporting limitations restrict application. These results do not establish routine superiority to current systemic treatment; ASCO does not recommend SIRT routinely.",
    "audit": "Every transarterial case recorded with intent, reassessment date and hepatic reserve before and after; cumulative radiation record maintained and HAI eligibility checked before liver irradiation."
@@ -601,20 +601,20 @@
   {
    "id": "CRLM-D18",
    "n": 18,
-   "question": "Pilot for 90 days, audit 20 consecutive cases, then revise before approval as a clinical practice guideline.",
+   "question": "Should the program run a 90-day pilot, audit 20 consecutive cases and revise the draft before seeking approval as a clinical practice guideline?",
    "kind": "governance",
    "decisions": [],
    "positions": [],
    "divergence": "No source positions; programme decision.",
    "proposal": "The roadmap describes itself as a draft pending multidisciplinary and institutional governance review, not active clinical policy; its operating requirements are grade D by construction and are to be audited for adherence rather than effectiveness, against the dashboard measures.",
    "proposal_locator": "Provenance; Operations · The board meeting (closing note); The dashboard",
-   "rationale": "This is a draft for multidisciplinary and institutional governance review, not active clinical policy, and the operating measures are grade D by construction.",
+   "rationale": "The draft still requires multidisciplinary and institutional approval. The proposed operating measures carry grade D because they reflect local consensus.",
    "audit": "The 20-case audit against the dashboard measures, with revisions recorded before approval."
   },
   {
    "id": "CRLM-D19",
    "n": 19,
-   "question": "Ratify early HAI review, disease-specific selection and programme safeguards.",
+   "question": "Approve early HAI review, disease-specific selection and programme safeguards.",
    "kind": "governance",
    "decisions": [
     "3",
