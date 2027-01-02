@@ -61,10 +61,10 @@
               {
                 "key": "hcc_sinha2019",
                 "design_population": "Single-center all-comers analysis: 74 beyond-UCSF-DS patients versus 133 bounded UCSF-DS patients.",
-                "selection": "All-comers exceeded the established downstaging burden limits; full-text confirmation of era and entry exclusions remains pending.",
-                "results": "Downstaging success: 64.8% versus 84.2%. Three-year dropout: 80.0% versus 36.1%. LT: 10/74 (13.5%) all-comers versus 59.0% of bounded patients. Five-year intention-to-treat survival: 21.1% versus 56.0%; three of ten all-comer recipients recurred. Number plus largest diameter >8 and Child-Pugh B/C predicted dropout.",
-                "limits": "Strong counterevidence to unlimited entry, but small historical single-center cohort. Primary abstract only; treatment-entry timing and endpoint definitions require full text. Not a validation of a ≤12 cutoff.",
-                "locator": "Published primary abstract, PMID 30779440, Results."
+                "selection": "Patients above UCSF entry limits had no radiographic vascular invasion or extrahepatic disease. The center required six months of stability after downstaging in this group versus three months in the comparison group.",
+                "results": "Downstaging succeeded in 64.8% versus 84.2%. From first treatment, three-year dropout was 80.0% versus 36.1% and five-year survival was 21.1% versus 56.0%. Transplantation occurred in 10/74 (13.5%) versus 78/133 (reported as 58.6%). Three of ten recipients in the first group had recurrence. A tumor count plus largest diameter in cm above 8 and Child–Pugh B or C predicted dropout.",
+                "limits": "The protocols differed in observation time and how the team handled new lesions. This small single-center series does not validate an upper limit of 12. The abstract gives 59.0% for the UCSF group. The Results give 78/133.",
+                "locator": "Sinha et al., PMID 30779440. PDF pp. 2–5 describe eligibility and transplantation. See pp. 5–8 for dropout and outcomes."
               },
               {
                 "key": "hcc_merits_ac2023",
@@ -249,17 +249,17 @@
                 "key": "pvtt_choi",
                 "design_population": "Retrospective selected LDLT recipients with PVTT, n=34.",
                 "selection": "Segmental involvement n=27; first-order/lobar involvement n=7. These are study-defined anatomical groups.",
-                "results": "Five-year OS was 50.3% for segmental and 14.3% for first-order/lobar involvement. Segmental five-year DFS was 63.9%; a numeric lobar DFS estimate was not available in the verified primary abstract.",
-                "limits": "Very small lobar group, retrospective recipient selection and no all-downstaging-entry denominator. OS and DFS are retained as reported, not converted into recurrence risk.",
-                "locator": "Primary published abstract, PMID 28480517; full text required for endpoint definitions and patient selection."
+                "results": "Five-year overall survival was 50.3% with segmental invasion and 14.3% with lobar invasion. The authors reported five-year disease-free survival of 63.9% and 14.3%, respectively. Recurrence occurred in 9/27 and 6/7.",
+                "limits": "Only seven patients had lobar invasion. Eleven of 27 segmental cases were diagnosed on explant. The analysis excluded early deaths. The reported disease-free survival cannot be used to calculate the recurrence proportion.",
+                "locator": "Choi et al., PMID 28480517. PDF pp. 2–3 describe selection. See pp. 5–6 and Figure 3 for outcomes."
               },
               {
                 "key": "pvtt_yang",
                 "design_population": "Retrospective 75-recipient PVTT cohort.",
-                "selection": "Vp2 and Vp3 were combined; Vp4 was separately analyzed. Subgroup sample sizes remain unverified without complete text.",
+                "selection": "Forty-seven recipients had Vp2 or Vp3 involvement and 28 had Vp4 involvement. The authors analyzed Vp2 and Vp3 together.",
                 "results": "Three-year OS/RFS were 65.4%/40.0% for Vp2–3 combined and 30.6%/21.4% for Vp4.",
-                "limits": "Do not split combined Vp2–3 results into invented grade-specific estimates. No verified all-entry denominator or grade-specific recurrence counts; endpoint death handling needs full text.",
-                "locator": "Primary journal abstract, PMID 32303439, Results."
+                "limits": "The authors counted recurrence as the event for recurrence-free survival. Median follow-up was 19.1 months. The study cannot estimate outcomes for all patients starting downstaging or for Vp3 alone.",
+                "locator": "Yang et al., PMID 32303439. PDF pp. 2–4 describe the groups, endpoints and outcomes."
               },
               {
                 "key": "pvtt_ye",
@@ -354,7 +354,7 @@
                 "selection": "Only transplanted patients; washout categories <30, 30–50 and >50 days.",
                 "results": "Rejection occurred in 24/119 (20.2%), median nine days after LT. Six of 24 rejection cases lost the graft—6/119 (5.0%) of all recipients. Relative to >50 days, univariate rejection odds ratios were 21.3 (95% CI 5.93–103) for <30 days and 9.48 (2.47–46.8) for 30–50 days.",
                 "limits": "Retrospective association, broad confidence intervals and selection by transplant timing; no untreated comparator or all-ICI-treatment denominator. >50 days is not a prospectively validated safe threshold.",
-                "locator": "Primary abstract, PMID 40042053; complete publisher PDF inaccessible."
+                "locator": "Moeckli et al., PMID 40042053. PDF pp. 3–8 describe ascertainment, graft loss and rejection by time since the last dose."
               },
               {
                 "key": "ipd",
@@ -461,7 +461,7 @@
                 "selection": "Excluded LDLT and non-HCC exceptions; longitudinal two-week sequential-trial approach with inverse-probability censoring weights; 67%/33% internal split.",
                 "results": "Estimated mean benefit over five years from LT was 2.30 years for non-HCC, 1.19 for T2 and 1.45 for initially outside-criteria HCC.",
                 "limits": "The calculator is explicitly for patients who actually underwent transplant and met study criteria; it does not directly validate prioritizing every waiting candidate. No external test in PVTT or high-risk LDLT. Do not equate an average-on-treated estimand with conditional benefit for the whole waiting list.",
-                "locator": "Primary full HTML, Methods and Tables 1–2, PMC10685016; PDF download unavailable."
+                "locator": "Goudsmit et al., PMID 38034881. See the Methods and Tables 1–2 in the article PDF."
               },
               {
                 "key": "hcc_allen2024",
@@ -3136,7 +3136,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5076380/",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1136%2Fbmj.i5239&lang=en",
-      "review_depth": "Primary journal HTML checklist, scope and explanations reviewed; complete PDF pending"
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "crlm_haip": {
       "key": "crlm_haip",
@@ -3228,7 +3228,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1111%2Fj.1600-6143.2011.03972.x&lang=en",
-      "review_depth": "Primary full HTML Methods, Results and complication tables reviewed; local PDF pending"
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "donor_finance": {
       "key": "donor_finance",
@@ -3253,7 +3253,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1111%2Fajt.14055&lang=en",
-      "review_depth": "Primary full HTML financial-results section and abstract verified; local PDF pending"
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "donor_xiao": {
       "key": "donor_xiao",
@@ -3267,7 +3267,7 @@
       "url": "https://doi.org/10.1097/LVT.0000000000000303",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1097%2FLVT.0000000000000303&lang=en",
-      "review_depth": "Primary journal abstract verified; complete PDF and overlap audit pending"
+      "review_depth": "The HCC library includes the PDF. Potential overlap with earlier donor cohorts remains unresolved."
     },
     "dream": {
       "key": "dream",
@@ -3606,7 +3606,7 @@
       "url": "https://doi.org/10.1016/j.jhep.2024.03.020",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.jhep.2024.03.020&lang=en",
-      "review_depth": "Primary abstract and publisher Methods/Results/Table 3 reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_design": {
       "key": "hcc_design",
@@ -3646,7 +3646,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.jhepr.2023.100907&lang=en",
-      "review_depth": "Primary full HTML Methods/Results and Tables 1–2 reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_huang2023": {
       "key": "hcc_huang2023",
@@ -3666,7 +3666,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.cgh.2022.08.023&lang=en",
-      "review_depth": "Primary abstract and publisher Methods/Results reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_lai2017": {
       "key": "hcc_lai2017",
@@ -3751,7 +3751,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.ajt.2023.07.021&lang=en",
-      "review_depth": "Primary PMC Methods/Results and outcome tables reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_prosepe2026": {
       "key": "hcc_prosepe2026",
@@ -3790,7 +3790,7 @@
       "url": "https://doi.org/10.1002/hep.30570",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1002%2Fhep.30570&lang=en",
-      "review_depth": "Published primary abstract only; complete full text needed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_sposito2026": {
       "key": "hcc_sposito2026",
@@ -3830,7 +3830,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1001%2Fjamasurg.2022.2800&lang=en",
-      "review_depth": "Primary PMC Methods/Results and survival tables reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_yao2015": {
       "key": "hcc_yao2015",
@@ -3855,7 +3855,7 @@
         }
       ],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1002%2Fhep.27752&lang=en",
-      "review_depth": "Primary PMC full text, Methods/Results and outcome figures reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hccjama": {
       "key": "hccjama",
@@ -4088,7 +4088,7 @@
       "url": "https://doi.org/10.1016/j.jhep.2026.02.019",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.jhep.2026.02.019&lang=en",
-      "review_depth": "Primary abstract and accessible publisher Results sections; complete full text needed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "ipd": {
       "key": "ipd",
@@ -4147,7 +4147,7 @@
       "url": "https://doi.org/10.1111/liv.70692",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1111%2Fliv.70692&lang=en",
-      "review_depth": "Primary full HTML and indexed publisher PDF Methods/Results reviewed; actual complete PDF download blocked."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "lunsford": {
       "key": "lunsford",
@@ -4203,7 +4203,7 @@
       "url": "https://doi.org/10.1097/HEP.0000000000001289",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1097%2FHEP.0000000000001289&lang=en",
-      "review_depth": "Primary published abstract; complete full text needed. Repository returned access challenge."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "murad": {
       "key": "murad",
@@ -4584,7 +4584,7 @@
       "url": "https://doi.org/10.1002/lt.24782",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1002%2Flt.24782&lang=en",
-      "review_depth": "Primary published abstract only; complete full text needed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "pvtt_soin": {
       "key": "pvtt_soin",
@@ -4598,7 +4598,7 @@
       "url": "https://doi.org/10.1097/TP.0000000000003162",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1097%2FTP.0000000000003162&lang=en",
-      "review_depth": "Primary abstract and publisher HTML Methods/Results reviewed; complete PDF not saved."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "pvtt_yang": {
       "key": "pvtt_yang",
@@ -4612,7 +4612,7 @@
       "url": "https://doi.org/10.1016/j.hbpd.2020.03.009",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.hbpd.2020.03.009&lang=en",
-      "review_depth": "Primary journal abstract only; complete full text needed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "pvtt_ye": {
       "key": "pvtt_ye",
@@ -4829,7 +4829,7 @@
       "url": "https://doi.org/10.1016/j.jhep.2024.09.003",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1016%2Fj.jhep.2024.09.003&lang=en",
-      "review_depth": "Primary published abstract and accessible publisher material; complete full text needed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "wehrle": {
       "key": "wehrle",
@@ -5225,7 +5225,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261024/",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.21037%2Fjgo-24-764&lang=en",
-      "review_depth": "PubMed abstract reviewed; full text not reviewed."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "hcc_mergental2012": {
       "key": "hcc_mergental2012",
@@ -5371,7 +5371,7 @@
       "url": "https://doi.org/10.1111/j.1432-2277.2006.00412.x",
       "pdf_links": [],
       "tmc": "https://thslc-houston.primo.exlibrisgroup.com/discovery/search?vid=01TEXASHEALTH_HOUSTON%3ATMC_INST&query=any,contains,10.1111%2Fj.1432-2277.2006.00412.x&lang=en",
-      "review_depth": "PubMed abstract reviewed; full text pending."
+      "review_depth": "The HCC library includes the article PDF and a study note."
     },
     "cca_campbell2026": {
       "key": "cca_campbell2026",

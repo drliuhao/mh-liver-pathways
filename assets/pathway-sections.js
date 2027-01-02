@@ -112,7 +112,7 @@
     const evCss = document.createElement('link'); evCss.rel = 'stylesheet'; evCss.href = new URL('assets/roadmap-evidence.css?v=20261228-hcc-rupture1', root); document.head.append(evCss);
     ev.addEventListener('load', () => { const box = document.getElementById('pathway-closing'); if (box) renderEv(box); });
   }
-  fetch(new URL('transplant/assets/pathway-sections.json?v=20261228-hcc-rupture1', root)).then(r => r.ok ? r.json() : null).then(j => {
+  fetch(new URL('transplant/assets/pathway-sections.json?v=20270101-hcc1', root)).then(r => r.ok ? r.json() : null).then(j => {
     data = j && j.pathways[slug];
     if(data)data.approvals=[{"id": "ALLOC-B1", "title": "Separate clinical, allocation, donor and study approval"}, {"id": "ALLOC-B2", "title": "Assess expected recipient benefit and organ use"}, {"id": "ALLOC-B3", "title": "Protect the living donor"}, {"id": "ALLOC-B4", "title": "Monitor all patients considered for the study"}];
     if (!data) return;

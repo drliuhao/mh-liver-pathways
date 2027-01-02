@@ -2377,7 +2377,7 @@
       "quotes": [
         "Choi 2017 — The clinical outcomes of patients with portal vein tumor thrombi after living donor liver transplantation.",
         "Retrospective selected LDLT recipients with PVTT, n=34.",
-        "Five-year OS was 50.3% for segmental and 14.3% for first-order/lobar involvement.",
+        "Five-year overall survival was 50.3% with segmental invasion and 14.3% with lobar invasion. The authors reported five-year disease-free survival of 63.9% and 14.3%, respectively. Recurrence occurred in 9/27 and 6/7.",
         "Segmental n = 27: recurrence 9/27 (33.3%), five-year OS 50.3%, author-labelled DFS 63.9%. Lobar n = 7: recurrence 6/7 (85.7%), three-/five-year OS 14.3%/14.3%, DFS 14.3%/14.3%."
       ]
     },
@@ -3281,12 +3281,12 @@
       "label": "Sinha 2019",
       "design": "Retrospective cohort",
       "arms": "Single-centre cohort · 74 all-comers vs 133 within UCSF-DS criteria",
-      "result": "All-comers vs bounded entry: three-year dropout 80.0% vs 36.1%; LT 13.5% vs 59.0%; five-year ITT survival 21.1% vs 56.0%",
+      "result": "All-comers vs bounded entry: three-year dropout 80.0% vs 36.1%; LT 10/74 (13.5%) vs 78/133 (58.6% as reported); five-year ITT survival 21.1% vs 56.0%",
       "caution": "Small historical single-centre series with era and selection differences; overlaps Yao/UCSF cohorts",
       "quotes": [
         "Sinha 2019 — Are There Upper Limits in Tumor Burden for Down-Staging of Hepatocellular Carcinoma to Liver Transplant?",
         "Single-center all-comers analysis: 74 beyond-UCSF-DS patients versus 133 bounded UCSF-DS patients.",
-        "Downstaging success: 64.8% versus 84.2%. Three-year dropout: 80.0% versus 36.1%. LT: 10/74 (13.5%) all-comers versus 59.0% of bounded patients. Five-year intention-to-treat survival: 21.1% versus 56.0%; three of ten all-comer recipients recurred."
+        "Downstaging succeeded in 64.8% versus 84.2%. From first treatment, three-year dropout was 80.0% versus 36.1% and five-year survival was 21.1% versus 56.0%. Transplantation occurred in 10/74 (13.5%) versus 78/133 (reported as 58.6%). Three of ten recipients in the first group had recurrence. A tumor count plus largest diameter in cm above 8 and Child–Pugh B or C predicted dropout."
       ]
     },
     "30798397": {
@@ -9155,12 +9155,12 @@
     "25373796": {
       "label": "Pitton 2015",
       "design": "RCT",
-      "arms": "Y90 vs DEB-TACE; randomized pilot, 24 patients",
+      "arms": "Y90 vs DEB-TACE · 25 randomized, 24 treated",
       "result": "PFS 180 vs 216 days; OS 592 vs 788 days; neither significant.",
       "caution": "Older dosimetry; small study. Four liver-failure deaths in the Y90 arm.",
       "quotes": [
         "Pitton 2015",
-        "Randomized pilot. 24 predominantly BCLC-B HCC patients: SIRT versus DEB-TACE, 12 per arm. Median PFS 180 versus 216 days; OS 592 versus 788 days; neither difference significant. Four liver-failure deaths occurred after SIRT. Small trial with older delivery/dosimetry; no class-wide Y90 survival advantage."
+        "Randomized pilot. Of 25 randomized patients, 24 received treatment (12 per arm). Shunting prevented SIRT in one patient. Median PFS 180 versus 216 days; OS 592 versus 788 days; neither difference significant. Four liver-failure deaths occurred after SIRT. Small trial with older delivery/dosimetry; no class-wide Y90 survival advantage."
       ]
     },
     "33687130": {
@@ -9512,7 +9512,7 @@
       "result": "TTF 20.4 vs 11.8 mo; HR 0.60 (0.39–0.91). OS immature.",
       "caution": "Selected after induction; not all 489 starters. Surgery adds risk.",
       "quotes": [
-        "Among 201 randomized patients, independent-review median time to treatment failure was 20.4 versus 11.8 months; HR 0.60 (95% CI 0.39–0.91), P=.015. Follow-up was 18.4 months. Overall survival was immature: HR 0.67 (0.35–1.29); no established OS benefit.",
+        "Among 201 randomized patients, independent-review median time to treatment failure was 20.4 versus 11.8 months; HR 0.60 (95% CI 0.39–0.91), P=.015. Follow-up was 18.4 months. Overall survival was immature (HR 0.67, 95% CI 0.35–1.29, corrected P = 0.23).",
         "China, multicenter. Previously untreated HCC with macrovascular invasion and no extrahepatic spread; Child-Pugh A and ECOG 0–1. Of 489 induction-treated patients, 201 were randomized (101 surgical strategy; 100 maintenance); 288 were not randomized, including 183 with progression. The randomized population was predominantly HBV-associated."
       ]
     },
@@ -9542,11 +9542,11 @@
       "label": "LIFT-HCC-1",
       "design": "Retrospective cohort",
       "arms": "408 ICI-exposed transplant recipients",
-      "result": "Rejection 19%; washout >90 d aSHR 0.49 (0.26–0.93).",
-      "caution": "Abstract only; no safe interval established; recipient-only selection, no waitlist comparator.",
+      "result": "Rejection affected 76/408 recipients. At >90 vs ≤30 days, the adjusted subdistribution HR was 0.49 (95% CI 0.26–0.93).",
+      "caution": "Ten of 76 lost the graft after rejection. No interval guarantees safety. Waitlist benefit was untested.",
       "quotes": [
-        "Rejection occurred in 19% overall. Washout >90 days was associated with lower rejection risk: adjusted subdistribution HR 0.49 (95% CI 0.26–0.93). This is an association, not a guaranteed safe washout interval.",
-        "408 ICI-exposed recipients transplanted in 2015–2025. Milan criteria were met by 23% at ICI initiation and 43% at transplantation. Follow-up starts at transplantation; median 21.2 months. This is not the denominator of patients starting ICI or joining a waiting list."
+        "Of 408 recipients, 76 (19%) developed rejection and 10 of the 76 lost the graft. Compared with ≤30 days from the last dose to transplant, the adjusted subdistribution HR for rejection was 0.54 at 31–90 days (95% CI 0.28–1.03) and 0.49 at >90 days (0.26–0.93). Prior immune-related toxicity was associated with higher risk (1.87, 1.11–3.14).",
+        "The 408 adults underwent transplantation after immunotherapy at 60 centers. Median follow-up from transplant was 21.2 months."
       ]
     },
     "42618020": {
